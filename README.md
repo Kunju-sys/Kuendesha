@@ -17,7 +17,7 @@ One Flutter codebase builds the Android app (APK) and the Windows app (installer
 
 **School admin / reviewer:** question review queue (approve, reject, back to draft), school details and prices, add/remove instructors, all school bookings.
 
-Only **approved** questions reach learners. All 173 questions in the bank are drafts until reviewed, so the mock test stays closed until enough are approved (20 MCQ, 10 T/F, 2 matching sets, 10 short answer). Reviewers can switch on "preview questions not yet approved" in Profile to try tests on their own device.
+Only **approved** questions reach learners. The owner approved all 173 questions of bank v1 on 2026-12-12. The mock test needs at least 20 MCQ, 10 T/F, 2 matching sets and 10 short answers approved. Reviewers can switch on "preview questions not yet approved" in Profile to try tests on their own device.
 
 ## Two ways to run
 

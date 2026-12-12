@@ -50,8 +50,11 @@ void main() {
     expect(find.text('What driving is'), findsOneWidget);
   });
 
-  testWidgets('mock test stays closed until questions are approved', (tester) async {
+  testWidgets('mock test stays closed while questions are not approved', (tester) async {
     final s = await boot(tester);
+    for (final q in s.content.questions) {
+      await tester.runAsync(() => s.setReview(q, 'draft'));
+    }
     s.setLang('en');
     s.setUser(await tester.runAsync(
         () => s.backend.signInLocal(name: 'Asha', phone: '+255712345678', role: Role.learner)));

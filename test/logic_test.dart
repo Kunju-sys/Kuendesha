@@ -28,10 +28,10 @@ void main() {
     expect(c.format.passPercent, 70);
   });
 
-  test('draft questions are not usable for a test until approved', () {
+  test('approved questions are enough for a full mock test', () {
     final approved = c.questions.where((q) => q.status == 'approved').toList();
-    final missing = missingForTest(approved, c.format);
-    if (approved.isEmpty) expect(missing.length, 4);
+    expect(missingForTest(approved, c.format), isEmpty);
+    expect(missingForTest(<Question>[], c.format).length, 4);
   });
 
   test('mock test follows the official format: 20 + 10 + 10 + 10 = 50', () {
