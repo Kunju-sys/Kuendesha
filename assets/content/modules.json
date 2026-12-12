@@ -1,0 +1,1220 @@
+{
+ "source": "Kitabu cha Wanafunzi: Mafunzo ya Udereva wa Awali (Saa 220, Moduli 1-16)",
+ "modules": [
+  {
+   "id": 1,
+   "hours": 3,
+   "practical": false,
+   "title": {
+    "sw": "Utangulizi wa taaluma ya udereva",
+    "en": "Introduction to the Driving Profession"
+   },
+   "theme": {
+    "sw": "Misingi ya Udereva",
+    "en": "Driving basics"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Maana ya udereva",
+      "en": "What driving is"
+     },
+     "body": {
+      "sw": "Udereva ni sayansi na sanaa ya kudhibiti chombo cha moto kwa usalama, ufanisi na kufuata sheria ili kusafirisha watu au mizigo kutoka sehemu moja kwenda nyingine bila kusababisha madhara.",
+      "en": "Driving is the science and art of controlling a motor vehicle safely, efficiently and lawfully to carry people or goods from one place to another without causing harm."
+     }
+    },
+    {
+     "title": {
+      "sw": "Historia na maendeleo ya magari",
+      "en": "History and development of cars"
+     },
+     "body": {
+      "sw": "Kuanzia ugunduzi wa injini za mwako wa ndani mwishoni mwa karne ya 19 hadi magari ya kisasa yenye mifumo ya kielektroniki, breki za ABS, mikoba ya hewa (airbags) na mifumo ya usaidizi wa dereva.",
+      "en": "From the invention of the internal combustion engine at the end of the 19th century to modern cars with electronic systems, ABS brakes, airbags and driver-assistance systems."
+     }
+    },
+    {
+     "title": {
+      "sw": "Umuhimu wa udereva salama",
+      "en": "Why safe driving matters"
+     },
+     "body": {
+      "sw": "Huokoa maisha, hupunguza majeraha na ulemavu, hulinda mali na miundombinu ya barabara, na hupunguza gharama za matengenezo na bima.",
+      "en": "It saves lives, reduces injuries and disability, protects property and road infrastructure, and lowers repair and insurance costs."
+     }
+    },
+    {
+     "title": {
+      "sw": "Wajibu wa dereva katika jamii",
+      "en": "The driver's duty in society"
+     },
+     "body": {
+      "sw": "Dereva anabeba dhamana ya usalama wa abiria wake, watembea kwa miguu, waendesha pikipiki/baiskeli, wanyama na madereva wengine.",
+      "en": "A driver is responsible for the safety of their passengers, pedestrians, motorcyclists and cyclists, animals and other drivers."
+     }
+    },
+    {
+     "title": {
+      "sw": "Sifa za dereva bora",
+      "en": "Qualities of a good driver"
+     },
+     "body": {
+      "sw": "Uvumilivu, utulivu, umakini, uamuzi sahihi, utii wa sheria, afya njema ya mwili na akili, na uzalendo/uwajibikaji.",
+      "en": "Patience, calmness, attention, good judgement, obeying the law, good physical and mental health, and patriotism/responsibility."
+     }
+    }
+   ],
+   "chapters": [
+    "1"
+   ]
+  },
+  {
+   "id": 2,
+   "hours": 6,
+   "practical": false,
+   "title": {
+    "sw": "Sheria na kanuni za barabarani",
+    "en": "Road Traffic Laws and Rules"
+   },
+   "theme": {
+    "sw": "Misingi ya Sheria za Barabarani",
+    "en": "Basics of road traffic law"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Maana ya sheria za barabarani",
+      "en": "What road traffic laws are"
+     },
+     "body": {
+      "sw": "Ni kanuni, taratibu na miongozo ya kisheria iliyowekwa ili kudhibiti matumizi ya barabara na kulinda watumiaji wote wa barabara.",
+      "en": "Legal rules, procedures and guidelines set to control the use of the road and protect all road users."
+     }
+    },
+    {
+     "title": {
+      "sw": "Umuhimu wa kufuata sheria",
+      "en": "Why obeying the law matters"
+     },
+     "body": {
+      "sw": "Huleta utaratibu, huondoa migongano ya kimaslahi barabarani, na hufanya mwenendo wa magari utabirike.",
+      "en": "It brings order, removes conflicts on the road and makes the movement of vehicles predictable."
+     }
+    },
+    {
+     "title": {
+      "sw": "Majukumu ya dereva",
+      "en": "The driver's duties"
+     },
+     "body": {
+      "sw": "Kuwa na leseni halali, kuhakikisha gari lina hali salama na nyaraka zinazotakiwa, kutii alama na maelekezo ya askari wa usalama, na kutoa msaada inapotokea ajali.",
+      "en": "Hold a valid licence, make sure the vehicle is safe and has the required documents, obey signs and the instructions of traffic police, and give help when an accident happens."
+     }
+    },
+    {
+     "title": {
+      "sw": "Leseni ya udereva",
+      "en": "The driving licence"
+     },
+     "body": {
+      "sw": "Ni kibali rasmi cha kisheria kinachomruhusu mtu kuendesha daraja mahususi la chombo cha moto baada ya kufaulu mafunzo na mitihani. Kuendesha bila leseni au nje ya daraja lako ni kosa la kisheria.",
+      "en": "An official legal permit that allows a person to drive a specific class of motor vehicle after passing training and tests. Driving without a licence, or outside your class, is an offence."
+     }
+    },
+    {
+     "title": {
+      "sw": "Makosa ya barabarani na madhara yake",
+      "en": "Traffic offences and their consequences"
+     },
+     "body": {
+      "sw": "Kuzidisha mwendo, kupuuza taa/alama, kuendesha ukiwa umelewa, kutofunga mkanda, na matumizi ya simu huleta faini, kufungiwa/kufutwa leseni, ajali na vifo.",
+      "en": "Speeding, ignoring lights or signs, drink-driving, not wearing a seat belt and using a phone lead to fines, suspension or cancellation of the licence, accidents and deaths."
+     }
+    }
+   ],
+   "chapters": [
+    "2",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "id": 3,
+   "hours": 12,
+   "practical": false,
+   "title": {
+    "sw": "Sheria za matumizi ya barabara",
+    "en": "Rules for Using the Road"
+   },
+   "theme": {
+    "sw": "Kanuni za Uendeshaji Salama",
+    "en": "Rules for safe driving"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Matumizi sahihi ya njia",
+      "en": "Correct lane use"
+     },
+     "body": {
+      "sw": "Endesha upande wa kushoto wa barabara kulingana na mwelekeo wako; kwenye barabara yenye njia nyingi, tumia njia ya kushoto kwa mwendo wa kawaida na njia ya kulia kwa kupita magari mengine au kujiandaa kugeuka kulia inaporuhusiwa kisheria.",
+      "en": "Drive on the left side of the road for your direction. On a multi-lane road, use the left lane for normal driving and the right lane for overtaking or preparing to turn right where the law allows."
+     }
+    },
+    {
+     "title": {
+      "sw": "Mwendo unaoruhusiwa",
+      "en": "Permitted speed"
+     },
+     "body": {
+      "sw": "Zingatia vikomo vya mwendo vilivyowekwa kisheria na kurekebisha kasi kulingana na hali ya hewa, msongamano, mwonekano na aina ya barabara.",
+      "en": "Keep to the legal speed limits and adjust your speed to the weather, traffic, visibility and type of road."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kutoa nafasi kwa watumiaji wengine",
+      "en": "Giving way to other road users"
+     },
+     "body": {
+      "sw": "Toa nafasi ya kutosha na haki ya njia inapostahili kwa watembea kwa miguu (hasa kwenye vivuko), waendesha baiskeli/pikipiki, magari ya dharura yenye ving'ora/taa maalum, na magari yaliyo kwenye mzunguko (roundabout) kulingana na kanuni za eneo.",
+      "en": "Give enough room and the right of way, where due, to pedestrians (especially at crossings), cyclists and motorcyclists, emergency vehicles with sirens or special lights, and vehicles already on a roundabout, according to local rules."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kupishana na kupita magari",
+      "en": "Meeting and overtaking vehicles"
+     },
+     "body": {
+      "sw": "Wakati wa kupishana na magari yanayokuja upande wa pili, weka gari upande wako wa kushoto na epuka kusogea katikati. Wakati wa kupita gari lingine (overtake), hakikisha mwonekano mbele ni wazi, hakuna gari linalokuja mbele, kagua vioo na bega, washa ishara mapema, pita kwa usalama na rudi kwenye njia yako bila kupita kwenye kona kali, vilima, njia panda au mstari usioruhusu.",
+      "en": "When meeting oncoming traffic, keep to your left and avoid drifting to the middle. Before overtaking, make sure the road ahead is clear with no oncoming vehicle, check mirrors and shoulder, signal early, pass safely and return to your lane. Never overtake on sharp bends, hills, junctions or where a line forbids it."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kanuni za maegesho",
+      "en": "Parking rules"
+     },
+     "body": {
+      "sw": "Egesha mahali panaporuhusiwa bila kuzuia njia, kona, njia panda, vivuko vya watembea kwa miguu, au milango ya kuingilia/kutokea; vuta breki ya mkono na weka gia salama.",
+      "en": "Park only where allowed, without blocking the road, bends, junctions, pedestrian crossings or entrances and exits. Apply the handbrake and leave the car in a safe gear."
+     }
+    }
+   ],
+   "chapters": [
+    "6",
+    "13"
+   ]
+  },
+  {
+   "id": 4,
+   "hours": 10,
+   "practical": false,
+   "title": {
+    "sw": "Alama, ishara na michoro ya barabarani",
+    "en": "Road Signs, Signals and Markings"
+   },
+   "theme": {
+    "sw": "Uelewa wa Alama za Barabarani",
+    "en": "Understanding road signs"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Maana ya alama za barabarani",
+      "en": "What road signs are"
+     },
+     "body": {
+      "sw": "Ni viashirio vya kuona vinavyompa dereva taarifa, maonyo au maagizo ya kisheria ili kuendesha kwa usalama.",
+      "en": "Visual signs that give the driver information, warnings or legal orders so they can drive safely."
+     }
+    },
+    {
+     "title": {
+      "sw": "Alama za tahadhari",
+      "en": "Warning signs"
+     },
+     "body": {
+      "sw": "Huonya dereva mapema kuhusu hatari au mabadiliko ya barabara mbele (k.m., kona kali, mteremko/mpando mkali, njia panda, kivuko cha watembea kwa miguu, barabara nyembamba au telezi).",
+      "en": "Warn the driver early about danger or changes in the road ahead (for example a sharp bend, steep descent or climb, junction, pedestrian crossing, narrow or slippery road)."
+     }
+    },
+    {
+     "title": {
+      "sw": "Alama za amri",
+      "en": "Regulatory signs"
+     },
+     "body": {
+      "sw": "Hutoa maagizo ya lazima au marufuku ya kisheria (k.m., SIMAMA/STOP, TOA NJIA/GIVE WAY, kikomo cha mwendo, kutoruhusiwa kugeuka au kupita).",
+      "en": "Give compulsory orders or legal prohibitions (for example STOP, GIVE WAY, speed limit, no turning or no overtaking)."
+     }
+    },
+    {
+     "title": {
+      "sw": "Alama za taarifa",
+      "en": "Information signs"
+     },
+     "body": {
+      "sw": "Hutoa maelekezo ya njia, umbali, vituo, hospitali, maegesho au huduma mbalimbali.",
+      "en": "Give directions, distances, stations, hospitals, parking or other services."
+     }
+    },
+    {
+     "title": {
+      "sw": "Ishara za taa za barabarani",
+      "en": "Traffic light signals"
+     },
+     "body": {
+      "sw": "Nyekundu humaanisha simama nyuma ya mstari; njano/machungwa humaanisha jiandae kusimama (au ondoka ikiwa tayari uko kwenye makutano na ni salama); kijani humaanisha endelea iwapo njia iko wazi.",
+      "en": "Red means stop behind the line; amber means get ready to stop (or go on if you are already in the junction and it is safe); green means go if the way is clear."
+     }
+    },
+    {
+     "title": {
+      "sw": "Ishara za askari wa usalama",
+      "en": "Traffic police signals"
+     },
+     "body": {
+      "sw": "Maelekezo ya mkono au filimbi ya askari wa usalama barabarani yanatangulia taa za barabarani au alama za kawaida zinapokuwa zinakinzana.",
+      "en": "The hand signals or whistle of a traffic police officer take priority over traffic lights or ordinary signs when they conflict."
+     }
+    },
+    {
+     "title": {
+      "sw": "Michoro ya barabarani",
+      "en": "Road markings"
+     },
+     "body": {
+      "sw": "Mistari ya katikati na pembeni (inayoendelea au iliyokatika), mistari ya kusimama, mishale ya mwelekeo wa njia, na milia ya vivuko vya watembea kwa miguu (zebra crossing).",
+      "en": "Centre and edge lines (solid or broken), stop lines, lane direction arrows and the stripes of pedestrian (zebra) crossings."
+     }
+    }
+   ],
+   "chapters": [
+    "3",
+    "4",
+    "10"
+   ]
+  },
+  {
+   "id": 5,
+   "hours": 12,
+   "practical": false,
+   "title": {
+    "sw": "Maarifa ya msingi ya gari",
+    "en": "Basic Knowledge of the Car"
+   },
+   "theme": {
+    "sw": "Muundo na Mifumo wa Gari",
+    "en": "Structure and systems of the car"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Sehemu kuu za gari",
+      "en": "Main parts of a car"
+     },
+     "body": {
+      "sw": "Chasisi/bodi, injini, mifumo ya uendeshaji na usalama, matairi, taa, vioo na chumba cha dereva.",
+      "en": "Chassis/body, engine, driving and safety systems, tyres, lights, mirrors and the driver's cabin."
+     }
+    },
+    {
+     "title": {
+      "sw": "Injini na kazi zake",
+      "en": "The engine and its work"
+     },
+     "body": {
+      "sw": "Hubadilisha nishati ya kemikali ya mafuta kuwa nishati ya mitambo inayozungusha magurudumu kupitia mfumo wa upitishaji nguvu.",
+      "en": "Turns the chemical energy of fuel into mechanical energy that turns the wheels through the transmission."
+     }
+    },
+    {
+     "title": {
+      "sw": "Mfumo wa mafuta",
+      "en": "Fuel system"
+     },
+     "body": {
+      "sw": "Huhifadhi, kuchuja na kusukuma mafuta safi kuelekea kwenye injini kwa uwiano sahihi.",
+      "en": "Stores, filters and pumps clean fuel to the engine in the correct ratio."
+     }
+    },
+    {
+     "title": {
+      "sw": "Mfumo wa kupooza",
+      "en": "Cooling system"
+     },
+     "body": {
+      "sw": "Hudhibiti joto la injini (kupitia rejeta, maji/coolant, pampu na thermostat) ili kuzuia injini kupata joto kupita kiasi.",
+      "en": "Controls engine temperature (radiator, coolant, pump and thermostat) to stop the engine overheating."
+     }
+    },
+    {
+     "title": {
+      "sw": "Mfumo wa umeme",
+      "en": "Electrical system"
+     },
+     "body": {
+      "sw": "Hutoa na kuhifadhi umeme (betri, alternator, fuse na wiring) kwa ajili ya kuwasha injini, taa, viashiria, vifuta kioo na mifumo ya kielektroniki.",
+      "en": "Produces and stores electricity (battery, alternator, fuses and wiring) to start the engine and power lights, indicators, wipers and electronic systems."
+     }
+    },
+    {
+     "title": {
+      "sw": "Mfumo wa breki",
+      "en": "Braking system"
+     },
+     "body": {
+      "sw": "Hupunguza mwendo au kusimamisha gari kwa usalama (breki za miguu/hydraulic/ABS na breki ya mkono/parking brake).",
+      "en": "Slows or stops the car safely (foot brake / hydraulic / ABS and the handbrake/parking brake)."
+     }
+    },
+    {
+     "title": {
+      "sw": "Mfumo wa usukani",
+      "en": "Steering system"
+     },
+     "body": {
+      "sw": "Huwezesha dereva kuelekeza magurudumu ya mbele kwa usahihi na utulivu.",
+      "en": "Lets the driver point the front wheels accurately and steadily."
+     }
+    },
+    {
+     "title": {
+      "sw": "Mfumo wa gia",
+      "en": "Gear system"
+     },
+     "body": {
+      "sw": "Hurekebisha uwiano wa nguvu na kasi kati ya injini na magurudumu (katika mifumo ya manual au automatic).",
+      "en": "Adjusts the balance of power and speed between the engine and the wheels (manual or automatic)."
+     }
+    }
+   ],
+   "chapters": [
+    "A"
+   ]
+  },
+  {
+   "id": 6,
+   "hours": 6,
+   "practical": false,
+   "title": {
+    "sw": "Ukaguzi na matengenezo ya awali ya gari",
+    "en": "Basic Vehicle Inspection and Maintenance"
+   },
+   "theme": {
+    "sw": "Utunzaji wa Gari",
+    "en": "Looking after the car"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Umuhimu wa ukaguzi wa gari",
+      "en": "Why inspection matters"
+     },
+     "body": {
+      "sw": "Hugundua hitilafu mapema kabla hazijasababisha kuharibika njiani au ajali, na huongeza muda wa matumizi ya gari.",
+      "en": "Finds faults early before they cause a breakdown or accident, and makes the car last longer."
+     }
+    },
+    {
+     "title": {
+      "sw": "Ukaguzi kabla ya safari",
+      "en": "Checks before a journey"
+     },
+     "body": {
+      "sw": "Kuzunguka gari kuangalia uvujaji chini ya gari, hali ya bodi, vizuizi karibu na gari, na taa za onyo kwenye dashibodi baada ya kufungua swichi.",
+      "en": "Walk round the car looking for leaks underneath, body condition and obstacles nearby, and check the dashboard warning lights after switching on."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kukagua mafuta na maji",
+      "en": "Checking oil and fluids"
+     },
+     "body": {
+      "sw": "Kukagua kiwango cha mafuta ya injini (engine oil), maji/kilainishi cha rejeta, maji ya kufutia kioo (washer fluid), mafuta ya breki na mafuta ya usukani (power steering) gari likiwa tambarare na limepoa.",
+      "en": "Check engine oil, radiator coolant, washer fluid, brake fluid and power steering fluid with the car on level ground and cool."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kukagua matairi",
+      "en": "Checking tyres"
+     },
+     "body": {
+      "sw": "Kuangalia shinikizo la hewa (PSI) pamoja na tairi la akiba, kina cha unyayo/tread, mipasuko au vitu vilivyochomeka.",
+      "en": "Check air pressure (PSI) including the spare, tread depth, cuts or objects stuck in the tyre."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kukagua taa na vioo",
+      "en": "Checking lights and mirrors"
+     },
+     "body": {
+      "sw": "Kuhakikisha taa za mbele (mwanga mfupi na mrefu), taa ndogo, taa za breki, viashiria (indicators), taa za kurudi nyuma na hazard zinafanya kazi; vioo vyote ni safi, havijapasuka na vimekaa vizuri.",
+      "en": "Make sure headlights (dipped and main beam), side lights, brake lights, indicators, reversing lights and hazards work; all mirrors are clean, uncracked and well set."
+     }
+    },
+    {
+     "title": {
+      "sw": "Vifaa vya dharura ndani ya gari",
+      "en": "Emergency equipment in the car"
+     },
+     "body": {
+      "sw": "Pembetatu za tahadhari (warning triangles), kizima-moto (fire extinguisher), kisanduku cha huduma ya kwanza (first aid kit), jeki na spana ya kufungulia nati za tairi, na tochi.",
+      "en": "Warning triangles, fire extinguisher, first aid kit, jack and wheel spanner, and a torch."
+     }
+    }
+   ],
+   "chapters": [
+    "5",
+    "A"
+   ]
+  },
+  {
+   "id": 7,
+   "hours": 6,
+   "practical": false,
+   "title": {
+    "sw": "Misingi ya uendeshaji wa gari",
+    "en": "Basics of Operating the Car"
+   },
+   "theme": {
+    "sw": "Udhibiti wa Gari",
+    "en": "Controlling the car"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Nafasi sahihi ya dereva",
+      "en": "Correct driving position"
+     },
+     "body": {
+      "sw": "Kukaa kwa utulivu na ujasiri ukiwa na mwonekano mzuri wa barabara na udhibiti kamili wa usukani, pedali na vioo.",
+      "en": "Sit calmly and confidently with a good view of the road and full control of the steering wheel, pedals and mirrors."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kurekebisha kiti na vioo",
+      "en": "Adjusting seat and mirrors"
+     },
+     "body": {
+      "sw": "Weka urefu na umbali wa kiti ili magoti yabaki na mpindo mwepesi breki/klachi inapokanyagwa hadi mwisho; egemeo la mgongo liwe takriban digrii 100–110 ili vifundo vya mikono viguse juu ya usukani bila kuinua mabega; sehemu ya kichwa (headrest) ilingane na juu ya masikio; kisha rekebisha kioo cha katikati na vioo vya pembeni.",
+      "en": "Set seat height and distance so your knees stay slightly bent with the brake/clutch fully pressed; set the backrest at about 100 to 110 degrees so your wrists rest on top of the wheel without lifting your shoulders; set the headrest level with the top of your ears; then adjust the inside and side mirrors."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kufunga mkanda wa usalama",
+      "en": "Wearing the seat belt"
+     },
+     "body": {
+      "sw": "Funga mkanda ulale tambarare kwenye kifua na nyonga (bila kujipinda au kupita chini ya mkono), na hakikisha abiria wote wanafunga.",
+      "en": "Wear the belt flat across chest and hips (not twisted or under the arm), and make sure all passengers wear theirs."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kushika usukani",
+      "en": "Holding the steering wheel"
+     },
+     "body": {
+      "sw": "Shika usukani kwa mikono yote miwili katika nafasi ya saa 9 na saa 3 (au saa 8 na saa 4) kwa mshiko imara lakini usio na mkazo kupita kiasi.",
+      "en": "Hold the wheel with both hands at 9 and 3 o'clock (or 8 and 4) with a firm but relaxed grip."
+     }
+    },
+    {
+     "title": {
+      "sw": "Matumizi ya pedali",
+      "en": "Using the pedals"
+     },
+     "body": {
+      "sw": "Kwenye gari la manual: mguu wa kulia hutumika kwa breki na gesi, na mguu wa kushoto hutumika kwa klachi (clutch). Kwenye gari la automatic: tumia mguu wa kulia pekee kwa breki na gesi, na acha mguu wa kushoto upumzike kwenye footrest.",
+      "en": "In a manual car the right foot works the brake and accelerator and the left foot the clutch. In an automatic, use only the right foot for brake and accelerator and rest the left foot on the footrest."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kuwasha na kuzima gari",
+      "en": "Starting and stopping the engine"
+     },
+     "body": {
+      "sw": "Hakikisha gia iko huru (N au P) na breki imekanyagwa/kuvutwa kabla ya kuwasha; baada ya safari, simamisha gari kabisa, weka gia salama (P au 1/R), vuta breki ya mkono na zima injini na vifaa vya umeme.",
+      "en": "Make sure the gear is in neutral (N or P) and the brake is applied before starting. After a journey, stop completely, select a safe gear (P, or 1/R), apply the handbrake and switch off the engine and electrics."
+     }
+    }
+   ],
+   "chapters": [
+    "A"
+   ]
+  },
+  {
+   "id": 8,
+   "hours": 50,
+   "practical": true,
+   "title": {
+    "sw": "Ujuzi wa kuendesha gari",
+    "en": "Car Driving Skills"
+   },
+   "theme": {
+    "sw": "Uendeshaji wa Gari kwa Vitendo",
+    "en": "Practical driving"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Kuondoka salama",
+      "en": "Moving off safely"
+     },
+     "body": {
+      "sw": "Kagua vioo na eneo lisiloonekana (blind spot), washa kiashiria, chagua gia sahihi, toa breki ya mkono kwa utaratibu na ondoka kwa utulivu.",
+      "en": "Check mirrors and the blind spot, signal, select the right gear, release the handbrake smoothly and move off calmly."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kusimamisha gari",
+      "en": "Stopping the car"
+     },
+     "body": {
+      "sw": "Tazama mbele, kagua kioo cha nyuma, punguza mwendo taratibu kwa breki (na klachi inapobidi kwa manual), na simama bila kushtua.",
+      "en": "Look ahead, check the rear mirror, slow down gradually with the brake (and clutch when needed in a manual) and stop without a jerk."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kubadilisha gia",
+      "en": "Changing gear"
+     },
+     "body": {
+      "sw": "Badilisha gia kwa ulaini kulingana na kasi na mzigo wa injini bila kutazama chini kwenye lever ya gia.",
+      "en": "Change gear smoothly to suit speed and engine load without looking down at the gear lever."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kuendesha mstari wa moja kwa moja",
+      "en": "Driving in a straight line"
+     },
+     "body": {
+      "sw": "Shikilia mwelekeo thabiti katikati ya njia yako huku ukitazama mbali mbele na kukagua vioo mara kwa mara.",
+      "en": "Keep a steady course in the middle of your lane while looking far ahead and checking mirrors often."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kugeuza kona",
+      "en": "Turning corners"
+     },
+     "body": {
+      "sw": "Punguza mwendo na chagua gia sahihi kabla ya kuingia kwenye kona, kagua vioo/viashiria, zungusha usukani kwa ulaini na ongeza mwendo kidogo unapotoka kwenye kona.",
+      "en": "Slow down and choose the right gear before the corner, check mirrors and signal, turn the wheel smoothly and accelerate gently out of the corner."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kubadilisha njia",
+      "en": "Changing lanes"
+     },
+     "body": {
+      "sw": "Kagua vioo, washa kiashiria mapema, geuza bega kutazama blind spot, na hama njia kwa ulaini ukiwa na nafasi salama.",
+      "en": "Check mirrors, signal early, look over your shoulder at the blind spot, and move smoothly when there is a safe gap."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kurudi nyuma",
+      "en": "Reversing"
+     },
+     "body": {
+      "sw": "Simamisha gari kabisa, weka gia ya kurudi nyuma (R), kagua mazingira yote na vioo, na rudi nyuma polepole huku ukielekeza usukani kwa utulivu.",
+      "en": "Stop completely, select reverse (R), check all around and the mirrors, and reverse slowly while steering calmly."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kuegesha gari",
+      "en": "Parking the car"
+     },
+     "body": {
+      "sw": "Fanya mazoezi ya kuegesha sambamba na barabara (parallel parking), kwa pembe (angle parking) na kwa mstari (perpendicular parking) kwa usahihi na utulivu.",
+      "en": "Practise parallel, angle and perpendicular parking accurately and calmly."
+     }
+    }
+   ],
+   "chapters": [
+    "13"
+   ]
+  },
+  {
+   "id": 9,
+   "hours": 6,
+   "practical": false,
+   "title": {
+    "sw": "Udereva wa kujihami",
+    "en": "Defensive Driving"
+   },
+   "theme": {
+    "sw": "Kuzuia Ajali kwa Uangalifu",
+    "en": "Preventing accidents through care"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Maana ya udereva wa kujihami",
+      "en": "What defensive driving is"
+     },
+     "body": {
+      "sw": "Ni mbinu ya kuendesha kwa kutabiri hatari na makosa ya watumiaji wengine wa barabara, hali ya barabara na hali ya hewa, na kuchukua hatua mapema kujikinga bila kutegemea bahati.",
+      "en": "Driving in a way that predicts dangers and the mistakes of other road users, road and weather conditions, and acting early to protect yourself without relying on luck."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kutambua vihatarishi",
+      "en": "Spotting hazards"
+     },
+     "body": {
+      "sw": "Tambua mapema watembea kwa miguu, pikipiki/baiskeli, magari yanayosimama au kuchomeka ghafla, mashimo, kona zisizoonekana na mifugo.",
+      "en": "See early pedestrians, motorcycles and bicycles, vehicles stopping or cutting in suddenly, potholes, blind bends and livestock."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kanuni ya sekunde 12",
+      "en": "The 12-second rule"
+     },
+     "body": {
+      "sw": "Tazama eneo la barabara lililo mbele yako litakalochukua takriban sekunde 12 kufika ulipo kwa mwendo wako wa sasa ili kutambua hatari mapema na kupanga hatua salama.",
+      "en": "Look at the stretch of road ahead that you will reach in about 12 seconds at your current speed, so you can spot danger early and plan a safe response."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kuacha nafasi salama",
+      "en": "Keeping a safe space"
+     },
+     "body": {
+      "sw": "Weka umbali wa kutosha mbele, pembeni na nyuma ya gari lako (na ongeza umbali mvua, giza au msongamano unapokuwepo).",
+      "en": "Keep enough space in front, beside and behind your car (and more in rain, darkness or heavy traffic)."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kudhibiti mwendo",
+      "en": "Controlling speed"
+     },
+     "body": {
+      "sw": "Endesha kwa mwendo unaokuruhusu kusimama salama ndani ya umbali unaouona wazi mbele yako.",
+      "en": "Drive at a speed that lets you stop safely within the distance you can see clearly ahead."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kufanya maamuzi sahihi",
+      "en": "Making good decisions"
+     },
+     "body": {
+      "sw": "Epuka maamuzi ya papara au ya hasira; chagua hatua yenye usalama mkubwa zaidi kila wakati.",
+      "en": "Avoid hasty or angry decisions; always choose the safest action."
+     }
+    }
+   ],
+   "chapters": [
+    "13",
+    "5"
+   ]
+  },
+  {
+   "id": 10,
+   "hours": 4,
+   "practical": false,
+   "title": {
+    "sw": "Kuendesha katika mazingira tofauti",
+    "en": "Driving in Different Conditions"
+   },
+   "theme": {
+    "sw": "Uendeshaji wa Mazingira Yenye Changamoto",
+    "en": "Driving in challenging conditions"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Kuendesha usiku",
+      "en": "Driving at night"
+     },
+     "body": {
+      "sw": "Tumia mwanga mfupi (low beam) kwenye mwanga wa barabarani, msongamano au unapokutana/kufuata gari lingine; tumia mwanga mrefu (high beam) kwenye giza la wazi pasipo magari mengine; usitazame moja kwa moja taa zinazokujia usoni.",
+      "en": "Use dipped beam where there is street lighting, in traffic, or when meeting or following another vehicle; use main beam on dark open roads with no other vehicles; do not look straight into oncoming headlights."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kuendesha wakati wa mvua",
+      "en": "Driving in rain"
+     },
+     "body": {
+      "sw": "Punguza mwendo, washa taa/mwanga mfupi na vifuta kioo, ongeza umbali wa kufuata, na epuka breki za ghafla au kupita kwenye maji mengi yaliyotuama (aquaplaning/hydroplaning).",
+      "en": "Slow down, switch on dipped lights and wipers, increase following distance, and avoid sudden braking or driving through deep standing water (aquaplaning)."
+     }
+    },
+    {
+     "title": {
+      "sw": "Barabara za vumbi / zisizo na lami",
+      "en": "Dirt and unpaved roads"
+     },
+     "body": {
+      "sw": "Endesha upande wa kushoto, punguza mwendo, shika usukani imara, weka umbali mrefu wa kufuata, epuka kingo laini na mashimo, na kumbuka breki huchukua muda mrefu na gari linaweza kuteleza.",
+      "en": "Keep left, slow down, grip the wheel firmly, keep a long following distance, avoid soft edges and potholes, and remember braking takes longer and the car may skid."
+     }
+    },
+    {
+     "title": {
+      "sw": "Barabara zenye mteremko na milima",
+      "en": "Slopes and hills"
+     },
+     "body": {
+      "sw": "Tumia gia ya chini unaposhuka miteremko mirefu ili injini isaidie kuzuia kasi bila kuchosha breki; unapopanda, weka gia inayotosha nguvu na epuka kupita mahali pasipo na mwonekano wazi.",
+      "en": "Use a low gear on long descents so the engine helps hold the speed without overheating the brakes; when climbing, use a gear with enough power and do not overtake where you cannot see clearly."
+     }
+    },
+    {
+     "title": {
+      "sw": "Foleni na maeneo yenye watu wengi",
+      "en": "Traffic jams and crowded areas"
+     },
+     "body": {
+      "sw": "Panga mwendo mapema, weka umbali salama, angalia mbele zaidi ya gari lililo mbele yako, epuka kubadili njia mara kwa mara, usizibe njia panda, na kaa macho na pikipiki na watembea kwa miguu.",
+      "en": "Plan early, keep a safe gap, look beyond the vehicle in front, avoid frequent lane changes, do not block junctions, and watch for motorcycles and pedestrians."
+     }
+    }
+   ],
+   "chapters": [
+    "14",
+    "5"
+   ]
+  },
+  {
+   "id": 11,
+   "hours": 6,
+   "practical": false,
+   "title": {
+    "sw": "Usalama barabarani na kuzuia ajali",
+    "en": "Road Safety and Accident Prevention"
+   },
+   "theme": {
+    "sw": "Sababu na Kinga ya Ajali",
+    "en": "Causes and prevention of accidents"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Sababu za ajali",
+      "en": "Causes of accidents"
+     },
+     "body": {
+      "sw": "Huchangiwa na kosa la kibinadamu (asilimia kubwa), hali mbaya ya gari, miundombinu/alama za barabara na hali mbaya ya hewa.",
+      "en": "Human error (the largest share), poor vehicle condition, road infrastructure and signs, and bad weather."
+     }
+    },
+    {
+     "title": {
+      "sw": "Makosa ya madereva",
+      "en": "Driver errors"
+     },
+     "body": {
+      "sw": "Kasi kubwa kupita kiasi, kutofuata umbali salama, kupita gari mahali pasipofaa, kupuuza alama/taa na kutokagua maeneo yasiyoonekana.",
+      "en": "Excessive speed, not keeping a safe distance, overtaking in the wrong place, ignoring signs or lights, and not checking blind spots."
+     }
+    },
+    {
+     "title": {
+      "sw": "Athari za pombe na dawa za kulevya",
+      "en": "Effects of alcohol and drugs"
+     },
+     "body": {
+      "sw": "Hupunguza uwezo wa kufikiri haraka, hufifisha maono na uratibu wa macho na mikono, na huongeza tabia ya kuchukua hatari kubwa.",
+      "en": "They slow thinking, blur vision and hand-eye coordination, and increase risk-taking."
+     }
+    },
+    {
+     "title": {
+      "sw": "Matumizi ya simu wakati wa kuendesha",
+      "en": "Using a phone while driving"
+     },
+     "body": {
+      "sw": "Kupiga simu, kuandika ujumbe au kutazama skrini huondoa umakini wa macho, mikono na akili (distracted driving) hata kwa sekunde chache.",
+      "en": "Calling, texting or looking at a screen takes your eyes, hands and mind off driving (distracted driving), even for a few seconds."
+     }
+    },
+    {
+     "title": {
+      "sw": "Uchovu wa dereva",
+      "en": "Driver fatigue"
+     },
+     "body": {
+      "sw": "Usingizi au uchovu hupunguza kasi ya mwitikio na unaweza kusababisha kusinzia ukiwa kwenye usukani; panga mapumziko kila baada ya saa mbili au unapoanza kuhisi uchovu.",
+      "en": "Sleepiness or tiredness slows reactions and can make you fall asleep at the wheel; plan a break every two hours or as soon as you feel tired."
+     }
+    },
+    {
+     "title": {
+      "sw": "Njia za kuzuia ajali",
+      "en": "Ways to prevent accidents"
+     },
+     "body": {
+      "sw": "Kuzingatia udereva wa kujihami, ukaguzi wa mara kwa mara wa gari, utii wa sheria na kukataa kuendesha ukiwa umechoka, umelewa au unashughulishwa na simu.",
+      "en": "Drive defensively, inspect the vehicle regularly, obey the law, and refuse to drive when tired, drunk or busy with a phone."
+     }
+    }
+   ],
+   "chapters": [
+    "5",
+    "8"
+   ]
+  },
+  {
+   "id": 12,
+   "hours": 5,
+   "practical": false,
+   "title": {
+    "sw": "Maadili na tabia za dereva",
+    "en": "Driver Ethics and Behaviour"
+   },
+   "theme": {
+    "sw": "Utaalamu na Uwajibikaji",
+    "en": "Professionalism and responsibility"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Nidhamu ya dereva",
+      "en": "Driver discipline"
+     },
+     "body": {
+      "sw": "Kufuata kanuni za usalama muda wote hata anapokosekana askari au kamera ya usalama.",
+      "en": "Follow safety rules all the time, even when no police officer or camera is present."
+     }
+    },
+    {
+     "title": {
+      "sw": "Heshima kwa watumiaji wa barabara",
+      "en": "Respect for road users"
+     },
+     "body": {
+      "sw": "Kuwa mvumilivu na mwenye kujali kwa watembea kwa miguu, wazee, watoto, wenye ulemavu, waendesha baiskeli/pikipiki na madereva wengine.",
+      "en": "Be patient and caring towards pedestrians, the elderly, children, people with disabilities, cyclists, motorcyclists and other drivers."
+     }
+    },
+    {
+     "title": {
+      "sw": "Udhibiti wa hasira",
+      "en": "Controlling anger"
+     },
+     "body": {
+      "sw": "Epuka hasira za barabarani (road rage), kubishana au kujibu uchokozi; pumua kwa utulivu na acha nafasi ya usalama.",
+      "en": "Avoid road rage, arguments or reacting to provocation; breathe calmly and leave a safe space."
+     }
+    },
+    {
+     "title": {
+      "sw": "Huduma kwa abiria",
+      "en": "Service to passengers"
+     },
+     "body": {
+      "sw": "Kuendesha kwa ulaini, kuhakikisha usalama wao (mikanda, milango na mwendo salama) na kutoa huduma yenye staha.",
+      "en": "Drive smoothly, ensure their safety (belts, doors and safe speed) and treat them with respect."
+     }
+    },
+    {
+     "title": {
+      "sw": "Uwajibikaji kwa jamii",
+      "en": "Responsibility to society"
+     },
+     "body": {
+      "sw": "Kulinda mazingira, kutotupa taka barabarani, kupunguza kelele zisizo za lazima na kuwa mfano bora katika jamii.",
+      "en": "Protect the environment, do not throw litter on the road, avoid unnecessary noise and be a good example in the community."
+     }
+    }
+   ],
+   "chapters": [
+    "1",
+    "9"
+   ]
+  },
+  {
+   "id": 13,
+   "hours": 6,
+   "practical": false,
+   "title": {
+    "sw": "Huduma ya kwanza na dharura",
+    "en": "First Aid and Emergencies"
+   },
+   "theme": {
+    "sw": "Msaada Wakati wa Ajali",
+    "en": "Help at an accident"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Maana ya huduma ya kwanza",
+      "en": "What first aid is"
+     },
+     "body": {
+      "sw": "Ni msaada wa haraka na wa awali anaopewa mtu aliyeumia au kupata dharura kabla ya kufikishwa kwenye huduma kamili za kitabibu.",
+      "en": "Quick, initial help given to an injured or sick person before they reach full medical care."
+     }
+    },
+    {
+     "title": {
+      "sw": "Hatua za eneo la ajali",
+      "en": "Steps at an accident scene"
+     },
+     "body": {
+      "sw": "Simamisha gari mahali salama mbali na hatari ya ziada, washa taa za dharura (hazard), weka pembetatu za tahadhari na zima injini za magari yaliyohusika (epuka uvutaji sigara/cheche za moto).",
+      "en": "Stop in a safe place away from further danger, switch on hazard lights, place warning triangles and switch off the engines of the vehicles involved (no smoking or sparks)."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kuwasaidia majeruhi",
+      "en": "Helping the injured"
+     },
+     "body": {
+      "sw": "Tathmini hali kwa utulivu, usimhamishe majeruhi vibaya isipokuwa kama kuna hatari ya moja kwa moja kama moto, zuia kutokwa damu nyingi kwa shinikizo safi, na fariki/tuliza majeruhi ukisubiri msaada.",
+      "en": "Assess calmly, do not move a casualty unless there is direct danger such as fire, stop heavy bleeding with clean pressure, and comfort the casualty while waiting for help."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kutoa taarifa za dharura",
+      "en": "Reporting an emergency"
+     },
+     "body": {
+      "sw": "Piga simu namba za dharura (polisi/trafiki, ambulansi, zimamoto) ukitoa mahali kamili pa ajali, idadi ya magari/majeruhi na hali ilivyo.",
+      "en": "Call the emergency numbers (police/traffic, ambulance, fire) giving the exact location, the number of vehicles and casualties and the situation."
+     }
+    },
+    {
+     "title": {
+      "sw": "Usalama wa eneo la ajali",
+      "en": "Keeping the scene safe"
+     },
+     "body": {
+      "sw": "Linda eneo lisilete ajali nyingine, usivuruge ushahidi wa ajali bila sababu ya kuokoa maisha, na shirikiana na mamlaka husika.",
+      "en": "Protect the scene from further accidents, do not disturb evidence except to save lives, and cooperate with the authorities."
+     }
+    }
+   ],
+   "chapters": [
+    "8"
+   ]
+  },
+  {
+   "id": 14,
+   "hours": 6,
+   "practical": false,
+   "title": {
+    "sw": "Magari ya manual na automatic",
+    "en": "Manual and Automatic Cars"
+   },
+   "theme": {
+    "sw": "Mfumo wa Uendeshaji",
+    "en": "Transmission systems"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Tofauti ya manual na automatic",
+      "en": "Manual versus automatic"
+     },
+     "body": {
+      "sw": "Gari la manual lina kanyagio la klachi (clutch) na lever ya kuchagua gia mwenyewe; gari la automatic hubadilisha gia zenyewe kupitia mfumo wa otomatiki na lina makanyagio mawili tu (breki na gesi).",
+      "en": "A manual car has a clutch pedal and a gear lever you move yourself; an automatic changes gear by itself and has only two pedals (brake and accelerator)."
+     }
+    },
+    {
+     "title": {
+      "sw": "Matumizi ya clutch",
+      "en": "Using the clutch"
+     },
+     "body": {
+      "sw": "Kwenye gari la manual, kanyaga klachi chini kabisa unapobadilisha gia au kusimama kabisa ili injini isizime, na iachilie polepole hadi eneo la kushika (bite point) huku ukiongeza gesi kwa utulivu.",
+      "en": "In a manual car, press the clutch fully when changing gear or stopping completely so the engine does not stall, and release it slowly to the bite point while gently adding power."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kubadilisha gia",
+      "en": "Changing gear"
+     },
+     "body": {
+      "sw": "Chagua gia inayolingana na kasi na hali ya barabara (gia ya chini kwa kuanza, kupanda au kushuka mteremko mkali; gia za juu kwa mwendo wa kawaida/kasi).",
+      "en": "Choose the gear that suits the speed and road (low gears to start, climb or descend steep hills; high gears for normal speed)."
+     }
+    },
+    {
+     "title": {
+      "sw": "Automatic transmission",
+      "en": "Automatic transmission"
+     },
+     "body": {
+      "sw": "Fahamu nafasi za gia: P (Park/Egesha), R (Reverse/Rudi Nyuma), N (Neutral/Huru), D (Drive/Endesha Mbele), na L/S/M (gia za chini/michezo/mwongozo inapohitajika). Tumia mguu wa kulia pekee kwa breki na gesi.",
+      "en": "Know the gear positions: P (Park), R (Reverse), N (Neutral), D (Drive) and L/S/M (low/sport/manual when needed). Use only your right foot for brake and accelerator."
+     }
+    },
+    {
+     "title": {
+      "sw": "Makosa ya kawaida ya matumizi",
+      "en": "Common mistakes"
+     },
+     "body": {
+      "sw": "Kuweka mguu juu ya klachi muda wote (clutch riding), kuweka gia ya P au R gari likiwa bado linatembea, au kutumia mguu wa kushoto kukanyaga breki kwenye gari la automatic.",
+      "en": "Resting a foot on the clutch all the time (clutch riding), selecting P or R while the car is still moving, or braking with the left foot in an automatic."
+     }
+    }
+   ],
+   "chapters": []
+  },
+  {
+   "id": 15,
+   "hours": 70,
+   "practical": true,
+   "title": {
+    "sw": "Mafunzo ya vitendo barabarani",
+    "en": "Practical Road Training"
+   },
+   "theme": {
+    "sw": "Uendeshaji Halisi",
+    "en": "Real-world driving"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Kuendesha maeneo ya mjini",
+      "en": "Driving in town"
+     },
+     "body": {
+      "sw": "Kukabiliana na msongamano wa magari, makutano mengi, taa za barabarani, vivuko vya watembea kwa miguu, mabasi/pikipiki na maeneo yenye shule au masoko.",
+      "en": "Handle heavy traffic, many junctions, traffic lights, pedestrian crossings, buses and motorcycles, and areas with schools or markets."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kuendesha barabara kuu",
+      "en": "Driving on highways"
+     },
+     "body": {
+      "sw": "Kudumisha mwendo salama, umbali mrefu wa kufuata, usomaji wa alama za umbali/njia na utulivu wakati wa upepo au magari makubwa.",
+      "en": "Keep a safe speed and long following distance, read distance and direction signs, and stay calm in wind or near large vehicles."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kupishana",
+      "en": "Meeting oncoming traffic"
+     },
+     "body": {
+      "sw": "Kupishana kwa usalama na magari yanayokuja upande wa pili kwenye barabara pana, nyembamba, zenye mstari au zisizo na mstari wa kati.",
+      "en": "Pass oncoming vehicles safely on wide and narrow roads, with or without a centre line."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kupita magari",
+      "en": "Overtaking"
+     },
+     "body": {
+      "sw": "Kutekeleza upitaji (overtake) kwa kufuata hatua zote za usalama na kuahirisha upitaji pindi hali inapotia shaka.",
+      "en": "Carry out overtaking following every safety step, and hold back whenever the situation is in doubt."
+     }
+    },
+    {
+     "title": {
+      "sw": "Kutumia alama na ishara",
+      "en": "Using signs and signals"
+     },
+     "body": {
+      "sw": "Kutafsiri na kutii alama za barabarani, ishara za taa, michoro ya lami na maelekezo ya askari kwa wakati.",
+      "en": "Read and obey road signs, traffic lights, road markings and police instructions in time."
+     }
+    },
+    {
+     "title": {
+      "sw": "Maegesho katika mazingira halisi",
+      "en": "Parking in real conditions"
+     },
+     "body": {
+      "sw": "Kuegesha kwa usahihi katika maeneo halisi ya mjini na maegesho ya umma bila kugusa magari mengine wala kuzuia njia.",
+      "en": "Park accurately in real town streets and public car parks without touching other vehicles or blocking the road."
+     }
+    }
+   ],
+   "chapters": [
+    "13",
+    "6"
+   ]
+  },
+  {
+   "id": 16,
+   "hours": 6,
+   "practical": false,
+   "title": {
+    "sw": "Tathmini na mitihani ya udereva",
+    "en": "Driving Assessment and Tests"
+   },
+   "theme": {
+    "sw": "Upimaji wa Uwezo",
+    "en": "Testing ability"
+   },
+   "topics": [
+    {
+     "title": {
+      "sw": "Mtihani wa nadharia",
+      "en": "Theory test"
+     },
+     "body": {
+      "sw": "Hupima uelewa wa sheria za barabarani, alama/ishara/michoro, udereva wa kujihami, mifumo ya gari, huduma ya kwanza na maadili.",
+      "en": "Tests understanding of road traffic law, signs, signals and markings, defensive driving, vehicle systems, first aid and ethics."
+     }
+    },
+    {
+     "title": {
+      "sw": "Mtihani wa vitendo",
+      "en": "Practical test"
+     },
+     "body": {
+      "sw": "Hupima ukaguzi wa awali, urekebishaji wa kiti/vioo/mkanda, uondokaji salama, udhibiti wa usukani/gia/breki, kuangalia vioo na blind spot, kubadili njia, maegesho na uendeshaji salama barabarani.",
+      "en": "Tests initial checks, adjusting seat, mirrors and belt, moving off safely, control of steering, gears and brakes, mirror and blind-spot checks, changing lanes, parking and safe road driving."
+     }
+    },
+    {
+     "title": {
+      "sw": "Marekebisho ya makosa",
+      "en": "Correcting mistakes"
+     },
+     "body": {
+      "sw": "Kupitia maoni ya mkufunzi au mtahini, kutambua udhaifu uliopo (k.m. kutokagua bega, mwendo usio thabiti au maegesho yasiyo sahihi) na kufanya mazoezi ya ziada kurekebisha.",
+      "en": "Use feedback from the instructor or examiner to find weak points (for example not checking over the shoulder, unsteady speed or poor parking) and practise more to fix them."
+     }
+    },
+    {
+     "title": {
+      "sw": "Maandalizi ya mtihani wa leseni",
+      "en": "Preparing for the licence test"
+     },
+     "body": {
+      "sw": "Lala vizuri kabla ya siku ya mtihani, fika mapema ukiwa na nyaraka zinazohitajika, vaa nguo na viatu vinavyofaa kuendeshea, na endesha kwa utulivu na umakini.",
+      "en": "Sleep well before test day, arrive early with the required documents, wear suitable clothes and shoes for driving, and drive calmly and attentively."
+     }
+    }
+   ],
+   "chapters": []
+  }
+ ]
+}

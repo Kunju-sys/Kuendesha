@@ -1,0 +1,114 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:kuendesha/data/content.dart';
+import 'package:kuendesha/logic/mock_test.dart';
+
+Content loadContent() {
+  Map<String, dynamic> j(String f) => jsonDecode(File('assets/content/$f').readAsStringSync());
+  return Content.fromJson(j('modules.json'), j('book.json'), j('questions.json'));
+}
+
+void main() {
+  final c = loadContent();
+
+  test('content has 16 modules, book chapters and the question bank', () {
+    expect(c.modules.length, 16);
+    expect(c.modules.every((m) => m.topics.isNotEmpty), isTrue);
+    expect(c.modules.every((m) => m.topics.every((t) => t.title.en.isNotEmpty && t.body.sw.isNotEmpty)), isTrue);
+    for (final m in c.modules) {
+      for (final ch in m.chapters) {
+        expect(c.chapters.containsKey(ch), isTrue, reason: 'module ${m.id} links missing chapter $ch');
+      }
+    }
+    expect(c.questions.length, greaterThanOrEqualTo(150));
+    expect(c.format.total, 50);
+    expect(c.format.minutes, 120);
+    expect(c.format.passPercent, 70);
+  });
+
+  test('draft questions are not usable for a test until approved', () {
+    final approved = c.questions.where((q) => q.status == 'approved').toList();
+    final missing = missingForTest(approved, c.format);
+    if (approved.isEmpty) expect(missing.length, 4);
+  });
+
+  test('mock test follows the official format: 20 + 10 + 10 + 10 = 50', () {
+    final t = buildMockTest(c.questions, c.format, seed: 1);
+    expect(t.mcq.length, 20);
+    expect(t.trueFalse.length, 10);
+    expect(t.matching.fold<int>(0, (a, m) => a + m.left.length), 10);
+    expect(t.shortAnswer.length, 10);
+    expect(t.total, 50);
+    expect(t.minutes, 120);
+    // shuffled answers still point at the right option
+    for (final m in t.mcq) {
+      expect(m.options[m.answer], m.q.options[m.q.answer as int]);
+    }
+    for (final m in t.matching) {
+      for (var i = 0; i < m.left.length; i++) {
+        expect(m.right[m.answer[i]], m.q.pairs[i].right);
+      }
+    }
+  });
+
+  test('a perfect paper scores 50/50 and passes; an empty paper fails', () {
+    final t = buildMockTest(c.questions, c.format, seed: 7);
+    final a = MockAnswers(t);
+    for (var i = 0; i < t.mcq.length; i++) {
+      a.mcq[i] = t.mcq[i].answer;
+    }
+    for (var i = 0; i < t.trueFalse.length; i++) {
+      a.trueFalse[i] = t.trueFalse[i].answer as bool;
+    }
+    for (var i = 0; i < t.matching.length; i++) {
+      for (var j = 0; j < t.matching[i].left.length; j++) {
+        a.matching[i][j] = t.matching[i].answer[j];
+      }
+    }
+    for (var i = 0; i < t.shortAnswer.length; i++) {
+      a.shortAnswer[i] = t.shortAnswer[i].keywordsSw.join(' ');
+    }
+    final r = scoreMockTest(t, a);
+    expect(r.score, 50);
+    expect(r.passed, isTrue);
+
+    final empty = scoreMockTest(t, MockAnswers(t));
+    expect(empty.score, 0);
+    expect(empty.passed, isFalse);
+    expect(empty.wrongByModule.values.fold<int>(0, (s, x) => s + x), 50);
+  });
+
+  test('pass mark is 35 of 50', () {
+    final t = buildMockTest(c.questions, c.format, seed: 3);
+    final a = MockAnswers(t);
+    // 20 MCQ + 10 T/F + 5 matching right = 35
+    for (var i = 0; i < t.mcq.length; i++) {
+      a.mcq[i] = t.mcq[i].answer;
+    }
+    for (var i = 0; i < t.trueFalse.length; i++) {
+      a.trueFalse[i] = t.trueFalse[i].answer as bool;
+    }
+    for (var j = 0; j < t.matching[0].left.length; j++) {
+      a.matching[0][j] = t.matching[0].answer[j];
+    }
+    expect(scoreMockTest(t, a).score, 35);
+    expect(scoreMockTest(t, a).passed, isTrue);
+    a.mcq[0] = (t.mcq[0].answer + 1) % t.mcq[0].options.length;
+    expect(scoreMockTest(t, a).passed, isFalse);
+  });
+
+  test('short answers are marked by key words in Kiswahili or English', () {
+    final q = c.questions.firstWhere((q) => q.id == 'SA001');
+    expect(markShort(q, 'Uangalifu, nidhamu na uvumilivu'), 1);
+    expect(markShort(q, 'nidhamu tu'), 0);
+    expect(markShort(q, 'Carefulness, discipline and patience'), 1);
+    expect(markShort(q, ''), 0);
+  });
+
+  test('not enough questions is reported', () {
+    expect(() => buildMockTest(c.questions.where((q) => q.type != QType.matching).toList(), c.format),
+        throwsA(isA<NotEnoughQuestions>()));
+  });
+}

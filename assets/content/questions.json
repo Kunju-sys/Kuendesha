@@ -1,0 +1,4802 @@
+{
+"version": 1,
+"country": "TZ",
+"licence_class": "B",
+"test_format": {
+"mcq": 20,
+"true_false": 10,
+"matching_items": 10,
+"short_answer": 10,
+"minutes": 120,
+"pass_percent": 70
+},
+"questions": [
+{
+"id": "MC001",
+"type": "mcq",
+"module": 1,
+"question": {
+"sw": "Sifa muhimu zaidi ya dereva bora ni ipi?",
+"en": "Which is the most important quality of a good driver?"
+},
+"options": [
+{
+"sw": "Kuendesha kwa kasi",
+"en": "Driving fast"
+},
+{
+"sw": "Kuzingatia sheria za barabarani",
+"en": "Obeying road traffic rules"
+},
+{
+"sw": "Kuwa na gari jipya",
+"en": "Having a new car"
+},
+{
+"sw": "Kupiga honi mara kwa mara",
+"en": "Hooting often"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Kuzingatia sheria ndiyo sifa muhimu zaidi ya dereva bora.",
+"en": "Obeying the rules is the most important quality of a good driver."
+},
+"source": "Kanuni za Udereva Sura 1.3",
+"status": "draft"
+},
+{
+"id": "MC002",
+"type": "mcq",
+"module": 1,
+"question": {
+"sw": "Dereva anayefika kwenye taa nyekundu na hakuna magari mengine anatakiwa:",
+"en": "A driver reaching a red light when no other vehicles are around should:"
+},
+"options": [
+{
+"sw": "Kupita kwa tahadhari",
+"en": "Pass carefully"
+},
+{
+"sw": "Kupiga honi kisha kupita",
+"en": "Hoot and then pass"
+},
+{
+"sw": "Kusimama hadi taa iwe kijani",
+"en": "Stop until the light turns green"
+},
+{
+"sw": "Kupunguza mwendo tu",
+"en": "Only slow down"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Dereva bora husimama kwenye taa nyekundu hata kama hakuna magari.",
+"en": "A good driver stops at a red light even when there is no traffic."
+},
+"source": "Kanuni za Udereva Sura 1.3",
+"status": "draft"
+},
+{
+"id": "MC003",
+"type": "mcq",
+"module": 1,
+"question": {
+"sw": "Dereva mwingine akikukata ghafla barabarani, dereva bora:",
+"en": "If another driver suddenly cuts in front of you, a good driver:"
+},
+"options": [
+{
+"sw": "Humfuata ili amwonye",
+"en": "Chases them to warn them"
+},
+{
+"sw": "Hupunguza mwendo na kuepuka ugomvi",
+"en": "Slows down and avoids conflict"
+},
+{
+"sw": "Hupiga honi kwa hasira",
+"en": "Hoots angrily"
+},
+{
+"sw": "Humzuia asipite",
+"en": "Blocks them"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Uvumilivu hupunguza ajali zinazotokana na hasira.",
+"en": "Patience reduces crashes caused by anger."
+},
+"source": "Kanuni za Udereva Sura 1.3",
+"status": "draft"
+},
+{
+"id": "MC004",
+"type": "mcq",
+"module": 1,
+"question": {
+"sw": "Udereva wa kujihami unamaanisha:",
+"en": "Defensive driving means:"
+},
+"options": [
+{
+"sw": "Kuendesha kwa hofu",
+"en": "Driving fearfully"
+},
+{
+"sw": "Kutarajia makosa ya wengine na kuchukua tahadhari mapema",
+"en": "Anticipating others' mistakes and acting early"
+},
+{
+"sw": "Kuendesha polepole kila wakati",
+"en": "Always driving slowly"
+},
+{
+"sw": "Kuwazuia wengine wasikupite",
+"en": "Stopping others from overtaking"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Dereva wa kujihami hutarajia makosa ya wengine.",
+"en": "A defensive driver anticipates others' mistakes."
+},
+"source": "Kanuni za Udereva Sura 1.3; Kitabu cha Wanafunzi Moduli 9",
+"status": "draft"
+},
+{
+"id": "MC005",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Leseni ya kujifunzia udereva (learner) nchini Tanzania ni halali kwa muda gani?",
+"en": "How long is a learner driving licence valid in Tanzania?"
+},
+"options": [
+{
+"sw": "Mwezi 1",
+"en": "1 month"
+},
+{
+"sw": "Miezi 3",
+"en": "3 months"
+},
+{
+"sw": "Miezi 6",
+"en": "6 months"
+},
+{
+"sw": "Mwaka 1",
+"en": "1 year"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Leseni ya kujifunzia ni halali kwa miezi mitatu na inaweza kuhuishwa.",
+"en": "A learner licence is valid for three months and can be renewed."
+},
+"source": "Road Traffic Act Cap.168 s.26",
+"status": "draft"
+},
+{
+"id": "MC006",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Mwanafunzi anaweza kuomba mtihani wa udereva baada ya muda gani tangu apate leseni ya kujifunzia?",
+"en": "How soon after first getting a learner licence can a learner apply for the driving test?"
+},
+"options": [
+{
+"sw": "Siku 7",
+"en": "7 days"
+},
+{
+"sw": "Mwezi 1",
+"en": "1 month"
+},
+{
+"sw": "Miezi 3",
+"en": "3 months"
+},
+{
+"sw": "Miezi 6",
+"en": "6 months"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Mtihani unaweza kuombwa mwezi mmoja baada ya leseni ya kujifunzia kutolewa.",
+"en": "The test can be applied for one month after the learner licence is first issued."
+},
+"source": "Road Traffic Act Cap.168 s.28",
+"status": "draft"
+},
+{
+"id": "MC007",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Mwenye leseni ya kujifunzia anaruhusiwa kuendesha gari akiwa:",
+"en": "A learner licence holder may drive a car when:"
+},
+"options": [
+{
+"sw": "Peke yake mchana",
+"en": "Alone during the day"
+},
+{
+"sw": "Na mkufunzi/dereva mwenye leseni halali karibu yake",
+"en": "With a licensed instructor/driver beside them"
+},
+{
+"sw": "Na rafiki yeyote",
+"en": "With any friend"
+},
+{
+"sw": "Barabara kuu pekee",
+"en": "Only on highways"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Mwanafunzi lazima aendeshe chini ya usimamizi wa mwenye leseni.",
+"en": "A learner must drive under the supervision of a licence holder."
+},
+"source": "Road Traffic Act Cap.168 s.26, s.43",
+"status": "draft"
+},
+{
+"id": "MC008",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Leseni kamili ya udereva Tanzania ni halali kwa muda gani?",
+"en": "How long is a full Tanzanian driving licence valid?"
+},
+"options": [
+{
+"sw": "Mwaka 1",
+"en": "1 year"
+},
+{
+"sw": "Miaka 3",
+"en": "3 years"
+},
+{
+"sw": "Miaka 5",
+"en": "5 years"
+},
+{
+"sw": "Miaka 10",
+"en": "10 years"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Leseni ya udereva ni halali kwa miaka mitano.",
+"en": "A driving licence is valid for five years."
+},
+"source": "Road Traffic Act Cap.168 s.30",
+"status": "draft"
+},
+{
+"id": "MC009",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Daraja la leseni linaloruhusu kuendesha gari binafsi (private car) ni:",
+"en": "The licence class for driving a private car is:"
+},
+"options": [
+{
+"sw": "A",
+"en": "A"
+},
+{
+"sw": "B",
+"en": "B"
+},
+{
+"sw": "D",
+"en": "D"
+},
+{
+"sw": "E",
+"en": "E"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Daraja B ni kwa magari binafsi.",
+"en": "Class B covers private motor vehicles."
+},
+"source": "TRA licence classes",
+"status": "draft"
+},
+{
+"id": "MC010",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Kuendesha gari bila leseni halali ni:",
+"en": "Driving without a valid licence is:"
+},
+"options": [
+{
+"sw": "Kosa dogo lisilo na adhabu",
+"en": "A minor matter with no penalty"
+},
+{
+"sw": "Kosa la kisheria",
+"en": "An offence under the law"
+},
+{
+"sw": "Ruhusa kwa safari fupi",
+"en": "Allowed for short trips"
+},
+{
+"sw": "Ruhusa ukiwa na bima",
+"en": "Allowed if you have insurance"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Kuendesha bila leseni au nje ya daraja lako ni kosa la kisheria.",
+"en": "Driving without a licence or outside your class is an offence."
+},
+"source": "Kitabu cha Wanafunzi Moduli 2",
+"status": "draft"
+},
+{
+"id": "MC011",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Ipi kati ya hizi SI adhabu ya makosa ya barabarani?",
+"en": "Which of these is NOT a penalty for traffic offences?"
+},
+"options": [
+{
+"sw": "Faini",
+"en": "A fine"
+},
+{
+"sw": "Kufungiwa leseni",
+"en": "Licence suspension"
+},
+{
+"sw": "Kupewa leseni ya daraja la juu",
+"en": "Being given a higher licence class"
+},
+{
+"sw": "Kifungo",
+"en": "Imprisonment"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Adhabu ni pamoja na faini, kufungiwa/kufutiwa leseni, kifungo na onyo.",
+"en": "Penalties include fines, suspension or cancellation, prison and warnings."
+},
+"source": "Kanuni za Udereva Sura 11.5",
+"status": "draft"
+},
+{
+"id": "MC012",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Kutojua sheria za barabarani:",
+"en": "Not knowing the road traffic law:"
+},
+"options": [
+{
+"sw": "Humwondolea dereva hatia",
+"en": "Excuses the driver"
+},
+{
+"sw": "Hakumwondolei dereva uwajibikaji",
+"en": "Does not excuse the driver"
+},
+{
+"sw": "Hupunguza faini kwa nusu",
+"en": "Halves the fine"
+},
+{
+"sw": "Ni ruhusa kwa wanafunzi",
+"en": "Is allowed for learners"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Kisheria, kutojua sheria hakumwondolei mtu uwajibikaji.",
+"en": "Legally, ignorance of the law is no excuse."
+},
+"source": "Kanuni za Udereva Sura 12.2",
+"status": "draft"
+},
+{
+"id": "MC013",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Mwendo wa juu katika eneo la makazi/mjini (built-up area) usipokuwa na alama nyingine ni:",
+"en": "Unless a sign says otherwise, the speed limit in a built-up area is:"
+},
+"options": [
+{
+"sw": "km 30 kwa saa",
+"en": "30 km/h"
+},
+{
+"sw": "km 50 kwa saa",
+"en": "50 km/h"
+},
+{
+"sw": "km 80 kwa saa",
+"en": "80 km/h"
+},
+{
+"sw": "km 100 kwa saa",
+"en": "100 km/h"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Sheria inaweka km 50/saa kwenye maeneo ya makazi isipokuwa alama ikielekeza vinginevyo.",
+"en": "The law sets 50 km/h in built-up areas unless signed otherwise."
+},
+"source": "Road Traffic Act Cap.168 s.62",
+"status": "draft"
+},
+{
+"id": "MC014",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Tanzania magari huendeshwa upande gani wa barabara?",
+"en": "On which side of the road do vehicles drive in Tanzania?"
+},
+"options": [
+{
+"sw": "Kulia",
+"en": "Right"
+},
+{
+"sw": "Kushoto",
+"en": "Left"
+},
+{
+"sw": "Katikati",
+"en": "Middle"
+},
+{
+"sw": "Upande wowote",
+"en": "Either side"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Tanzania hutumia uendeshaji wa upande wa kushoto.",
+"en": "Tanzania uses left-hand traffic."
+},
+"source": "Kitabu cha Wanafunzi Moduli 3",
+"status": "draft"
+},
+{
+"id": "MC015",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Kwenye barabara yenye njia nyingi kwa mwelekeo mmoja, njia ya kulia hutumika kwa:",
+"en": "On a road with several lanes in one direction, the right lane is used for:"
+},
+"options": [
+{
+"sw": "Kuegesha",
+"en": "Parking"
+},
+{
+"sw": "Kupita magari au kujiandaa kugeuka kulia",
+"en": "Overtaking or preparing to turn right"
+},
+{
+"sw": "Magari mazito pekee",
+"en": "Heavy vehicles only"
+},
+{
+"sw": "Kusimama kupumzika",
+"en": "Stopping to rest"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Njia ya kushoto ni kwa mwendo wa kawaida; ya kulia kwa kupita au kugeuka kulia.",
+"en": "Keep left for normal driving; the right lane is for overtaking or turning right."
+},
+"source": "Kitabu cha Wanafunzi Moduli 3",
+"status": "draft"
+},
+{
+"id": "MC016",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Ni wapi HAIRUHUSIWI kupita gari lingine?",
+"en": "Where must you NOT overtake?"
+},
+"options": [
+{
+"sw": "Barabara iliyonyooka yenye mwonekano mzuri",
+"en": "On a straight road with clear view"
+},
+{
+"sw": "Kwenye kona kali au kilima",
+"en": "On a sharp bend or a hill crest"
+},
+{
+"sw": "Barabara ya njia mbili iliyo wazi",
+"en": "On a clear dual carriageway"
+},
+{
+"sw": "Mahali palipo na mstari uliokatika",
+"en": "Where the centre line is broken"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Usipite kwenye kona kali, vilima, njia panda au mstari usioruhusu.",
+"en": "Do not overtake on bends, hills, junctions or where lines forbid it."
+},
+"source": "Kitabu cha Wanafunzi Moduli 3",
+"status": "draft"
+},
+{
+"id": "MC017",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Kabla ya kupita gari lingine, dereva anatakiwa KWANZA:",
+"en": "Before overtaking, a driver should FIRST:"
+},
+"options": [
+{
+"sw": "Kuongeza mwendo ghafla",
+"en": "Speed up suddenly"
+},
+{
+"sw": "Kuhakikisha mbele ni wazi na kukagua vioo",
+"en": "Make sure the road ahead is clear and check mirrors"
+},
+{
+"sw": "Kupiga honi mfululizo",
+"en": "Hoot continuously"
+},
+{
+"sw": "Kuzima taa",
+"en": "Switch off the lights"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Hakikisha mwonekano ni wazi, kagua vioo na bega, washa ishara mapema.",
+"en": "Check the road is clear, check mirrors and shoulder, signal early."
+},
+"source": "Kitabu cha Wanafunzi Moduli 3",
+"status": "draft"
+},
+{
+"id": "MC018",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Unapoegesha gari, ni lazima:",
+"en": "When you park, you must:"
+},
+"options": [
+{
+"sw": "Kuacha injini ikiwaka",
+"en": "Leave the engine running"
+},
+{
+"sw": "Kuvuta breki ya mkono na kuweka gia salama",
+"en": "Apply the handbrake and leave it in a safe gear"
+},
+{
+"sw": "Kuegesha kwenye kivuko cha watembea kwa miguu",
+"en": "Park on a pedestrian crossing"
+},
+{
+"sw": "Kuegesha kwenye kona",
+"en": "Park on a corner"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Egesha mahali panaporuhusiwa, vuta breki ya mkono na weka gia salama.",
+"en": "Park where allowed, pull the handbrake and select a safe gear."
+},
+"source": "Kitabu cha Wanafunzi Moduli 3",
+"status": "draft"
+},
+{
+"id": "MC019",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Katika makutano yasiyo na alama wala askari, kipaumbele hupewa gari linalotoka:",
+"en": "At a junction with no signs or police officer, priority goes to the vehicle coming from:"
+},
+"options": [
+{
+"sw": "Kushoto",
+"en": "The left"
+},
+{
+"sw": "Kulia",
+"en": "The right"
+},
+{
+"sw": "Nyuma",
+"en": "Behind"
+},
+{
+"sw": "Gari kubwa zaidi",
+"en": "The bigger vehicle"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Toa kipaumbele kwa gari linalotoka upande wa kulia.",
+"en": "Give way to the vehicle from the right."
+},
+"source": "Kanuni za Udereva Sura 6.1",
+"status": "draft"
+},
+{
+"id": "MC020",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Unapofika kwenye mzunguko (roundabout), kipaumbele ni kwa:",
+"en": "When you arrive at a roundabout, priority is given to:"
+},
+"options": [
+{
+"sw": "Magari yanayoingia",
+"en": "Vehicles entering"
+},
+{
+"sw": "Magari yaliyo tayari ndani ya mzunguko",
+"en": "Vehicles already on the roundabout"
+},
+{
+"sw": "Gari linaloendeshwa kwa kasi",
+"en": "The fastest vehicle"
+},
+{
+"sw": "Pikipiki pekee",
+"en": "Motorcycles only"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Magari yanayoingia husubiri magari yaliyo ndani ya mzunguko.",
+"en": "Entering vehicles wait for those already on the roundabout."
+},
+"source": "Kanuni za Udereva Sura 6.4",
+"status": "draft"
+},
+{
+"id": "MC021",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Unapotaka kutoka kwenye mzunguko, unatakiwa kuwasha:",
+"en": "When you want to leave a roundabout, you should switch on:"
+},
+"options": [
+{
+"sw": "Kiashiria cha kulia",
+"en": "The right indicator"
+},
+{
+"sw": "Kiashiria cha kushoto",
+"en": "The left indicator"
+},
+{
+"sw": "Taa za hatari (hazard)",
+"en": "Hazard lights"
+},
+{
+"sw": "Taa za mbali",
+"en": "High beam"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Tumia ishara ya kushoto kuonyesha unatoka.",
+"en": "Use the left indicator to show you are leaving."
+},
+"source": "Kanuni za Udereva Sura 6.4",
+"status": "draft"
+},
+{
+"id": "MC022",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Ukisikia king'ora na kuona taa za gari la wagonjwa nyuma yako, unatakiwa:",
+"en": "When you hear a siren and see an ambulance's lights behind you, you should:"
+},
+"options": [
+{
+"sw": "Kuongeza mwendo ili ulikimbie",
+"en": "Speed up to stay ahead"
+},
+{
+"sw": "Kusimama katikati ya barabara",
+"en": "Stop in the middle of the road"
+},
+{
+"sw": "Kutoa njia kwa usalama kwa kusogea pembeni",
+"en": "Give way safely by moving to the side"
+},
+{
+"sw": "Kuendelea kama kawaida",
+"en": "Carry on as normal"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Vyombo vya dharura vina kipaumbele; toa njia kwa utulivu na usalama.",
+"en": "Emergency vehicles have priority; give way calmly and safely."
+},
+"source": "Kanuni za Udereva Sura 6.3",
+"status": "draft"
+},
+{
+"id": "MC023",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Watembea kwa miguu wanaovuka kwenye kivuko (zebra crossing) wana:",
+"en": "Pedestrians on a zebra crossing have:"
+},
+"options": [
+{
+"sw": "Kipaumbele; dereva asimame wavuke",
+"en": "Priority; the driver should stop for them"
+},
+{
+"sw": "Kosa la kuzuia magari",
+"en": "No right to block traffic"
+},
+{
+"sw": "Ruhusa usiku pekee",
+"en": "Priority only at night"
+},
+{
+"sw": "Kipaumbele kama hakuna magari tu",
+"en": "Priority only if no cars are coming"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Dereva apunguze mwendo na asimame ili watembea kwa miguu wavuke salama.",
+"en": "The driver should slow down and stop to let pedestrians cross."
+},
+"source": "Kanuni za Udereva Sura 6.2",
+"status": "draft"
+},
+{
+"id": "MC024",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama za onyo kwa kawaida zina umbo gani?",
+"en": "What shape are warning signs usually?"
+},
+"options": [
+{
+"sw": "Duara",
+"en": "Circle"
+},
+{
+"sw": "Pembetatu",
+"en": "Triangle"
+},
+{
+"sw": "Mstatili",
+"en": "Rectangle"
+},
+{
+"sw": "Pembe nane",
+"en": "Octagon"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Alama za onyo huwa pembetatu yenye ncha juu.",
+"en": "Warning signs are triangles pointing up."
+},
+"source": "Kanuni za Udereva Sura 3.2",
+"status": "draft"
+},
+{
+"id": "MC025",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama za amri (za lazima au marufuku) mara nyingi zina umbo gani?",
+"en": "What shape are regulatory (order) signs usually?"
+},
+"options": [
+{
+"sw": "Duara",
+"en": "Circle"
+},
+{
+"sw": "Pembetatu",
+"en": "Triangle"
+},
+{
+"sw": "Mshale",
+"en": "Arrow"
+},
+{
+"sw": "Nyota",
+"en": "Star"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Alama za amri mara nyingi ni duara.",
+"en": "Regulatory signs are usually circular."
+},
+"source": "Kanuni za Udereva Sura 3.3",
+"status": "draft"
+},
+{
+"id": "MC026",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama za maelekezo/taarifa (k.m. hospitali, mafuta) mara nyingi ni za rangi gani?",
+"en": "Information signs (e.g. hospital, fuel) are usually which colours?"
+},
+"options": [
+{
+"sw": "Bluu, kijani au nyeupe",
+"en": "Blue, green or white"
+},
+{
+"sw": "Nyekundu tupu",
+"en": "All red"
+},
+{
+"sw": "Nyeusi",
+"en": "Black"
+},
+{
+"sw": "Zambarau",
+"en": "Purple"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Alama za maelekezo huwa mstatili wa bluu, kijani au nyeupe.",
+"en": "Information signs are rectangles in blue, green or white."
+},
+"source": "Kanuni za Udereva Sura 3.4",
+"status": "draft"
+},
+{
+"id": "MC027",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama ya STOP inamtaka dereva:",
+"en": "A STOP sign requires the driver to:"
+},
+"options": [
+{
+"sw": "Kupunguza mwendo tu",
+"en": "Only slow down"
+},
+{
+"sw": "Kusimama kabisa kabla ya kuendelea",
+"en": "Stop completely before going on"
+},
+{
+"sw": "Kupiga honi",
+"en": "Hoot"
+},
+{
+"sw": "Kuongeza mwendo",
+"en": "Speed up"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Dereva lazima asimame kabisa kwenye alama ya STOP.",
+"en": "The driver must come to a complete stop at a STOP sign."
+},
+"source": "Kanuni za Udereva Sura 3.3",
+"status": "draft"
+},
+{
+"id": "MC028",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Taa ya njano (manjano) kwenye taa za barabarani inamaanisha:",
+"en": "An amber (yellow) traffic light means:"
+},
+"options": [
+{
+"sw": "Ongeza mwendo upite",
+"en": "Speed up to get through"
+},
+{
+"sw": "Jiandae kusimama",
+"en": "Get ready to stop"
+},
+{
+"sw": "Simama na zima injini",
+"en": "Stop and switch off"
+},
+{
+"sw": "Watembea kwa miguu wavuke",
+"en": "Pedestrians may cross"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Njano humaanisha jiandae kusimama, isipokuwa kama tayari uko ndani ya makutano na ni salama.",
+"en": "Amber means prepare to stop, unless you are already in the junction and it is safe."
+},
+"source": "Kitabu cha Wanafunzi Moduli 4",
+"status": "draft"
+},
+{
+"id": "MC029",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Taa nyekundu inamaanisha:",
+"en": "A red light means:"
+},
+"options": [
+{
+"sw": "Simama nyuma ya mstari wa kusimama",
+"en": "Stop behind the stop line"
+},
+{
+"sw": "Endelea kwa tahadhari",
+"en": "Go on carefully"
+},
+{
+"sw": "Pinda kushoto tu",
+"en": "Turn left only"
+},
+{
+"sw": "Punguza mwendo",
+"en": "Slow down"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Nyekundu humaanisha simama kabisa kabla ya mstari wa kusimama.",
+"en": "Red means stop completely before the stop line."
+},
+"source": "Kanuni za Udereva Sura 4.1",
+"status": "draft"
+},
+{
+"id": "MC030",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Taa ya barabarani ikionyesha kijani lakini askari wa trafiki anakuonyesha usimame, unatakiwa:",
+"en": "If the traffic light is green but a traffic officer signals you to stop, you should:"
+},
+"options": [
+{
+"sw": "Kufuata taa",
+"en": "Follow the light"
+},
+{
+"sw": "Kufuata maelekezo ya askari",
+"en": "Follow the officer"
+},
+{
+"sw": "Kupiga honi",
+"en": "Hoot"
+},
+{
+"sw": "Kugeuka nyuma",
+"en": "Turn back"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Amri ya askari wa trafiki inatangulia taa na alama zote.",
+"en": "A traffic officer's signal overrides lights and signs."
+},
+"source": "Kanuni za Udereva Sura 4.2",
+"status": "draft"
+},
+{
+"id": "MC031",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Askari wa trafiki akinyoosha mkono juu, maana yake ni:",
+"en": "When a traffic officer raises one arm straight up, it means:"
+},
+"options": [
+{
+"sw": "Endelea mbele",
+"en": "Go ahead"
+},
+{
+"sw": "Simama mara moja",
+"en": "Stop immediately"
+},
+{
+"sw": "Punguza mwendo",
+"en": "Slow down"
+},
+{
+"sw": "Geuka kulia",
+"en": "Turn right"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Mkono ulionyoshwa juu humaanisha magari yote yasimame.",
+"en": "A raised arm means all traffic must stop."
+},
+"source": "Kanuni za Udereva Sura 4.2",
+"status": "draft"
+},
+{
+"id": "MC032",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Mlio mmoja mrefu wa filimbi ya askari wa trafiki unamaanisha:",
+"en": "One long blast of a traffic officer's whistle means:"
+},
+"options": [
+{
+"sw": "Endelea",
+"en": "Go"
+},
+{
+"sw": "Simama",
+"en": "Stop"
+},
+{
+"sw": "Washa taa",
+"en": "Switch on lights"
+},
+{
+"sw": "Geuka",
+"en": "Turn"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Mlio mmoja mfupi: endelea; mlio mmoja mrefu: simama.",
+"en": "One short blast: go; one long blast: stop."
+},
+"source": "Kanuni za Udereva Sura 4.2",
+"status": "draft"
+},
+{
+"id": "MC033",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Milia nyeupe na nyeusi ya kuvuka barabara (zebra) inaonyesha:",
+"en": "White stripes across the road (zebra) show:"
+},
+"options": [
+{
+"sw": "Eneo la maegesho",
+"en": "A parking area"
+},
+{
+"sw": "Kivuko cha watembea kwa miguu",
+"en": "A pedestrian crossing"
+},
+{
+"sw": "Mwisho wa barabara",
+"en": "End of the road"
+},
+{
+"sw": "Eneo la mabasi",
+"en": "A bus stop"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Zebra crossing ni kivuko cha watembea kwa miguu.",
+"en": "A zebra crossing is a pedestrian crossing."
+},
+"source": "Kitabu cha Wanafunzi Moduli 4",
+"status": "draft"
+},
+{
+"id": "MC034",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama ya onyo ya 'watoto/shule' inakutaka:",
+"en": "A 'children/school' warning sign asks you to:"
+},
+"options": [
+{
+"sw": "Kupiga honi",
+"en": "Hoot"
+},
+{
+"sw": "Kupunguza mwendo na kuwa tayari kusimama",
+"en": "Slow down and be ready to stop"
+},
+{
+"sw": "Kuegesha",
+"en": "Park"
+},
+{
+"sw": "Kuongeza mwendo",
+"en": "Speed up"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Punguza mwendo kabla ya eneo la onyo na uangalie watoto.",
+"en": "Slow down before the hazard and watch for children."
+},
+"source": "Kanuni za Udereva Sura 3.2",
+"status": "draft"
+},
+{
+"id": "MC035",
+"type": "mcq",
+"module": 5,
+"question": {
+"sw": "Kazi ya mfumo wa kupooza (cooling system) ni:",
+"en": "The cooling system's job is to:"
+},
+"options": [
+{
+"sw": "Kuchaji betri",
+"en": "Charge the battery"
+},
+{
+"sw": "Kuzuia injini kupata joto kupita kiasi",
+"en": "Stop the engine overheating"
+},
+{
+"sw": "Kusimamisha gari",
+"en": "Stop the car"
+},
+{
+"sw": "Kuwasha taa",
+"en": "Power the lights"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Rejeta, maji/coolant, pampu na thermostat hudhibiti joto la injini.",
+"en": "The radiator, coolant, pump and thermostat control engine temperature."
+},
+"source": "Kitabu cha Wanafunzi Moduli 5",
+"status": "draft"
+},
+{
+"id": "MC036",
+"type": "mcq",
+"module": 5,
+"question": {
+"sw": "Sehemu ipi huchaji betri wakati injini inawaka?",
+"en": "Which part charges the battery while the engine runs?"
+},
+"options": [
+{
+"sw": "Rejeta",
+"en": "Radiator"
+},
+{
+"sw": "Alternator",
+"en": "Alternator"
+},
+{
+"sw": "Thermostat",
+"en": "Thermostat"
+},
+{
+"sw": "Klachi",
+"en": "Clutch"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Alternator huzalisha umeme na kuchaji betri.",
+"en": "The alternator produces electricity and charges the battery."
+},
+"source": "Kitabu cha Wanafunzi Moduli 5",
+"status": "draft"
+},
+{
+"id": "MC037",
+"type": "mcq",
+"module": 5,
+"question": {
+"sw": "Mfumo wa breki wa ABS husaidia:",
+"en": "An ABS braking system helps to:"
+},
+"options": [
+{
+"sw": "Kuongeza mwendo",
+"en": "Increase speed"
+},
+{
+"sw": "Kuzuia magurudumu kujifunga wakati wa breki kali",
+"en": "Stop wheels locking under hard braking"
+},
+{
+"sw": "Kupoza injini",
+"en": "Cool the engine"
+},
+{
+"sw": "Kuokoa mafuta",
+"en": "Save fuel"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "ABS huzuia magurudumu kujifunga ili dereva aweze kuendelea kuongoza gari.",
+"en": "ABS prevents wheel lock so the driver can still steer."
+},
+"source": "Kitabu cha Wanafunzi Moduli 5",
+"status": "draft"
+},
+{
+"id": "MC038",
+"type": "mcq",
+"module": 5,
+"question": {
+"sw": "Kazi ya injini ni:",
+"en": "The engine's job is to:"
+},
+"options": [
+{
+"sw": "Kubadilisha nishati ya mafuta kuwa nguvu ya kuzungusha magurudumu",
+"en": "Turn fuel energy into power that turns the wheels"
+},
+{
+"sw": "Kuhifadhi umeme",
+"en": "Store electricity"
+},
+{
+"sw": "Kuchuja hewa ya ndani",
+"en": "Filter cabin air"
+},
+{
+"sw": "Kuongoza magurudumu",
+"en": "Steer the wheels"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Injini hubadilisha nishati ya kemikali ya mafuta kuwa nishati ya mitambo.",
+"en": "The engine turns fuel's chemical energy into mechanical energy."
+},
+"source": "Kitabu cha Wanafunzi Moduli 5",
+"status": "draft"
+},
+{
+"id": "MC039",
+"type": "mcq",
+"module": 6,
+"question": {
+"sw": "Kiwango cha mafuta ya injini kinapaswa kukaguliwa gari likiwa:",
+"en": "Engine oil level should be checked when the car is:"
+},
+"options": [
+{
+"sw": "Linatembea",
+"en": "Moving"
+},
+{
+"sw": "Mahali tambarare na limepoa",
+"en": "On level ground and cool"
+},
+{
+"sw": "Kwenye mteremko",
+"en": "On a slope"
+},
+{
+"sw": "Injini ikiwa na joto kali",
+"en": "With a very hot engine"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Kagua mafuta na maji gari likiwa tambarare na limepoa.",
+"en": "Check fluids on level ground with the engine cool."
+},
+"source": "Kitabu cha Wanafunzi Moduli 6",
+"status": "draft"
+},
+{
+"id": "MC040",
+"type": "mcq",
+"module": 6,
+"question": {
+"sw": "Ipi SI sehemu ya vifaa vya dharura ndani ya gari?",
+"en": "Which is NOT part of a car's emergency kit?"
+},
+"options": [
+{
+"sw": "Pembetatu za tahadhari",
+"en": "Warning triangles"
+},
+{
+"sw": "Kizima-moto",
+"en": "Fire extinguisher"
+},
+{
+"sw": "Kisanduku cha huduma ya kwanza",
+"en": "First aid kit"
+},
+{
+"sw": "Spika za muziki",
+"en": "Music speakers"
+}
+],
+"answer": 3,
+"explanation": {
+"sw": "Vifaa vya dharura ni pembetatu, kizima-moto, first aid kit, jeki, spana na tochi.",
+"en": "The kit is triangles, extinguisher, first aid kit, jack, wheel spanner and torch."
+},
+"source": "Kitabu cha Wanafunzi Moduli 6",
+"status": "draft"
+},
+{
+"id": "MC041",
+"type": "mcq",
+"module": 6,
+"question": {
+"sw": "Kwenye tairi, dereva anatakiwa kukagua:",
+"en": "On a tyre, the driver should check:"
+},
+"options": [
+{
+"sw": "Rangi yake",
+"en": "Its colour"
+},
+{
+"sw": "Shinikizo la hewa na kina cha unyayo (tread)",
+"en": "Air pressure and tread depth"
+},
+{
+"sw": "Jina la kampuni",
+"en": "The brand name"
+},
+{
+"sw": "Bei yake",
+"en": "Its price"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Kagua shinikizo la hewa (pamoja na tairi la akiba), tread na mipasuko.",
+"en": "Check pressure (including the spare), tread and cuts."
+},
+"source": "Kitabu cha Wanafunzi Moduli 6",
+"status": "draft"
+},
+{
+"id": "MC042",
+"type": "mcq",
+"module": 6,
+"question": {
+"sw": "Ukaguzi wa gari kabla ya safari husaidia:",
+"en": "A pre-trip vehicle check helps to:"
+},
+"options": [
+{
+"sw": "Kugundua hitilafu mapema na kuzuia ajali",
+"en": "Find faults early and prevent crashes"
+},
+{
+"sw": "Kuongeza kasi ya gari",
+"en": "Increase the car's speed"
+},
+{
+"sw": "Kuepuka kulipa ushuru",
+"en": "Avoid paying tax"
+},
+{
+"sw": "Kupunguza abiria",
+"en": "Reduce passengers"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Ukaguzi hugundua hitilafu kabla hazijasababisha kuharibika njiani au ajali.",
+"en": "Checks find faults before they cause breakdowns or crashes."
+},
+"source": "Kanuni za Udereva Sura 5.1",
+"status": "draft"
+},
+{
+"id": "MC043",
+"type": "mcq",
+"module": 7,
+"question": {
+"sw": "Usukani unapaswa kushikwa kwa mikono miwili katika nafasi ya:",
+"en": "The steering wheel should be held with both hands at:"
+},
+"options": [
+{
+"sw": "Saa 12 na saa 6",
+"en": "12 and 6 o'clock"
+},
+{
+"sw": "Saa 9 na saa 3",
+"en": "9 and 3 o'clock"
+},
+{
+"sw": "Saa 11 na saa 1",
+"en": "11 and 1 o'clock"
+},
+{
+"sw": "Mkono mmoja chini",
+"en": "One hand at the bottom"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Shika usukani saa 9 na saa 3 (au saa 8 na saa 4).",
+"en": "Hold the wheel at 9 and 3 (or 8 and 4)."
+},
+"source": "Kitabu cha Wanafunzi Moduli 7",
+"status": "draft"
+},
+{
+"id": "MC044",
+"type": "mcq",
+"module": 7,
+"question": {
+"sw": "Kwenye gari la manual, mguu wa kushoto hutumika kwa:",
+"en": "In a manual car, the left foot is used for:"
+},
+"options": [
+{
+"sw": "Breki",
+"en": "The brake"
+},
+{
+"sw": "Gesi",
+"en": "The accelerator"
+},
+{
+"sw": "Klachi",
+"en": "The clutch"
+},
+{
+"sw": "Breki ya mkono",
+"en": "The handbrake"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Mguu wa kulia ni wa breki na gesi; wa kushoto ni wa klachi.",
+"en": "Right foot for brake and accelerator; left foot for clutch."
+},
+"source": "Kitabu cha Wanafunzi Moduli 7",
+"status": "draft"
+},
+{
+"id": "MC045",
+"type": "mcq",
+"module": 7,
+"question": {
+"sw": "Mkanda wa usalama unapaswa kulala:",
+"en": "A seat belt should lie:"
+},
+"options": [
+{
+"sw": "Shingoni",
+"en": "Across the neck"
+},
+{
+"sw": "Tambarare kwenye kifua na nyonga",
+"en": "Flat across the chest and hips"
+},
+{
+"sw": "Chini ya mkono",
+"en": "Under the arm"
+},
+{
+"sw": "Nyuma ya mgongo",
+"en": "Behind the back"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Mkanda ulale tambarare kwenye kifua na nyonga bila kujipinda.",
+"en": "The belt should lie flat across chest and hips, not twisted."
+},
+"source": "Kitabu cha Wanafunzi Moduli 7",
+"status": "draft"
+},
+{
+"id": "MC046",
+"type": "mcq",
+"module": 7,
+"question": {
+"sw": "Kabla ya kuwasha gari, gia inapaswa kuwa:",
+"en": "Before starting the engine, the gear should be in:"
+},
+"options": [
+{
+"sw": "Gia ya nne",
+"en": "Fourth gear"
+},
+{
+"sw": "Huru (N) au Park (P)",
+"en": "Neutral (N) or Park (P)"
+},
+{
+"sw": "Reverse (R)",
+"en": "Reverse (R)"
+},
+{
+"sw": "Drive (D)",
+"en": "Drive (D)"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Hakikisha gia iko N au P na breki imekanyagwa kabla ya kuwasha.",
+"en": "Make sure the gear is in N or P with the brake on before starting."
+},
+"source": "Kitabu cha Wanafunzi Moduli 7",
+"status": "draft"
+},
+{
+"id": "MC047",
+"type": "mcq",
+"module": 8,
+"question": {
+"sw": "Eneo ambalo dereva hawezi kuliona kwenye vioo linaitwa:",
+"en": "The area a driver cannot see in the mirrors is called the:"
+},
+"options": [
+{
+"sw": "Blind spot",
+"en": "Blind spot"
+},
+{
+"sw": "Dashibodi",
+"en": "Dashboard"
+},
+{
+"sw": "Bite point",
+"en": "Bite point"
+},
+{
+"sw": "Zebra",
+"en": "Zebra"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Geuza bega kutazama blind spot kabla ya kuondoka au kubadilisha njia.",
+"en": "Turn your head to check the blind spot before moving off or changing lanes."
+},
+"source": "Kitabu cha Wanafunzi Moduli 8",
+"status": "draft"
+},
+{
+"id": "MC048",
+"type": "mcq",
+"module": 8,
+"question": {
+"sw": "Kabla ya kurudi nyuma (reverse), dereva anatakiwa:",
+"en": "Before reversing, the driver should:"
+},
+"options": [
+{
+"sw": "Kusimamisha gari kabisa na kukagua mazingira yote",
+"en": "Stop completely and check all around"
+},
+{
+"sw": "Kuongeza mwendo",
+"en": "Speed up"
+},
+{
+"sw": "Kutazama mbele tu",
+"en": "Look only ahead"
+},
+{
+"sw": "Kuzima taa",
+"en": "Switch off lights"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Simama kabisa, weka gia R, kagua pande zote na rudi polepole.",
+"en": "Stop, select R, check all round and reverse slowly."
+},
+"source": "Kitabu cha Wanafunzi Moduli 8",
+"status": "draft"
+},
+{
+"id": "MC049",
+"type": "mcq",
+"module": 9,
+"question": {
+"sw": "Kanuni ya sekunde 12 inamtaka dereva:",
+"en": "The 12-second rule asks the driver to:"
+},
+"options": [
+{
+"sw": "Kusimama sekunde 12 kila makutano",
+"en": "Stop for 12 seconds at every junction"
+},
+{
+"sw": "Kutazama mbele eneo atakalofika baada ya sekunde 12",
+"en": "Look ahead to where they will be in 12 seconds"
+},
+{
+"sw": "Kubadilisha gia kila sekunde 12",
+"en": "Change gear every 12 seconds"
+},
+{
+"sw": "Kupiga honi kila sekunde 12",
+"en": "Hoot every 12 seconds"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Tazama mbali mbele ili kutambua hatari mapema.",
+"en": "Scan far ahead to spot hazards early."
+},
+"source": "Kitabu cha Wanafunzi Moduli 9",
+"status": "draft"
+},
+{
+"id": "MC050",
+"type": "mcq",
+"module": 9,
+"question": {
+"sw": "Unapaswa kuendesha kwa mwendo unaokuwezesha:",
+"en": "You should drive at a speed that lets you:"
+},
+"options": [
+{
+"sw": "Kufika haraka iwezekanavyo",
+"en": "Arrive as fast as possible"
+},
+{
+"sw": "Kusimama salama ndani ya umbali unaouona wazi mbele",
+"en": "Stop safely within the distance you can see is clear"
+},
+{
+"sw": "Kupita kila gari",
+"en": "Overtake every car"
+},
+{
+"sw": "Kutumia gia ya juu tu",
+"en": "Use only top gear"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Dhibiti mwendo ili uweze kusimama ndani ya umbali unaouona.",
+"en": "Control speed so you can stop within the distance you can see."
+},
+"source": "Kitabu cha Wanafunzi Moduli 9",
+"status": "draft"
+},
+{
+"id": "MC051",
+"type": "mcq",
+"module": 9,
+"question": {
+"sw": "Umbali kati ya gari lako na la mbele unapaswa kuongezwa wakati wa:",
+"en": "You should increase the gap to the vehicle ahead when:"
+},
+"options": [
+{
+"sw": "Mvua, giza au msongamano",
+"en": "It is raining, dark or congested"
+},
+{
+"sw": "Barabara ikiwa kavu na wazi",
+"en": "The road is dry and clear"
+},
+{
+"sw": "Ukiwa umechelewa",
+"en": "You are late"
+},
+{
+"sw": "Gari la mbele ni dogo",
+"en": "The car ahead is small"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Ongeza umbali mvua, giza au msongamano unapokuwepo.",
+"en": "Increase the gap in rain, darkness or congestion."
+},
+"source": "Kitabu cha Wanafunzi Moduli 9",
+"status": "draft"
+},
+{
+"id": "MC052",
+"type": "mcq",
+"module": 10,
+"question": {
+"sw": "Usiku, unapokutana na gari linalokuja mbele yako unatakiwa kutumia:",
+"en": "At night, when meeting an oncoming vehicle, you should use:"
+},
+"options": [
+{
+"sw": "Mwanga mrefu (high beam)",
+"en": "High beam"
+},
+{
+"sw": "Mwanga mfupi (low beam)",
+"en": "Low beam"
+},
+{
+"sw": "Kuzima taa",
+"en": "No lights"
+},
+{
+"sw": "Taa za hatari",
+"en": "Hazard lights"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Tumia mwanga mfupi unapokutana au kufuata gari lingine.",
+"en": "Use low beam when meeting or following another vehicle."
+},
+"source": "Kitabu cha Wanafunzi Moduli 10",
+"status": "draft"
+},
+{
+"id": "MC053",
+"type": "mcq",
+"module": 10,
+"question": {
+"sw": "Wakati wa mvua, dereva anatakiwa:",
+"en": "When it rains, the driver should:"
+},
+"options": [
+{
+"sw": "Kuongeza mwendo",
+"en": "Speed up"
+},
+{
+"sw": "Kupunguza mwendo na kuongeza umbali wa kufuata",
+"en": "Slow down and increase following distance"
+},
+{
+"sw": "Kufunga breki ghafla mara kwa mara",
+"en": "Brake suddenly often"
+},
+{
+"sw": "Kuzima vifuta kioo",
+"en": "Switch off the wipers"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Punguza mwendo, washa taa na vifuta kioo, ongeza umbali na epuka breki za ghafla.",
+"en": "Slow down, use lights and wipers, leave more space, avoid harsh braking."
+},
+"source": "Kitabu cha Wanafunzi Moduli 10",
+"status": "draft"
+},
+{
+"id": "MC054",
+"type": "mcq",
+"module": 10,
+"question": {
+"sw": "Unaposhuka mteremko mrefu, unatakiwa:",
+"en": "When going down a long steep hill, you should:"
+},
+"options": [
+{
+"sw": "Kutumia gia ya chini ili injini isaidie kuzuia kasi",
+"en": "Use a low gear so the engine helps hold the speed"
+},
+{
+"sw": "Kuweka gia huru (N)",
+"en": "Put the car in neutral"
+},
+{
+"sw": "Kuzima injini",
+"en": "Switch off the engine"
+},
+{
+"sw": "Kutumia breki mfululizo pekee",
+"en": "Rely only on the brakes the whole way"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Gia ya chini huzuia breki kuchoka.",
+"en": "A low gear stops the brakes overheating."
+},
+"source": "Kitabu cha Wanafunzi Moduli 10; Kanuni za Udereva Sura 7",
+"status": "draft"
+},
+{
+"id": "MC055",
+"type": "mcq",
+"module": 10,
+"question": {
+"sw": "Gari likipita kwenye maji mengi yaliyotuama kwa kasi linaweza:",
+"en": "Driving fast through standing water can make a car:"
+},
+"options": [
+{
+"sw": "Kupoteza mshiko wa barabara (aquaplaning)",
+"en": "Lose grip on the road (aquaplaning)"
+},
+{
+"sw": "Kuokoa mafuta",
+"en": "Save fuel"
+},
+{
+"sw": "Kupata nguvu zaidi",
+"en": "Gain more power"
+},
+{
+"sw": "Kuwa salama zaidi",
+"en": "Become safer"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Epuka maji mengi yaliyotuama ili kuzuia aquaplaning.",
+"en": "Avoid standing water to prevent aquaplaning."
+},
+"source": "Kitabu cha Wanafunzi Moduli 10",
+"status": "draft"
+},
+{
+"id": "MC056",
+"type": "mcq",
+"module": 10,
+"question": {
+"sw": "Kwenye safari ndefu, dereva anashauriwa kupumzika kila baada ya:",
+"en": "On long journeys, a driver is advised to rest every:"
+},
+"options": [
+{
+"sw": "Dakika 15",
+"en": "15 minutes"
+},
+{
+"sw": "Saa 2 hadi 3",
+"en": "2 to 3 hours"
+},
+{
+"sw": "Saa 8",
+"en": "8 hours"
+},
+{
+"sw": "Hakuna haja",
+"en": "Never"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Pumzika kila saa 2–3 au unapohisi uchovu.",
+"en": "Rest every 2–3 hours or when you feel tired."
+},
+"source": "Kanuni za Udereva Sura 7; Kitabu cha Wanafunzi Moduli 11",
+"status": "draft"
+},
+{
+"id": "MC057",
+"type": "mcq",
+"module": 11,
+"question": {
+"sw": "Ajali nyingi za barabarani husababishwa na:",
+"en": "Most road crashes are caused by:"
+},
+"options": [
+{
+"sw": "Makosa ya binadamu",
+"en": "Human error"
+},
+{
+"sw": "Wanyama",
+"en": "Animals"
+},
+{
+"sw": "Magari mapya",
+"en": "New cars"
+},
+{
+"sw": "Alama nyingi",
+"en": "Too many signs"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Sehemu kubwa ya ajali hutokana na makosa ya kibinadamu.",
+"en": "Most crashes come from human error."
+},
+"source": "Kanuni za Udereva Sura 1.3; Kitabu cha Wanafunzi Moduli 11",
+"status": "draft"
+},
+{
+"id": "MC058",
+"type": "mcq",
+"module": 11,
+"question": {
+"sw": "Kiwango cha juu cha pombe kinachoruhusiwa kisheria kwenye damu ya dereva ni:",
+"en": "The legal blood alcohol limit for a driver is:"
+},
+"options": [
+{
+"sw": "mg 20 kwa ml 100",
+"en": "20 mg per 100 ml"
+},
+{
+"sw": "mg 80 kwa ml 100",
+"en": "80 mg per 100 ml"
+},
+{
+"sw": "mg 150 kwa ml 100",
+"en": "150 mg per 100 ml"
+},
+{
+"sw": "Hakuna kikomo",
+"en": "There is no limit"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Sheria inaweka kikomo cha mg 80 kwa ml 100 za damu; salama zaidi ni kutokunywa kabisa.",
+"en": "The law sets 80 mg per 100 ml of blood; safest is not to drink at all."
+},
+"source": "Road Traffic Act Cap.168 s.60",
+"status": "draft"
+},
+{
+"id": "MC059",
+"type": "mcq",
+"module": 11,
+"question": {
+"sw": "Kutumia simu ya mkononi wakati wa kuendesha:",
+"en": "Using a mobile phone while driving:"
+},
+"options": [
+{
+"sw": "Ni salama ukiwa kwenye foleni",
+"en": "Is safe in traffic"
+},
+{
+"sw": "Huondoa umakini wa macho, mikono na akili",
+"en": "Takes your eyes, hands and mind off driving"
+},
+{
+"sw": "Ni sawa kwa ujumbe mfupi",
+"en": "Is fine for short texts"
+},
+{
+"sw": "Husaidia kukaa macho",
+"en": "Helps you stay alert"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Simu husababisha distracted driving hata kwa sekunde chache.",
+"en": "Phones cause distracted driving even for a few seconds."
+},
+"source": "Kitabu cha Wanafunzi Moduli 11",
+"status": "draft"
+},
+{
+"id": "MC060",
+"type": "mcq",
+"module": 11,
+"question": {
+"sw": "Pombe na dawa za kulevya huathiri dereva kwa:",
+"en": "Alcohol and drugs affect a driver by:"
+},
+"options": [
+{
+"sw": "Kuongeza umakini",
+"en": "Improving concentration"
+},
+{
+"sw": "Kupunguza uwezo wa kufikiri, kuona na kufanya maamuzi",
+"en": "Reducing thinking, vision and judgement"
+},
+{
+"sw": "Kuongeza nguvu za macho",
+"en": "Sharpening eyesight"
+},
+{
+"sw": "Kupunguza uchovu",
+"en": "Reducing tiredness"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Hupunguza uwezo wa kufikiri haraka na huongeza tabia ya kuchukua hatari.",
+"en": "They slow thinking and increase risk-taking."
+},
+"source": "Kanuni za Udereva Sura 5.4",
+"status": "draft"
+},
+{
+"id": "MC061",
+"type": "mcq",
+"module": 11,
+"question": {
+"sw": "Kufunga mkanda wa usalama ni lazima kwa:",
+"en": "Wearing a seat belt is required for:"
+},
+"options": [
+{
+"sw": "Dereva pekee",
+"en": "The driver only"
+},
+{
+"sw": "Dereva na abiria wote",
+"en": "The driver and all passengers"
+},
+{
+"sw": "Abiria wa mbele pekee",
+"en": "Front passenger only"
+},
+{
+"sw": "Safari ndefu tu",
+"en": "Long trips only"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Ni lazima kwa dereva na abiria wote kufunga mkanda.",
+"en": "The driver and all passengers must wear seat belts."
+},
+"source": "Kanuni za Udereva Sura 5.5",
+"status": "draft"
+},
+{
+"id": "MC062",
+"type": "mcq",
+"module": 12,
+"question": {
+"sw": "Hasira za barabarani (road rage) zinapaswa kuepukwa kwa:",
+"en": "Road rage should be avoided by:"
+},
+"options": [
+{
+"sw": "Kujibu uchokozi",
+"en": "Responding to provocation"
+},
+{
+"sw": "Kupumua kwa utulivu na kuacha nafasi ya usalama",
+"en": "Breathing calmly and leaving a safe gap"
+},
+{
+"sw": "Kumfuata dereva mkosaji",
+"en": "Following the offending driver"
+},
+{
+"sw": "Kupiga honi mfululizo",
+"en": "Hooting continuously"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Epuka kubishana; tulia na acha nafasi ya usalama.",
+"en": "Avoid arguing; stay calm and keep a safe gap."
+},
+"source": "Kitabu cha Wanafunzi Moduli 12",
+"status": "draft"
+},
+{
+"id": "MC063",
+"type": "mcq",
+"module": 12,
+"question": {
+"sw": "Dereva mwenye nidhamu hufuata sheria:",
+"en": "A disciplined driver follows the rules:"
+},
+"options": [
+{
+"sw": "Akiona askari tu",
+"en": "Only when police are present"
+},
+{
+"sw": "Muda wote hata bila kusimamiwa",
+"en": "At all times, even unsupervised"
+},
+{
+"sw": "Mchana pekee",
+"en": "Only by day"
+},
+{
+"sw": "Mjini pekee",
+"en": "Only in town"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Nidhamu ni kufuata kanuni hata pasipo askari au kamera.",
+"en": "Discipline means obeying rules even with no police or camera."
+},
+"source": "Kitabu cha Wanafunzi Moduli 12",
+"status": "draft"
+},
+{
+"id": "MC064",
+"type": "mcq",
+"module": 12,
+"question": {
+"sw": "Honi inapaswa kutumika kwa:",
+"en": "The horn should be used to:"
+},
+"options": [
+{
+"sw": "Kuonyesha hasira",
+"en": "Show anger"
+},
+{
+"sw": "Kutoa tahadhari",
+"en": "Give a warning"
+},
+{
+"sw": "Kuwasalimia marafiki",
+"en": "Greet friends"
+},
+{
+"sw": "Kuharakisha magari mbele",
+"en": "Hurry cars in front"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Honi ni kwa tahadhari, si kwa hasira.",
+"en": "The horn is for warning, not anger."
+},
+"source": "Kanuni za Udereva Sura 4.3",
+"status": "draft"
+},
+{
+"id": "MC065",
+"type": "mcq",
+"module": 13,
+"question": {
+"sw": "Hatua ya kwanza kabisa dereva anatakiwa kuchukua ajali inapotokea ni:",
+"en": "The very first step a driver should take when an accident happens is:"
+},
+"options": [
+{
+"sw": "Kukimbia eneo la ajali",
+"en": "Run away from the scene"
+},
+{
+"sw": "Kupiga simu kwa rafiki",
+"en": "Call a friend"
+},
+{
+"sw": "Kutulia na kuhakikisha usalama",
+"en": "Stay calm and make the scene safe"
+},
+{
+"sw": "Kuondoa gari bila tahadhari",
+"en": "Move the car without care"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Tulia kwanza na hakikisha eneo ni salama.",
+"en": "Stay calm and make the scene safe first."
+},
+"source": "Kanuni za Udereva Sura 8.7 Swali 1",
+"status": "draft"
+},
+{
+"id": "MC066",
+"type": "mcq",
+"module": 13,
+"question": {
+"sw": "Ni ipi sababu muhimu ya kuripoti ajali polisi?",
+"en": "What is an important reason to report an accident to police?"
+},
+"options": [
+{
+"sw": "Kuepuka gharama za bima",
+"en": "To avoid insurance costs"
+},
+{
+"sw": "Kuwezesha haki na uchunguzi kufanyika",
+"en": "To allow justice and investigation"
+},
+{
+"sw": "Kumlinda dereva pekee",
+"en": "To protect only the driver"
+},
+{
+"sw": "Kuepuka hasira za watu",
+"en": "To avoid people's anger"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Kuripoti huwezesha uchunguzi, fidia na takwimu za usalama.",
+"en": "Reporting enables investigation, compensation and safety statistics."
+},
+"source": "Kanuni za Udereva Sura 8.7 Swali 2",
+"status": "draft"
+},
+{
+"id": "MC067",
+"type": "mcq",
+"module": 13,
+"question": {
+"sw": "Kuzuia damu kuvuja ni sehemu ya:",
+"en": "Stopping bleeding is part of:"
+},
+"options": [
+{
+"sw": "Adhabu ya kisheria",
+"en": "A legal penalty"
+},
+{
+"sw": "Huduma ya kwanza",
+"en": "First aid"
+},
+{
+"sw": "Uchunguzi wa polisi",
+"en": "Police investigation"
+},
+{
+"sw": "Makosa ya kuepuka",
+"en": "Mistakes to avoid"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Huduma ya kwanza ni msaada wa awali kwa majeruhi.",
+"en": "First aid is the initial help given to the injured."
+},
+"source": "Kanuni za Udereva Sura 8.7 Swali 3",
+"status": "draft"
+},
+{
+"id": "MC068",
+"type": "mcq",
+"module": 13,
+"question": {
+"sw": "Majeruhi wa ajali hapaswi kuhamishwa ISIPOKUWA:",
+"en": "An injured casualty should NOT be moved UNLESS:"
+},
+"options": [
+{
+"sw": "Kuna hatari ya moja kwa moja kama moto",
+"en": "There is immediate danger such as fire"
+},
+{
+"sw": "Anaomba maji",
+"en": "They ask for water"
+},
+{
+"sw": "Ni usiku",
+"en": "It is night"
+},
+{
+"sw": "Gari lako ni jipya",
+"en": "Your car is new"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Usimhamishe majeruhi isipokuwa kuna hatari kama moto.",
+"en": "Do not move a casualty unless there is danger such as fire."
+},
+"source": "Kitabu cha Wanafunzi Moduli 13",
+"status": "draft"
+},
+{
+"id": "MC069",
+"type": "mcq",
+"module": 13,
+"question": {
+"sw": "Katika eneo la ajali, pembetatu za tahadhari huwekwa ili:",
+"en": "At a crash scene, warning triangles are placed to:"
+},
+"options": [
+{
+"sw": "Kupamba eneo",
+"en": "Decorate the area"
+},
+{
+"sw": "Kuonya magari mengine na kuzuia ajali nyingine",
+"en": "Warn other traffic and prevent another crash"
+},
+{
+"sw": "Kuonyesha mahali pa kuegesha",
+"en": "Mark parking"
+},
+{
+"sw": "Kuzuia polisi",
+"en": "Keep police away"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Washa hazard na weka pembetatu ili kulinda eneo.",
+"en": "Use hazards and triangles to protect the scene."
+},
+"source": "Kitabu cha Wanafunzi Moduli 13",
+"status": "draft"
+},
+{
+"id": "MC070",
+"type": "mcq",
+"module": 13,
+"question": {
+"sw": "Unapopiga simu ya dharura baada ya ajali, taarifa muhimu zaidi ni:",
+"en": "When calling emergency services after a crash, the most important information is:"
+},
+"options": [
+{
+"sw": "Rangi ya gari lako",
+"en": "Your car's colour"
+},
+{
+"sw": "Mahali kamili pa ajali na idadi ya majeruhi",
+"en": "Exact location and number of injured"
+},
+{
+"sw": "Jina la shule yako ya udereva",
+"en": "Your driving school's name"
+},
+{
+"sw": "Bei ya gari",
+"en": "The car's price"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Toa mahali kamili, idadi ya magari/majeruhi na hali ilivyo.",
+"en": "Give exact location, number of vehicles/injured and the situation."
+},
+"source": "Kitabu cha Wanafunzi Moduli 13",
+"status": "draft"
+},
+{
+"id": "MC071",
+"type": "mcq",
+"module": 13,
+"question": {
+"sw": "Katika kukagua majeruhi, kanuni ya ABC inamaanisha:",
+"en": "When checking a casualty, the ABC rule stands for:"
+},
+"options": [
+{
+"sw": "Airway, Breathing, Circulation",
+"en": "Airway, Breathing, Circulation"
+},
+{
+"sw": "Ambulance, Bandage, Call",
+"en": "Ambulance, Bandage, Call"
+},
+{
+"sw": "Alert, Brake, Check",
+"en": "Alert, Brake, Check"
+},
+{
+"sw": "Arm, Back, Chest",
+"en": "Arm, Back, Chest"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Kagua njia ya hewa, kupumua na mzunguko wa damu.",
+"en": "Check airway, breathing and circulation."
+},
+"source": "Kanuni za Udereva Sura 8.3.3",
+"status": "draft"
+},
+{
+"id": "MC072",
+"type": "mcq",
+"module": 14,
+"question": {
+"sw": "Gari la automatic lina makanyagio mangapi?",
+"en": "How many pedals does an automatic car have?"
+},
+"options": [
+{
+"sw": "Moja",
+"en": "One"
+},
+{
+"sw": "Mawili",
+"en": "Two"
+},
+{
+"sw": "Matatu",
+"en": "Three"
+},
+{
+"sw": "Manne",
+"en": "Four"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Automatic ina breki na gesi tu; haina klachi.",
+"en": "An automatic has only brake and accelerator; no clutch."
+},
+"source": "Kitabu cha Wanafunzi Moduli 14",
+"status": "draft"
+},
+{
+"id": "MC073",
+"type": "mcq",
+"module": 14,
+"question": {
+"sw": "Kwenye gari la automatic, herufi 'P' kwenye gia inamaanisha:",
+"en": "On an automatic gear selector, 'P' means:"
+},
+"options": [
+{
+"sw": "Power",
+"en": "Power"
+},
+{
+"sw": "Park/Egesha",
+"en": "Park"
+},
+{
+"sw": "Pass",
+"en": "Pass"
+},
+{
+"sw": "Pull",
+"en": "Pull"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "P = Park, R = Reverse, N = Neutral, D = Drive.",
+"en": "P = Park, R = Reverse, N = Neutral, D = Drive."
+},
+"source": "Kitabu cha Wanafunzi Moduli 14",
+"status": "draft"
+},
+{
+"id": "MC074",
+"type": "mcq",
+"module": 14,
+"question": {
+"sw": "Kuweka mguu juu ya klachi muda wote (clutch riding):",
+"en": "Resting your foot on the clutch all the time (clutch riding):"
+},
+"options": [
+{
+"sw": "Ni mbinu nzuri",
+"en": "Is good technique"
+},
+{
+"sw": "Ni kosa linaloharibu klachi",
+"en": "Is a mistake that wears the clutch"
+},
+{
+"sw": "Huokoa mafuta",
+"en": "Saves fuel"
+},
+{
+"sw": "Ni lazima mjini",
+"en": "Is required in town"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Clutch riding ni kosa la kawaida la matumizi.",
+"en": "Clutch riding is a common mistake."
+},
+"source": "Kitabu cha Wanafunzi Moduli 14",
+"status": "draft"
+},
+{
+"id": "MC075",
+"type": "mcq",
+"module": 14,
+"question": {
+"sw": "Kwenye gari la automatic, breki inakanyagwa kwa:",
+"en": "In an automatic car, the brake is pressed with:"
+},
+"options": [
+{
+"sw": "Mguu wa kushoto",
+"en": "The left foot"
+},
+{
+"sw": "Mguu wa kulia pekee",
+"en": "The right foot only"
+},
+{
+"sw": "Miguu yote miwili",
+"en": "Both feet"
+},
+{
+"sw": "Mkono",
+"en": "The hand"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Tumia mguu wa kulia pekee kwa breki na gesi.",
+"en": "Use only the right foot for brake and accelerator."
+},
+"source": "Kitabu cha Wanafunzi Moduli 14",
+"status": "draft"
+},
+{
+"id": "MC076",
+"type": "mcq",
+"module": 14,
+"question": {
+"sw": "Gia ya chini kwenye gari la manual hutumika hasa:",
+"en": "A low gear in a manual car is mainly used:"
+},
+"options": [
+{
+"sw": "Kuanza safari, kupanda au kushuka mteremko mkali",
+"en": "To move off, climb or descend steep hills"
+},
+{
+"sw": "Barabara kuu kwa kasi",
+"en": "For fast highway driving"
+},
+{
+"sw": "Kuegesha tu",
+"en": "Only for parking"
+},
+{
+"sw": "Kuokoa mafuta barabara kuu",
+"en": "To save fuel on highways"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Gia ya chini kwa kuanza na miteremko; gia za juu kwa mwendo wa kawaida.",
+"en": "Low gears for moving off and hills; high gears for cruising."
+},
+"source": "Kitabu cha Wanafunzi Moduli 14",
+"status": "draft"
+},
+{
+"id": "TF001",
+"type": "true_false",
+"module": 1,
+"question": {
+"sw": "Udereva unahusisha pia uwajibikaji wa kulinda maisha ya abiria na watumiaji wengine wa barabara.",
+"en": "Driving also includes responsibility for protecting passengers and other road users."
+},
+"answer": true,
+"explanation": {
+"sw": "Udereva si kuendesha tu bali ni uwajibikaji.",
+"en": "Driving is a responsibility, not just operating a car."
+},
+"source": "Kanuni za Udereva Sura 1.1",
+"status": "draft"
+},
+{
+"id": "TF002",
+"type": "true_false",
+"module": 2,
+"question": {
+"sw": "Mwenye leseni ya kujifunzia anaruhusiwa kuendesha gari peke yake.",
+"en": "A learner licence holder may drive a car alone."
+},
+"answer": false,
+"explanation": {
+"sw": "Lazima awe chini ya usimamizi wa mkufunzi au dereva mwenye leseni.",
+"en": "They must be supervised by an instructor or licensed driver."
+},
+"source": "Road Traffic Act Cap.168 s.26",
+"status": "draft"
+},
+{
+"id": "TF003",
+"type": "true_false",
+"module": 2,
+"question": {
+"sw": "Leseni ya kujifunzia nchini Tanzania ni halali kwa miezi mitatu.",
+"en": "A Tanzanian learner licence is valid for three months."
+},
+"answer": true,
+"explanation": {
+"sw": "Ni halali miezi 3 na inaweza kuhuishwa.",
+"en": "It is valid for 3 months and can be renewed."
+},
+"source": "Road Traffic Act Cap.168 s.26",
+"status": "draft"
+},
+{
+"id": "TF004",
+"type": "true_false",
+"module": 2,
+"question": {
+"sw": "Kutofunga mkanda wa usalama si kosa la kisheria.",
+"en": "Not wearing a seat belt is not an offence."
+},
+"answer": false,
+"explanation": {
+"sw": "Kutotumia mkanda au helmet ni kosa la kisheria.",
+"en": "Not wearing a belt or helmet is an offence."
+},
+"source": "Kanuni za Udereva Sura 5.5",
+"status": "draft"
+},
+{
+"id": "TF005",
+"type": "true_false",
+"module": 2,
+"question": {
+"sw": "Kuendesha gari bila bima ni kosa la kisheria.",
+"en": "Driving a vehicle without insurance is an offence."
+},
+"answer": true,
+"explanation": {
+"sw": "Ni kosa la kisheria na nyaraka.",
+"en": "It is a legal and documents offence."
+},
+"source": "Kanuni za Udereva Sura 12.3.5",
+"status": "draft"
+},
+{
+"id": "TF006",
+"type": "true_false",
+"module": 3,
+"question": {
+"sw": "Tanzania magari huendeshwa upande wa kulia wa barabara.",
+"en": "In Tanzania vehicles drive on the right side of the road."
+},
+"answer": false,
+"explanation": {
+"sw": "Tanzania hutumia upande wa kushoto.",
+"en": "Tanzania drives on the left."
+},
+"source": "Kitabu cha Wanafunzi Moduli 3",
+"status": "draft"
+},
+{
+"id": "TF007",
+"type": "true_false",
+"module": 3,
+"question": {
+"sw": "Ni salama kupita gari lingine kwenye kona kali ikiwa uko na haraka.",
+"en": "It is safe to overtake on a sharp bend if you are in a hurry."
+},
+"answer": false,
+"explanation": {
+"sw": "Usipite kwenye kona kali, vilima au njia panda.",
+"en": "Never overtake on bends, hills or junctions."
+},
+"source": "Kitabu cha Wanafunzi Moduli 3",
+"status": "draft"
+},
+{
+"id": "TF008",
+"type": "true_false",
+"module": 3,
+"question": {
+"sw": "Magari yaliyo ndani ya mzunguko (roundabout) yana kipaumbele kuliko yanayoingia.",
+"en": "Vehicles already on a roundabout have priority over those entering."
+},
+"answer": true,
+"explanation": {
+"sw": "Wanaoingia husubiri nafasi.",
+"en": "Entering vehicles wait for a gap."
+},
+"source": "Kanuni za Udereva Sura 6.4",
+"status": "draft"
+},
+{
+"id": "TF009",
+"type": "true_false",
+"module": 3,
+"question": {
+"sw": "Unaruhusiwa kuegesha gari kwenye kivuko cha watembea kwa miguu kwa muda mfupi.",
+"en": "You may park briefly on a pedestrian crossing."
+},
+"answer": false,
+"explanation": {
+"sw": "Usiegeshe kwenye vivuko, kona au njia panda.",
+"en": "Never park on crossings, corners or junctions."
+},
+"source": "Kitabu cha Wanafunzi Moduli 3",
+"status": "draft"
+},
+{
+"id": "TF010",
+"type": "true_false",
+"module": 3,
+"question": {
+"sw": "Mwendo wa juu katika eneo la makazi usipokuwa na alama nyingine ni km 50 kwa saa.",
+"en": "Unless signed otherwise, the speed limit in a built-up area is 50 km/h."
+},
+"answer": true,
+"explanation": {
+"sw": "Sheria inaweka km 50/saa.",
+"en": "The law sets 50 km/h."
+},
+"source": "Road Traffic Act Cap.168 s.62",
+"status": "draft"
+},
+{
+"id": "TF011",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Amri ya askari wa trafiki inatangulia taa za barabarani.",
+"en": "A traffic officer's signal overrides traffic lights."
+},
+"answer": true,
+"explanation": {
+"sw": "Ishara za askari zina kipaumbele kuliko alama na taa.",
+"en": "Officer signals take priority over signs and lights."
+},
+"source": "Kanuni za Udereva Sura 4.2",
+"status": "draft"
+},
+{
+"id": "TF012",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Taa ya njano inamaanisha ongeza mwendo upite haraka.",
+"en": "An amber light means speed up to get through."
+},
+"answer": false,
+"explanation": {
+"sw": "Njano humaanisha jiandae kusimama.",
+"en": "Amber means prepare to stop."
+},
+"source": "Kitabu cha Wanafunzi Moduli 4",
+"status": "draft"
+},
+{
+"id": "TF013",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Alama za maelekezo (information signs) hazilazimishi kama alama za amri.",
+"en": "Information signs are not compulsory like regulatory signs."
+},
+"answer": true,
+"explanation": {
+"sw": "Alama za maelekezo husaidia na kuongoza tu.",
+"en": "Information signs only guide."
+},
+"source": "Kanuni za Udereva Sura 3.4",
+"status": "draft"
+},
+{
+"id": "TF014",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Kwenye alama ya STOP inatosha kupunguza mwendo tu.",
+"en": "At a STOP sign it is enough just to slow down."
+},
+"answer": false,
+"explanation": {
+"sw": "Lazima usimame kabisa.",
+"en": "You must stop completely."
+},
+"source": "Kanuni za Udereva Sura 3.3",
+"status": "draft"
+},
+{
+"id": "TF015",
+"type": "true_false",
+"module": 5,
+"question": {
+"sw": "Mfumo wa kupooza huzuia injini kupata joto kupita kiasi.",
+"en": "The cooling system stops the engine from overheating."
+},
+"answer": true,
+"explanation": {
+"sw": "Rejeta, coolant, pampu na thermostat hudhibiti joto.",
+"en": "Radiator, coolant, pump and thermostat control heat."
+},
+"source": "Kitabu cha Wanafunzi Moduli 5",
+"status": "draft"
+},
+{
+"id": "TF016",
+"type": "true_false",
+"module": 6,
+"question": {
+"sw": "Tairi la akiba halihitaji kukaguliwa.",
+"en": "The spare tyre does not need checking."
+},
+"answer": false,
+"explanation": {
+"sw": "Kagua shinikizo la tairi la akiba pia.",
+"en": "Check the spare tyre's pressure too."
+},
+"source": "Kitabu cha Wanafunzi Moduli 6",
+"status": "draft"
+},
+{
+"id": "TF017",
+"type": "true_false",
+"module": 6,
+"question": {
+"sw": "Kizima-moto ni sehemu ya vifaa vya dharura vya gari.",
+"en": "A fire extinguisher is part of a car's emergency kit."
+},
+"answer": true,
+"explanation": {
+"sw": "Vifaa vya dharura ni pamoja na kizima-moto.",
+"en": "The kit includes an extinguisher."
+},
+"source": "Kitabu cha Wanafunzi Moduli 6",
+"status": "draft"
+},
+{
+"id": "TF018",
+"type": "true_false",
+"module": 7,
+"question": {
+"sw": "Kwenye gari la manual, mguu wa kulia hutumika kwa klachi.",
+"en": "In a manual car, the right foot is used for the clutch."
+},
+"answer": false,
+"explanation": {
+"sw": "Mguu wa kushoto ni wa klachi.",
+"en": "The left foot works the clutch."
+},
+"source": "Kitabu cha Wanafunzi Moduli 7",
+"status": "draft"
+},
+{
+"id": "TF019",
+"type": "true_false",
+"module": 7,
+"question": {
+"sw": "Abiria wote wanapaswa kufunga mkanda wa usalama.",
+"en": "All passengers should wear seat belts."
+},
+"answer": true,
+"explanation": {
+"sw": "Dereva ahakikishe abiria wote wanafunga.",
+"en": "The driver should ensure all passengers buckle up."
+},
+"source": "Kitabu cha Wanafunzi Moduli 7",
+"status": "draft"
+},
+{
+"id": "TF020",
+"type": "true_false",
+"module": 8,
+"question": {
+"sw": "Kabla ya kubadilisha njia, dereva anatakiwa kugeuza bega kutazama blind spot.",
+"en": "Before changing lanes, a driver should look over the shoulder at the blind spot."
+},
+"answer": true,
+"explanation": {
+"sw": "Kagua vioo, washa kiashiria, tazama blind spot.",
+"en": "Check mirrors, signal, check blind spot."
+},
+"source": "Kitabu cha Wanafunzi Moduli 8",
+"status": "draft"
+},
+{
+"id": "TF021",
+"type": "true_false",
+"module": 9,
+"question": {
+"sw": "Dereva wa kujihami hutegemea bahati kuepuka ajali.",
+"en": "A defensive driver relies on luck to avoid crashes."
+},
+"answer": false,
+"explanation": {
+"sw": "Hutabiri hatari na huchukua hatua mapema.",
+"en": "They predict hazards and act early."
+},
+"source": "Kitabu cha Wanafunzi Moduli 9",
+"status": "draft"
+},
+{
+"id": "TF022",
+"type": "true_false",
+"module": 9,
+"question": {
+"sw": "Umbali wa usalama unapaswa kuongezwa wakati wa mvua.",
+"en": "The safe following distance should be increased in rain."
+},
+"answer": true,
+"explanation": {
+"sw": "Barabara huteleza na breki huchukua muda mrefu.",
+"en": "Roads are slippery and braking takes longer."
+},
+"source": "Kanuni za Udereva Sura 5.2",
+"status": "draft"
+},
+{
+"id": "TF023",
+"type": "true_false",
+"module": 10,
+"question": {
+"sw": "Ni sahihi kutumia mwanga mrefu (high beam) unapokutana na gari linalokuja.",
+"en": "It is correct to use high beam when meeting an oncoming vehicle."
+},
+"answer": false,
+"explanation": {
+"sw": "Tumia mwanga mfupi ili usimpofushe dereva mwingine.",
+"en": "Use low beam so you don't dazzle them."
+},
+"source": "Kitabu cha Wanafunzi Moduli 10",
+"status": "draft"
+},
+{
+"id": "TF024",
+"type": "true_false",
+"module": 10,
+"question": {
+"sw": "Unaposhuka mteremko mrefu ni vizuri kuweka gari katika gia huru (N).",
+"en": "Going down a long hill, it is good to put the car in neutral."
+},
+"answer": false,
+"explanation": {
+"sw": "Tumia gia ya chini ili injini isaidie kuzuia kasi.",
+"en": "Use a low gear so the engine helps hold speed."
+},
+"source": "Kitabu cha Wanafunzi Moduli 10",
+"status": "draft"
+},
+{
+"id": "TF025",
+"type": "true_false",
+"module": 10,
+"question": {
+"sw": "Barabara za vumbi huongeza muda wa breki na gari linaweza kuteleza.",
+"en": "Dusty/unpaved roads increase braking distance and the car may skid."
+},
+"answer": true,
+"explanation": {
+"sw": "Punguza mwendo na weka umbali mrefu.",
+"en": "Slow down and leave a longer gap."
+},
+"source": "Kitabu cha Wanafunzi Moduli 10",
+"status": "draft"
+},
+{
+"id": "TF026",
+"type": "true_false",
+"module": 11,
+"question": {
+"sw": "Kutuma ujumbe mfupi kwa simu wakati wa kuendesha ni salama ikiwa ni haraka.",
+"en": "Texting while driving is safe if it is quick."
+},
+"answer": false,
+"explanation": {
+"sw": "Hata sekunde chache huondoa umakini.",
+"en": "Even a few seconds removes attention."
+},
+"source": "Kitabu cha Wanafunzi Moduli 11",
+"status": "draft"
+},
+{
+"id": "TF027",
+"type": "true_false",
+"module": 11,
+"question": {
+"sw": "Uchovu wa dereva hupunguza kasi ya mwitikio.",
+"en": "Driver fatigue slows reaction time."
+},
+"answer": true,
+"explanation": {
+"sw": "Panga mapumziko kila saa mbili.",
+"en": "Plan a break every two hours."
+},
+"source": "Kitabu cha Wanafunzi Moduli 11",
+"status": "draft"
+},
+{
+"id": "TF028",
+"type": "true_false",
+"module": 11,
+"question": {
+"sw": "Kasi kupita kiasi ni chanzo kikuu cha ajali nyingi.",
+"en": "Excessive speed is a major cause of many crashes."
+},
+"answer": true,
+"explanation": {
+"sw": "Kasi kubwa huchangia ajali nyingi.",
+"en": "Speeding contributes to many crashes."
+},
+"source": "Kanuni za Udereva Sura 5.2",
+"status": "draft"
+},
+{
+"id": "TF029",
+"type": "true_false",
+"module": 12,
+"question": {
+"sw": "Kutupa taka barabarani ni sehemu ya uwajibikaji wa dereva kwa jamii.",
+"en": "Throwing litter on the road is part of a driver's duty to the community."
+},
+"answer": false,
+"explanation": {
+"sw": "Dereva hulinda mazingira na hatupi taka.",
+"en": "A driver protects the environment and does not litter."
+},
+"source": "Kitabu cha Wanafunzi Moduli 12",
+"status": "draft"
+},
+{
+"id": "TF030",
+"type": "true_false",
+"module": 12,
+"question": {
+"sw": "Dereva mwenye nidhamu hufuata sheria hata pasipo askari.",
+"en": "A disciplined driver follows the rules even with no police present."
+},
+"answer": true,
+"explanation": {
+"sw": "Nidhamu ni kufuata sheria muda wote.",
+"en": "Discipline means following rules at all times."
+},
+"source": "Kitabu cha Wanafunzi Moduli 12",
+"status": "draft"
+},
+{
+"id": "TF031",
+"type": "true_false",
+"module": 13,
+"question": {
+"sw": "Baada ya ajali, dereva anaruhusiwa kuondoka eneo la tukio bila ruhusa.",
+"en": "After a crash, a driver may leave the scene without permission."
+},
+"answer": false,
+"explanation": {
+"sw": "Kukimbia eneo la ajali ni kosa.",
+"en": "Leaving the scene is an offence."
+},
+"source": "Kanuni za Udereva Sura 8",
+"status": "draft"
+},
+{
+"id": "TF032",
+"type": "true_false",
+"module": 13,
+"question": {
+"sw": "Katika eneo la ajali, injini za magari yaliyohusika zinapaswa kuzimwa.",
+"en": "At a crash scene, engines of involved vehicles should be switched off."
+},
+"answer": true,
+"explanation": {
+"sw": "Huzuia moto; epuka sigara na cheche.",
+"en": "It prevents fire; avoid smoking and sparks."
+},
+"source": "Kitabu cha Wanafunzi Moduli 13",
+"status": "draft"
+},
+{
+"id": "TF033",
+"type": "true_false",
+"module": 13,
+"question": {
+"sw": "Huduma ya kwanza ni msaada wa awali kabla ya huduma kamili ya kitabibu.",
+"en": "First aid is initial help before full medical care."
+},
+"answer": true,
+"explanation": {
+"sw": "Ndiyo maana ya huduma ya kwanza.",
+"en": "That is the meaning of first aid."
+},
+"source": "Kitabu cha Wanafunzi Moduli 13",
+"status": "draft"
+},
+{
+"id": "TF034",
+"type": "true_false",
+"module": 14,
+"question": {
+"sw": "Gari la automatic lina kanyagio la klachi.",
+"en": "An automatic car has a clutch pedal."
+},
+"answer": false,
+"explanation": {
+"sw": "Automatic ina breki na gesi tu.",
+"en": "An automatic has only brake and accelerator."
+},
+"source": "Kitabu cha Wanafunzi Moduli 14",
+"status": "draft"
+},
+{
+"id": "TF035",
+"type": "true_false",
+"module": 14,
+"question": {
+"sw": "Kuweka gia ya P gari likiwa bado linatembea ni kosa.",
+"en": "Selecting P while the car is still moving is a mistake."
+},
+"answer": true,
+"explanation": {
+"sw": "Simamisha gari kabisa kwanza.",
+"en": "Stop the car completely first."
+},
+"source": "Kitabu cha Wanafunzi Moduli 14",
+"status": "draft"
+},
+{
+"id": "TF036",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Alama za onyo zinamtaka dereva apunguze mwendo kabla ya kufika eneo la hatari.",
+"en": "Warning signs ask the driver to slow down before reaching the hazard."
+},
+"answer": true,
+"explanation": {
+"sw": "Punguza mwendo kabla ya eneo la onyo.",
+"en": "Slow down before the warning area."
+},
+"source": "Kanuni za Udereva Sura 3.2",
+"status": "draft"
+},
+{
+"id": "TF037",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Mstari mweupe unaoendelea katikati ya barabara unaruhusu kupita magari.",
+"en": "A solid white centre line allows overtaking."
+},
+"answer": false,
+"explanation": {
+"sw": "Mstari unaoendelea haukuruhusu kuuvuka kupita.",
+"en": "A solid line must not be crossed to overtake."
+},
+"source": "Kitabu cha Wanafunzi Moduli 4",
+"status": "draft"
+},
+{
+"id": "TF038",
+"type": "true_false",
+"module": 6,
+"question": {
+"sw": "Mafuta ya breki ni mojawapo ya vitu vya kukagua kabla ya safari.",
+"en": "Brake fluid is one of the things to check before a trip."
+},
+"answer": true,
+"explanation": {
+"sw": "Kagua mafuta ya injini, maji ya rejeta na breki.",
+"en": "Check engine oil, coolant and brake fluid."
+},
+"source": "Kanuni za Udereva Sura 5.1",
+"status": "draft"
+},
+{
+"id": "TF039",
+"type": "true_false",
+"module": 8,
+"question": {
+"sw": "Unapobadilisha gia unatakiwa kutazama chini kwenye lever ya gia.",
+"en": "When changing gear you should look down at the gear lever."
+},
+"answer": false,
+"explanation": {
+"sw": "Badilisha gia bila kutazama chini.",
+"en": "Change gear without looking down."
+},
+"source": "Kitabu cha Wanafunzi Moduli 8",
+"status": "draft"
+},
+{
+"id": "TF040",
+"type": "true_false",
+"module": 10,
+"question": {
+"sw": "Wakati wa ukungu au mvua, taa za gari zinapaswa kuwashwa.",
+"en": "In fog or rain, headlights should be switched on."
+},
+"answer": true,
+"explanation": {
+"sw": "Washa taa/mwanga mfupi ili uonekane.",
+"en": "Use dipped lights so you are seen."
+},
+"source": "Kitabu cha Wanafunzi Moduli 10",
+"status": "draft"
+},
+{
+"id": "TF041",
+"type": "true_false",
+"module": 11,
+"question": {
+"sw": "Kubeba abiria kupita idadi iliyoruhusiwa ni kosa.",
+"en": "Carrying more passengers than allowed is an offence."
+},
+"answer": true,
+"explanation": {
+"sw": "Huathiri uthabiti wa gari.",
+"en": "It affects vehicle stability."
+},
+"source": "Kanuni za Udereva Sura 11.4",
+"status": "draft"
+},
+{
+"id": "TF042",
+"type": "true_false",
+"module": 12,
+"question": {
+"sw": "Kutumia lugha chafu kwa watumiaji wengine wa barabara ni kosa la kimaadili.",
+"en": "Using abusive language towards other road users is an ethical offence."
+},
+"answer": true,
+"explanation": {
+"sw": "Ni kosa la kimaadili la dereva.",
+"en": "It is a driver ethics offence."
+},
+"source": "Kanuni za Udereva Sura 12.3.3",
+"status": "draft"
+},
+{
+"id": "TF043",
+"type": "true_false",
+"module": 13,
+"question": {
+"sw": "Unapaswa kumpa majeruhi aliyepoteza fahamu maji ya kunywa.",
+"en": "You should give an unconscious casualty water to drink."
+},
+"answer": false,
+"explanation": {
+"sw": "Usimpe kitu mdomoni; anaweza kukabwa. Kagua ABC.",
+"en": "Give nothing by mouth; they may choke. Check ABC."
+},
+"source": "Kitabu cha Wanafunzi Moduli 13",
+"status": "draft"
+},
+{
+"id": "TF044",
+"type": "true_false",
+"module": 14,
+"question": {
+"sw": "Gari la automatic linaendeshwa kwa mguu wa kulia pekee.",
+"en": "An automatic car is driven with the right foot only."
+},
+"answer": true,
+"explanation": {
+"sw": "Mguu wa kushoto hupumzika.",
+"en": "The left foot rests."
+},
+"source": "Kitabu cha Wanafunzi Moduli 14",
+"status": "draft"
+},
+{
+"id": "TF045",
+"type": "true_false",
+"module": 9,
+"question": {
+"sw": "Udereva wa kujihami unahusisha kuacha nafasi salama mbele, pembeni na nyuma ya gari.",
+"en": "Defensive driving includes keeping space ahead, beside and behind your car."
+},
+"answer": true,
+"explanation": {
+"sw": "Weka nafasi salama pande zote.",
+"en": "Keep a safety cushion all around."
+},
+"source": "Kitabu cha Wanafunzi Moduli 9",
+"status": "draft"
+},
+{
+"id": "MT001",
+"type": "matching",
+"module": 4,
+"question": {
+"sw": "Oanisha rangi ya taa na maana yake",
+"en": "Match the traffic light colour to its meaning"
+},
+"pairs": [
+{
+"left": {
+"sw": "Nyekundu",
+"en": "Red"
+},
+"right": {
+"sw": "Simama nyuma ya mstari",
+"en": "Stop behind the line"
+}
+},
+{
+"left": {
+"sw": "Njano",
+"en": "Amber"
+},
+"right": {
+"sw": "Jiandae kusimama",
+"en": "Get ready to stop"
+}
+},
+{
+"left": {
+"sw": "Kijani",
+"en": "Green"
+},
+"right": {
+"sw": "Endelea ikiwa njia iko wazi",
+"en": "Go if the way is clear"
+}
+},
+{
+"left": {
+"sw": "Taa za mng'aro za gari la dharura",
+"en": "Flashing emergency lights"
+},
+"right": {
+"sw": "Toa njia kwa usalama",
+"en": "Give way safely"
+}
+},
+{
+"left": {
+"sw": "Taa za hatari (hazard) za gari mbele",
+"en": "Hazard lights on a car ahead"
+},
+"right": {
+"sw": "Tahadhari: gari limesimama au kuna hatari",
+"en": "Caution: stopped vehicle or danger"
+}
+}
+],
+"source": "Kanuni za Udereva Sura 4",
+"status": "draft"
+},
+{
+"id": "MT002",
+"type": "matching",
+"module": 4,
+"question": {
+"sw": "Oanisha ishara ya askari wa trafiki na maana yake",
+"en": "Match the traffic officer's signal to its meaning"
+},
+"pairs": [
+{
+"left": {
+"sw": "Mkono ulionyoshwa juu",
+"en": "Arm raised straight up"
+},
+"right": {
+"sw": "Simama mara moja",
+"en": "Stop immediately"
+}
+},
+{
+"left": {
+"sw": "Mkono unaoelekezwa mbele",
+"en": "Arm pointing forward"
+},
+"right": {
+"sw": "Endelea mbele",
+"en": "Go ahead"
+}
+},
+{
+"left": {
+"sw": "Mkono chini ukisogezwa",
+"en": "Arm low, moving up and down"
+},
+"right": {
+"sw": "Punguza mwendo",
+"en": "Slow down"
+}
+},
+{
+"left": {
+"sw": "Mlio mmoja mfupi wa filimbi",
+"en": "One short whistle"
+},
+"right": {
+"sw": "Endelea",
+"en": "Go"
+}
+},
+{
+"left": {
+"sw": "Mlio mmoja mrefu wa filimbi",
+"en": "One long whistle"
+},
+"right": {
+"sw": "Simama",
+"en": "Stop"
+}
+}
+],
+"source": "Kanuni za Udereva Sura 4.2",
+"status": "draft"
+},
+{
+"id": "MT003",
+"type": "matching",
+"module": 4,
+"question": {
+"sw": "Oanisha aina ya alama na umbo/rangi yake",
+"en": "Match the sign type to its shape/colour"
+},
+"pairs": [
+{
+"left": {
+"sw": "Alama ya onyo",
+"en": "Warning sign"
+},
+"right": {
+"sw": "Pembetatu yenye mpaka mwekundu",
+"en": "Triangle with red border"
+}
+},
+{
+"left": {
+"sw": "Alama ya amri",
+"en": "Regulatory sign"
+},
+"right": {
+"sw": "Duara, mara nyingi nyekundu na nyeupe",
+"en": "Circle, usually red and white"
+}
+},
+{
+"left": {
+"sw": "Alama ya maelekezo",
+"en": "Information sign"
+},
+"right": {
+"sw": "Mstatili wa bluu, kijani au nyeupe",
+"en": "Blue, green or white rectangle"
+}
+},
+{
+"left": {
+"sw": "Alama ya STOP",
+"en": "STOP sign"
+},
+"right": {
+"sw": "Pembe nane nyekundu",
+"en": "Red octagon"
+}
+},
+{
+"left": {
+"sw": "Alama za muda (barabara inatengenezwa)",
+"en": "Temporary roadworks signs"
+},
+"right": {
+"sw": "Msingi wa njano",
+"en": "Yellow background"
+}
+}
+],
+"source": "Kanuni za Udereva Sura 3; SADC signs",
+"status": "draft"
+},
+{
+"id": "MT004",
+"type": "matching",
+"module": 5,
+"question": {
+"sw": "Oanisha sehemu ya gari na kazi yake",
+"en": "Match the vehicle part to its job"
+},
+"pairs": [
+{
+"left": {
+"sw": "Rejeta",
+"en": "Radiator"
+},
+"right": {
+"sw": "Hupooza injini",
+"en": "Cools the engine"
+}
+},
+{
+"left": {
+"sw": "Betri",
+"en": "Battery"
+},
+"right": {
+"sw": "Huhifadhi umeme wa kuwasha gari",
+"en": "Stores power to start the car"
+}
+},
+{
+"left": {
+"sw": "Alternator",
+"en": "Alternator"
+},
+"right": {
+"sw": "Huchaji betri injini ikiwaka",
+"en": "Charges the battery while running"
+}
+},
+{
+"left": {
+"sw": "Breki ya mkono",
+"en": "Handbrake"
+},
+"right": {
+"sw": "Hushikilia gari likiwa limeegeshwa",
+"en": "Holds the parked car"
+}
+},
+{
+"left": {
+"sw": "Usukani",
+"en": "Steering wheel"
+},
+"right": {
+"sw": "Huelekeza magurudumu ya mbele",
+"en": "Directs the front wheels"
+}
+}
+],
+"source": "Kitabu cha Wanafunzi Moduli 5",
+"status": "draft"
+},
+{
+"id": "MT005",
+"type": "matching",
+"module": 14,
+"question": {
+"sw": "Oanisha herufi ya gia ya automatic na maana yake",
+"en": "Match the automatic gear letter to its meaning"
+},
+"pairs": [
+{
+"left": {
+"sw": "P",
+"en": "P"
+},
+"right": {
+"sw": "Egesha (Park)",
+"en": "Park"
+}
+},
+{
+"left": {
+"sw": "R",
+"en": "R"
+},
+"right": {
+"sw": "Rudi nyuma (Reverse)",
+"en": "Reverse"
+}
+},
+{
+"left": {
+"sw": "N",
+"en": "N"
+},
+"right": {
+"sw": "Huru (Neutral)",
+"en": "Neutral"
+}
+},
+{
+"left": {
+"sw": "D",
+"en": "D"
+},
+"right": {
+"sw": "Endesha mbele (Drive)",
+"en": "Drive"
+}
+},
+{
+"left": {
+"sw": "L",
+"en": "L"
+},
+"right": {
+"sw": "Gia ya chini kwa milima",
+"en": "Low gear for hills"
+}
+}
+],
+"source": "Kitabu cha Wanafunzi Moduli 14",
+"status": "draft"
+},
+{
+"id": "MT006",
+"type": "matching",
+"module": 13,
+"question": {
+"sw": "Oanisha hatua ya eneo la ajali na sababu yake",
+"en": "Match the crash-scene action to its reason"
+},
+"pairs": [
+{
+"left": {
+"sw": "Washa taa za hatari",
+"en": "Switch on hazard lights"
+},
+"right": {
+"sw": "Kuwaonya madereva wengine",
+"en": "To warn other drivers"
+}
+},
+{
+"left": {
+"sw": "Weka pembetatu za tahadhari",
+"en": "Place warning triangles"
+},
+"right": {
+"sw": "Kuzuia ajali nyingine",
+"en": "To prevent a second crash"
+}
+},
+{
+"left": {
+"sw": "Zima injini",
+"en": "Switch off the engine"
+},
+"right": {
+"sw": "Kuzuia moto",
+"en": "To prevent fire"
+}
+},
+{
+"left": {
+"sw": "Bana jeraha kwa kitambaa safi",
+"en": "Press a clean cloth on the wound"
+},
+"right": {
+"sw": "Kuzuia damu kuvuja",
+"en": "To stop bleeding"
+}
+},
+{
+"left": {
+"sw": "Piga simu ya dharura",
+"en": "Call emergency services"
+},
+"right": {
+"sw": "Kupata msaada wa kitaalamu",
+"en": "To get professional help"
+}
+}
+],
+"source": "Kitabu cha Wanafunzi Moduli 13",
+"status": "draft"
+},
+{
+"id": "MT007",
+"type": "matching",
+"module": 6,
+"question": {
+"sw": "Oanisha kifaa cha dharura na matumizi yake",
+"en": "Match the emergency item to its use"
+},
+"pairs": [
+{
+"left": {
+"sw": "Pembetatu ya tahadhari",
+"en": "Warning triangle"
+},
+"right": {
+"sw": "Kuonya magari gari likiharibika",
+"en": "Warn traffic of a breakdown"
+}
+},
+{
+"left": {
+"sw": "Kizima-moto",
+"en": "Fire extinguisher"
+},
+"right": {
+"sw": "Kuzima moto mdogo",
+"en": "Put out a small fire"
+}
+},
+{
+"left": {
+"sw": "Jeki",
+"en": "Jack"
+},
+"right": {
+"sw": "Kuinua gari kubadilisha tairi",
+"en": "Lift the car to change a tyre"
+}
+},
+{
+"left": {
+"sw": "Kisanduku cha huduma ya kwanza",
+"en": "First aid kit"
+},
+"right": {
+"sw": "Kutibu majeraha madogo",
+"en": "Treat minor injuries"
+}
+},
+{
+"left": {
+"sw": "Tochi",
+"en": "Torch"
+},
+"right": {
+"sw": "Kuona usiku",
+"en": "See at night"
+}
+}
+],
+"source": "Kitabu cha Wanafunzi Moduli 6",
+"status": "draft"
+},
+{
+"id": "MT008",
+"type": "matching",
+"module": 11,
+"question": {
+"sw": "Oanisha kosa na aina yake",
+"en": "Match the offence to its type"
+},
+"pairs": [
+{
+"left": {
+"sw": "Kuendesha ukiwa umelewa",
+"en": "Drunk driving"
+},
+"right": {
+"sw": "Kosa kubwa",
+"en": "Serious offence"
+}
+},
+{
+"left": {
+"sw": "Kuegesha mahali pasiporuhusiwa",
+"en": "Parking where not allowed"
+},
+"right": {
+"sw": "Kosa dogo",
+"en": "Minor offence"
+}
+},
+{
+"left": {
+"sw": "Kuendesha bila leseni halali",
+"en": "Driving without a valid licence"
+},
+"right": {
+"sw": "Kosa la nyaraka",
+"en": "Documents offence"
+}
+},
+{
+"left": {
+"sw": "Breki mbovu na matairi chakavu",
+"en": "Faulty brakes and worn tyres"
+},
+"right": {
+"sw": "Kosa la kiufundi",
+"en": "Vehicle defect offence"
+}
+},
+{
+"left": {
+"sw": "Kubeba abiria kupita kiasi",
+"en": "Carrying too many passengers"
+},
+"right": {
+"sw": "Kosa la abiria na mizigo",
+"en": "Passenger and load offence"
+}
+}
+],
+"source": "Kanuni za Udereva Sura 12.3",
+"status": "draft"
+},
+{
+"id": "SA001",
+"type": "short_answer",
+"module": 1,
+"question": {
+"sw": "Taja sifa tatu za dereva bora.",
+"en": "Name three qualities of a good driver."
+},
+"model_answer": {
+"sw": "Uangalifu, nidhamu, uvumilivu, uwajibikaji, uamuzi sahihi, afya njema.",
+"en": "Carefulness, discipline, patience, responsibility, good judgement, good health."
+},
+"keywords_sw": [
+"uangalifu",
+"nidhamu",
+"uvumilivu",
+"uwajibikaji",
+"maamuzi",
+"afya"
+],
+"min_keywords": 3,
+"source": "Kanuni za Udereva Sura 1.3",
+"status": "draft"
+},
+{
+"id": "SA002",
+"type": "short_answer",
+"module": 2,
+"question": {
+"sw": "Eleza maana ya leseni ya udereva.",
+"en": "Explain what a driving licence is."
+},
+"model_answer": {
+"sw": "Kibali rasmi cha kisheria kinachomruhusu mtu kuendesha daraja fulani la gari baada ya kufaulu mafunzo na mitihani.",
+"en": "An official legal permit to drive a given vehicle class after passing training and tests."
+},
+"keywords_sw": [
+"kibali",
+"kisheria",
+"daraja",
+"mitihani"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 2",
+"status": "draft"
+},
+{
+"id": "SA003",
+"type": "short_answer",
+"module": 2,
+"question": {
+"sw": "Taja adhabu tatu za makosa ya barabarani.",
+"en": "Name three penalties for traffic offences."
+},
+"model_answer": {
+"sw": "Faini, kufungiwa leseni, kufutiwa leseni, kifungo, onyo, alama za adhabu.",
+"en": "Fine, suspension, cancellation, prison, warning, penalty points."
+},
+"keywords_sw": [
+"faini",
+"kufungiwa",
+"kufutiwa",
+"kifungo",
+"onyo"
+],
+"min_keywords": 3,
+"source": "Kanuni za Udereva Sura 11.5",
+"status": "draft"
+},
+{
+"id": "SA004",
+"type": "short_answer",
+"module": 3,
+"question": {
+"sw": "Eleza hatua za kupita gari lingine kwa usalama.",
+"en": "Explain how to overtake safely."
+},
+"model_answer": {
+"sw": "Hakikisha mbele ni wazi, kagua vioo na bega, washa ishara mapema, pita kwa usalama na rudi kwenye njia yako.",
+"en": "Make sure ahead is clear, check mirrors and shoulder, signal early, pass safely and return to your lane."
+},
+"keywords_sw": [
+"wazi",
+"vioo",
+"ishara",
+"rudi"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 3",
+"status": "draft"
+},
+{
+"id": "SA005",
+"type": "short_answer",
+"module": 3,
+"question": {
+"sw": "Taja sehemu tatu ambazo hairuhusiwi kuegesha gari.",
+"en": "Name three places where you must not park."
+},
+"model_answer": {
+"sw": "Kwenye kona, njia panda, vivuko vya watembea kwa miguu, milango ya kuingilia/kutokea.",
+"en": "On corners, junctions, pedestrian crossings, entrances/exits."
+},
+"keywords_sw": [
+"kona",
+"njia panda",
+"kivuko",
+"milango"
+],
+"min_keywords": 3,
+"source": "Kitabu cha Wanafunzi Moduli 3",
+"status": "draft"
+},
+{
+"id": "SA006",
+"type": "short_answer",
+"module": 3,
+"question": {
+"sw": "Ni nani mwenye kipaumbele kwenye mzunguko (roundabout)?",
+"en": "Who has priority at a roundabout?"
+},
+"model_answer": {
+"sw": "Magari yaliyo tayari ndani ya mzunguko.",
+"en": "Vehicles already on the roundabout."
+},
+"keywords_sw": [
+"ndani",
+"mzunguko"
+],
+"min_keywords": 1,
+"source": "Kanuni za Udereva Sura 6.4",
+"status": "draft"
+},
+{
+"id": "SA007",
+"type": "short_answer",
+"module": 4,
+"question": {
+"sw": "Taja makundi matatu ya alama za barabarani.",
+"en": "Name the three groups of road signs."
+},
+"model_answer": {
+"sw": "Alama za onyo, alama za amri, alama za maelekezo/taarifa.",
+"en": "Warning signs, regulatory signs, information signs."
+},
+"keywords_sw": [
+"onyo",
+"amri",
+"maelekezo"
+],
+"min_keywords": 3,
+"source": "Kanuni za Udereva Sura 3",
+"status": "draft"
+},
+{
+"id": "SA008",
+"type": "short_answer",
+"module": 4,
+"question": {
+"sw": "Eleza maana ya rangi tatu za taa za barabarani.",
+"en": "Explain the three traffic light colours."
+},
+"model_answer": {
+"sw": "Nyekundu: simama; njano: jiandae kusimama; kijani: endelea ikiwa njia iko wazi.",
+"en": "Red: stop; amber: get ready to stop; green: go if clear."
+},
+"keywords_sw": [
+"nyekundu",
+"simama",
+"njano",
+"kijani",
+"endelea"
+],
+"min_keywords": 3,
+"source": "Kanuni za Udereva Sura 4.1",
+"status": "draft"
+},
+{
+"id": "SA009",
+"type": "short_answer",
+"module": 4,
+"question": {
+"sw": "Taja nyakati mbili ambapo askari wa trafiki huongoza magari kwa ishara.",
+"en": "Name two situations when traffic officers direct traffic by hand."
+},
+"model_answer": {
+"sw": "Taa zisipofanya kazi, ajali/dharura, msongamano mkubwa, misafara au matengenezo ya barabara.",
+"en": "When lights fail, at crashes/emergencies, heavy congestion, convoys or roadworks."
+},
+"keywords_sw": [
+"taa",
+"ajali",
+"msongamano",
+"misafara"
+],
+"min_keywords": 2,
+"source": "Kanuni za Udereva Sura 4.2",
+"status": "draft"
+},
+{
+"id": "SA010",
+"type": "short_answer",
+"module": 5,
+"question": {
+"sw": "Taja mifumo mitatu ya gari.",
+"en": "Name three systems of a car."
+},
+"model_answer": {
+"sw": "Mfumo wa mafuta, kupooza, umeme, breki, usukani, gia.",
+"en": "Fuel, cooling, electrical, braking, steering, transmission."
+},
+"keywords_sw": [
+"mafuta",
+"kupooza",
+"umeme",
+"breki",
+"usukani",
+"gia"
+],
+"min_keywords": 3,
+"source": "Kitabu cha Wanafunzi Moduli 5",
+"status": "draft"
+},
+{
+"id": "SA011",
+"type": "short_answer",
+"module": 6,
+"question": {
+"sw": "Taja vitu vinne vya kukagua kabla ya safari.",
+"en": "Name four things to check before a trip."
+},
+"model_answer": {
+"sw": "Mafuta ya injini, maji ya rejeta, breki, matairi, taa, vioo, honi.",
+"en": "Engine oil, coolant, brakes, tyres, lights, mirrors, horn."
+},
+"keywords_sw": [
+"mafuta",
+"maji",
+"breki",
+"matairi",
+"taa",
+"vioo",
+"honi"
+],
+"min_keywords": 3,
+"source": "Kanuni za Udereva Sura 5.1",
+"status": "draft"
+},
+{
+"id": "SA012",
+"type": "short_answer",
+"module": 7,
+"question": {
+"sw": "Eleza jinsi ya kurekebisha kiti cha dereva.",
+"en": "Explain how to adjust the driver's seat."
+},
+"model_answer": {
+"sw": "Magoti yabaki na mpindo mwepesi pedali ikikanyagwa hadi mwisho, egemeo digrii 100–110, headrest ilingane na juu ya masikio, kisha rekebisha vioo.",
+"en": "Knees slightly bent at full pedal press, backrest 100–110 degrees, headrest level with top of ears, then adjust mirrors."
+},
+"keywords_sw": [
+"magoti",
+"egemeo",
+"headrest",
+"vioo"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 7",
+"status": "draft"
+},
+{
+"id": "SA013",
+"type": "short_answer",
+"module": 9,
+"question": {
+"sw": "Eleza maana ya udereva wa kujihami.",
+"en": "Explain defensive driving."
+},
+"model_answer": {
+"sw": "Kuendesha kwa kutabiri hatari na makosa ya wengine na kuchukua hatua mapema bila kutegemea bahati.",
+"en": "Driving by predicting hazards and others' mistakes and acting early, not relying on luck."
+},
+"keywords_sw": [
+"kutabiri",
+"hatari",
+"makosa",
+"mapema"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 9",
+"status": "draft"
+},
+{
+"id": "SA014",
+"type": "short_answer",
+"module": 10,
+"question": {
+"sw": "Taja tahadhari tatu za kuendesha wakati wa mvua.",
+"en": "Name three precautions when driving in rain."
+},
+"model_answer": {
+"sw": "Punguza mwendo, washa taa na vifuta kioo, ongeza umbali, epuka breki za ghafla na maji yaliyotuama.",
+"en": "Slow down, use lights and wipers, increase gap, avoid harsh braking and standing water."
+},
+"keywords_sw": [
+"punguza",
+"taa",
+"vifuta",
+"umbali",
+"breki"
+],
+"min_keywords": 3,
+"source": "Kitabu cha Wanafunzi Moduli 10",
+"status": "draft"
+},
+{
+"id": "SA015",
+"type": "short_answer",
+"module": 10,
+"question": {
+"sw": "Kwa nini ni muhimu kutumia gia ndogo kushuka milimani?",
+"en": "Why use a low gear when going down hills?"
+},
+"model_answer": {
+"sw": "Husaidia kudhibiti mwendo, hupunguza matumizi ya breki na kuzuia breki kuchoka.",
+"en": "It controls speed, reduces brake use and stops brakes overheating."
+},
+"keywords_sw": [
+"kudhibiti",
+"mwendo",
+"breki"
+],
+"min_keywords": 2,
+"source": "Kanuni za Udereva Sura 7",
+"status": "draft"
+},
+{
+"id": "SA016",
+"type": "short_answer",
+"module": 11,
+"question": {
+"sw": "Taja sababu tatu za ajali za barabarani.",
+"en": "Name three causes of road crashes."
+},
+"model_answer": {
+"sw": "Kasi kupita kiasi, ulevi, uchovu, kupuuza alama, simu, gari bovu, hali mbaya ya hewa.",
+"en": "Speeding, drink-driving, fatigue, ignoring signs, phones, defective vehicles, bad weather."
+},
+"keywords_sw": [
+"kasi",
+"ulevi",
+"uchovu",
+"alama",
+"simu"
+],
+"min_keywords": 3,
+"source": "Kanuni za Udereva Sura 8.1",
+"status": "draft"
+},
+{
+"id": "SA017",
+"type": "short_answer",
+"module": 11,
+"question": {
+"sw": "Eleza athari mbili za pombe kwa dereva.",
+"en": "Describe two effects of alcohol on a driver."
+},
+"model_answer": {
+"sw": "Hupunguza uwezo wa kufikiri haraka, hufifisha maono, huvuruga uratibu, huongeza tabia ya hatari.",
+"en": "Slows thinking, blurs vision, impairs coordination, increases risk-taking."
+},
+"keywords_sw": [
+"kufikiri",
+"maono",
+"uratibu",
+"hatari"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 11",
+"status": "draft"
+},
+{
+"id": "SA018",
+"type": "short_answer",
+"module": 12,
+"question": {
+"sw": "Taja njia mbili za kudhibiti hasira barabarani.",
+"en": "Name two ways to control anger on the road."
+},
+"model_answer": {
+"sw": "Kupumua kwa utulivu, kutojibu uchokozi, kuacha nafasi ya usalama, kuwa mvumilivu.",
+"en": "Breathe calmly, ignore provocation, leave a safe gap, be patient."
+},
+"keywords_sw": [
+"utulivu",
+"uchokozi",
+"nafasi",
+"mvumilivu"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 12",
+"status": "draft"
+},
+{
+"id": "SA019",
+"type": "short_answer",
+"module": 13,
+"question": {
+"sw": "Eleza maana ya huduma ya kwanza.",
+"en": "Explain what first aid is."
+},
+"model_answer": {
+"sw": "Msaada wa haraka na wa awali kwa aliyeumia kabla ya kufikishwa kwenye huduma kamili ya kitabibu.",
+"en": "Quick initial help for an injured person before full medical care."
+},
+"keywords_sw": [
+"msaada",
+"awali",
+"majeruhi",
+"kitabibu"
+],
+"min_keywords": 2,
+"source": "Kanuni za Udereva Sura 8.7 Swali 4",
+"status": "draft"
+},
+{
+"id": "SA020",
+"type": "short_answer",
+"module": 13,
+"question": {
+"sw": "Taja mambo mawili ya kuepuka baada ya ajali.",
+"en": "Name two things to avoid after a crash."
+},
+"model_answer": {
+"sw": "Kukimbia eneo la ajali, kutoa taarifa za uongo, kuhamisha majeruhi vibaya.",
+"en": "Leaving the scene, giving false information, moving casualties wrongly."
+},
+"keywords_sw": [
+"kukimbia",
+"uongo",
+"kuhamisha"
+],
+"min_keywords": 2,
+"source": "Kanuni za Udereva Sura 8.7 Swali 5",
+"status": "draft"
+},
+{
+"id": "SA021",
+"type": "short_answer",
+"module": 13,
+"question": {
+"sw": "Taja taarifa tatu za kutoa unaporipoti ajali.",
+"en": "Name three details to give when reporting a crash."
+},
+"model_answer": {
+"sw": "Mahali, tarehe na muda, idadi ya magari na majeruhi, majina ya madereva na namba za magari.",
+"en": "Location, date and time, number of vehicles and injured, drivers' names and plate numbers."
+},
+"keywords_sw": [
+"mahali",
+"muda",
+"majeruhi",
+"namba"
+],
+"min_keywords": 3,
+"source": "Kanuni za Udereva Sura 8.4.5",
+"status": "draft"
+},
+{
+"id": "SA022",
+"type": "short_answer",
+"module": 14,
+"question": {
+"sw": "Eleza tofauti kati ya gari la manual na automatic.",
+"en": "Explain the difference between manual and automatic cars."
+},
+"model_answer": {
+"sw": "Manual lina klachi na dereva hubadilisha gia mwenyewe; automatic hubadilisha gia zenyewe na lina makanyagio mawili.",
+"en": "A manual has a clutch and the driver changes gear; an automatic changes gear itself and has two pedals."
+},
+"keywords_sw": [
+"klachi",
+"gia",
+"makanyagio",
+"mawili"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 14",
+"status": "draft"
+},
+{
+"id": "SA023",
+"type": "short_answer",
+"module": 1,
+"question": {
+"sw": "Eleza maana ya udereva.",
+"en": "Explain what driving is."
+},
+"model_answer": {
+"sw": "Kuendesha chombo cha moto kwa ujuzi, maarifa na umakini huku ukizingatia sheria, na kulinda maisha ya abiria, watumiaji wengine na mali.",
+"en": "Operating a motor vehicle with skill, knowledge and care while obeying the law and protecting passengers, other road users and property."
+},
+"keywords_sw": [
+"ujuzi",
+"maarifa",
+"sheria",
+"kulinda"
+],
+"min_keywords": 2,
+"source": "Kanuni za Udereva Sura 1.1",
+"status": "draft"
+},
+{
+"id": "SA024",
+"type": "short_answer",
+"module": 2,
+"question": {
+"sw": "Taja majukumu mawili ya dereva kwa mujibu wa sheria.",
+"en": "Name two duties of a driver under the law."
+},
+"model_answer": {
+"sw": "Kuwa na leseni halali, gari salama lenye nyaraka, kutii alama na askari, kutoa msaada ajali inapotokea.",
+"en": "Hold a valid licence, keep a safe documented vehicle, obey signs and officers, help when a crash happens."
+},
+"keywords_sw": [
+"leseni",
+"nyaraka",
+"kutii",
+"msaada"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 2",
+"status": "draft"
+},
+{
+"id": "SA025",
+"type": "short_answer",
+"module": 2,
+"question": {
+"sw": "Taja makosa mawili ya nyaraka.",
+"en": "Name two documents offences."
+},
+"model_answer": {
+"sw": "Kuendesha bila leseni halali, bila bima, bila ukaguzi wa gari, kutumia leseni au bima bandia.",
+"en": "Driving without a valid licence, without insurance, without inspection, using fake licence or insurance."
+},
+"keywords_sw": [
+"leseni",
+"bima",
+"ukaguzi",
+"bandia"
+],
+"min_keywords": 2,
+"source": "Kanuni za Udereva Sura 12.3.5",
+"status": "draft"
+},
+{
+"id": "SA026",
+"type": "short_answer",
+"module": 3,
+"question": {
+"sw": "Eleza kipaumbele katika makutano yasiyo na alama.",
+"en": "Explain priority at an unmarked junction."
+},
+"model_answer": {
+"sw": "Toa kipaumbele kwa gari linalotoka upande wa kulia, isipokuwa alama au askari waelekeze vinginevyo.",
+"en": "Give way to vehicles from the right unless signs or an officer direct otherwise."
+},
+"keywords_sw": [
+"kulia",
+"kipaumbele"
+],
+"min_keywords": 1,
+"source": "Kanuni za Udereva Sura 6.1",
+"status": "draft"
+},
+{
+"id": "SA027",
+"type": "short_answer",
+"module": 3,
+"question": {
+"sw": "Unapaswa kufanya nini ukiona gari la dharura lenye king'ora?",
+"en": "What should you do when you see an emergency vehicle with a siren?"
+},
+"model_answer": {
+"sw": "Toa njia mara moja kwa usalama kwa kusogea pembeni au kusimama mahali salama bila kuzuia barabara.",
+"en": "Give way at once and safely by moving aside or stopping somewhere safe without blocking the road."
+},
+"keywords_sw": [
+"toa njia",
+"pembeni",
+"salama"
+],
+"min_keywords": 2,
+"source": "Kanuni za Udereva Sura 6.3",
+"status": "draft"
+},
+{
+"id": "SA028",
+"type": "short_answer",
+"module": 3,
+"question": {
+"sw": "Taja maeneo mawili ambapo dereva anatakiwa kuwa mwangalifu zaidi kwa watembea kwa miguu.",
+"en": "Name two places where a driver must take extra care for pedestrians."
+},
+"model_answer": {
+"sw": "Shule, hospitali, masoko, vivuko vya watembea kwa miguu.",
+"en": "Schools, hospitals, markets, pedestrian crossings."
+},
+"keywords_sw": [
+"shule",
+"hospitali",
+"masoko",
+"kivuko"
+],
+"min_keywords": 2,
+"source": "Kanuni za Udereva Sura 6.2",
+"status": "draft"
+},
+{
+"id": "SA029",
+"type": "short_answer",
+"module": 4,
+"question": {
+"sw": "Taja mifano mitatu ya alama za onyo.",
+"en": "Give three examples of warning signs."
+},
+"model_answer": {
+"sw": "Kona kali, watoto/shule, barabara nyembamba, mteremko mkali, wanyama barabarani, makutano.",
+"en": "Sharp bend, children/school, narrow road, steep hill, animals, junction ahead."
+},
+"keywords_sw": [
+"kona",
+"watoto",
+"nyembamba",
+"mteremko",
+"wanyama",
+"makutano"
+],
+"min_keywords": 3,
+"source": "Kanuni za Udereva Sura 3.2",
+"status": "draft"
+},
+{
+"id": "SA030",
+"type": "short_answer",
+"module": 4,
+"question": {
+"sw": "Taja mifano mitatu ya alama za amri.",
+"en": "Give three examples of regulatory signs."
+},
+"model_answer": {
+"sw": "STOP, hakuna kuingia, kikomo cha mwendo, hakuna kuegesha, geuka lazima, toa njia.",
+"en": "STOP, no entry, speed limit, no parking, mandatory turn, give way."
+},
+"keywords_sw": [
+"stop",
+"kuingia",
+"mwendo",
+"kuegesha",
+"toa njia"
+],
+"min_keywords": 3,
+"source": "Kanuni za Udereva Sura 3.3",
+"status": "draft"
+},
+{
+"id": "SA031",
+"type": "short_answer",
+"module": 4,
+"question": {
+"sw": "Taja ishara nne ambazo dereva hutumia kuwasiliana na wengine.",
+"en": "Name four signals drivers use to communicate with others."
+},
+"model_answer": {
+"sw": "Viashiria (indicators), taa za breki, honi, taa za gari, ishara za mikono.",
+"en": "Indicators, brake lights, horn, headlights, hand signals."
+},
+"keywords_sw": [
+"viashiria",
+"breki",
+"honi",
+"taa",
+"mikono"
+],
+"min_keywords": 3,
+"source": "Kanuni za Udereva Sura 4.3",
+"status": "draft"
+},
+{
+"id": "SA032",
+"type": "short_answer",
+"module": 6,
+"question": {
+"sw": "Taja vifaa vinne vya dharura vinavyotakiwa ndani ya gari.",
+"en": "Name four emergency items a car should carry."
+},
+"model_answer": {
+"sw": "Pembetatu za tahadhari, kizima-moto, kisanduku cha huduma ya kwanza, jeki, spana, tochi.",
+"en": "Warning triangles, fire extinguisher, first aid kit, jack, wheel spanner, torch."
+},
+"keywords_sw": [
+"pembetatu",
+"kizima",
+"huduma ya kwanza",
+"jeki",
+"tochi"
+],
+"min_keywords": 3,
+"source": "Kitabu cha Wanafunzi Moduli 6",
+"status": "draft"
+},
+{
+"id": "SA033",
+"type": "short_answer",
+"module": 6,
+"question": {
+"sw": "Taja taa nne za gari za kukagua kabla ya safari.",
+"en": "Name four vehicle lights to check before a trip."
+},
+"model_answer": {
+"sw": "Taa za mbele (fupi na ndefu), taa za breki, viashiria, taa za kurudi nyuma, hazard.",
+"en": "Headlights (low and high), brake lights, indicators, reversing lights, hazards."
+},
+"keywords_sw": [
+"mbele",
+"breki",
+"viashiria",
+"nyuma",
+"hazard"
+],
+"min_keywords": 3,
+"source": "Kitabu cha Wanafunzi Moduli 6",
+"status": "draft"
+},
+{
+"id": "SA034",
+"type": "short_answer",
+"module": 7,
+"question": {
+"sw": "Eleza hatua za kuzima gari baada ya safari.",
+"en": "Describe how to switch off the car after a trip."
+},
+"model_answer": {
+"sw": "Simamisha gari kabisa, weka gia salama (P au 1/R), vuta breki ya mkono, zima injini na vifaa vya umeme.",
+"en": "Stop completely, select a safe gear (P or 1/R), apply the handbrake, switch off engine and electrics."
+},
+"keywords_sw": [
+"simamisha",
+"gia",
+"breki ya mkono",
+"zima"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 7",
+"status": "draft"
+},
+{
+"id": "SA035",
+"type": "short_answer",
+"module": 8,
+"question": {
+"sw": "Eleza hatua za kubadilisha njia kwa usalama.",
+"en": "Explain how to change lanes safely."
+},
+"model_answer": {
+"sw": "Kagua vioo, washa kiashiria mapema, geuza bega kutazama blind spot, hama kwa ulaini ukiwa na nafasi salama.",
+"en": "Check mirrors, signal early, check the blind spot, move smoothly when there is a safe gap."
+},
+"keywords_sw": [
+"vioo",
+"kiashiria",
+"blind spot",
+"nafasi"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 8",
+"status": "draft"
+},
+{
+"id": "SA036",
+"type": "short_answer",
+"module": 8,
+"question": {
+"sw": "Eleza hatua za kuondoka salama ukiwa umeegesha.",
+"en": "Explain how to move off safely from parked."
+},
+"model_answer": {
+"sw": "Kagua vioo na blind spot, washa kiashiria, chagua gia sahihi, toa breki ya mkono na ondoka kwa utulivu.",
+"en": "Check mirrors and blind spot, signal, select the right gear, release the handbrake and move off smoothly."
+},
+"keywords_sw": [
+"vioo",
+"kiashiria",
+"gia",
+"breki ya mkono"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 8",
+"status": "draft"
+},
+{
+"id": "SA037",
+"type": "short_answer",
+"module": 9,
+"question": {
+"sw": "Taja vihatarishi vitatu ambavyo dereva wa kujihami hutambua mapema.",
+"en": "Name three hazards a defensive driver spots early."
+},
+"model_answer": {
+"sw": "Watembea kwa miguu, pikipiki/baiskeli, magari yanayosimama ghafla, mashimo, kona zisizoonekana, mifugo.",
+"en": "Pedestrians, motorcycles/bicycles, vehicles stopping suddenly, potholes, blind bends, livestock."
+},
+"keywords_sw": [
+"watembea",
+"pikipiki",
+"mashimo",
+"kona",
+"mifugo"
+],
+"min_keywords": 3,
+"source": "Kitabu cha Wanafunzi Moduli 9",
+"status": "draft"
+},
+{
+"id": "SA038",
+"type": "short_answer",
+"module": 10,
+"question": {
+"sw": "Eleza matumizi sahihi ya taa za gari usiku.",
+"en": "Explain correct use of headlights at night."
+},
+"model_answer": {
+"sw": "Tumia mwanga mfupi kwenye mwanga wa barabarani au ukikutana/ukifuata gari; mwanga mrefu gizani pasipo magari; usitazame taa zinazokujia.",
+"en": "Use low beam in street lighting or when meeting/following vehicles; high beam in open dark with no traffic; don't look into oncoming lights."
+},
+"keywords_sw": [
+"mwanga mfupi",
+"mwanga mrefu",
+"kukutana"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 10",
+"status": "draft"
+},
+{
+"id": "SA039",
+"type": "short_answer",
+"module": 10,
+"question": {
+"sw": "Taja tahadhari mbili za kuendesha kwenye foleni.",
+"en": "Name two precautions when driving in heavy traffic."
+},
+"model_answer": {
+"sw": "Weka umbali salama, angalia mbele zaidi, epuka kubadili njia mara kwa mara, usizibe njia panda, angalia pikipiki na watembea kwa miguu.",
+"en": "Keep a safe gap, look further ahead, avoid frequent lane changes, don't block junctions, watch motorcycles and pedestrians."
+},
+"keywords_sw": [
+"umbali",
+"njia panda",
+"pikipiki",
+"watembea"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 10",
+"status": "draft"
+},
+{
+"id": "SA040",
+"type": "short_answer",
+"module": 11,
+"question": {
+"sw": "Taja njia tatu za kuzuia ajali.",
+"en": "Name three ways to prevent crashes."
+},
+"model_answer": {
+"sw": "Udereva wa kujihami, ukaguzi wa gari, utii wa sheria, kutoendesha ukiwa umechoka, umelewa au ukitumia simu.",
+"en": "Defensive driving, vehicle checks, obeying the law, not driving tired, drunk or on the phone."
+},
+"keywords_sw": [
+"kujihami",
+"ukaguzi",
+"sheria",
+"uchovu",
+"simu"
+],
+"min_keywords": 3,
+"source": "Kitabu cha Wanafunzi Moduli 11",
+"status": "draft"
+},
+{
+"id": "SA041",
+"type": "short_answer",
+"module": 11,
+"question": {
+"sw": "Kwa nini mkanda wa usalama ni muhimu?",
+"en": "Why is a seat belt important?"
+},
+"model_answer": {
+"sw": "Huokoa maisha na hupunguza majeraha kwa kumzuia mtu kurushwa ndani au nje ya gari wakati wa ajali.",
+"en": "It saves lives and reduces injuries by stopping people being thrown inside or out of the car in a crash."
+},
+"keywords_sw": [
+"huokoa",
+"majeraha",
+"ajali"
+],
+"min_keywords": 2,
+"source": "Kanuni za Udereva Sura 5.5",
+"status": "draft"
+},
+{
+"id": "SA042",
+"type": "short_answer",
+"module": 12,
+"question": {
+"sw": "Taja wajibu mbili wa dereva kwa abiria.",
+"en": "Name two duties of a driver towards passengers."
+},
+"model_answer": {
+"sw": "Kuendesha kwa ulaini, kuhakikisha wanafunga mikanda, milango imefungwa, mwendo salama, huduma yenye staha.",
+"en": "Drive smoothly, make sure they wear belts, doors are closed, safe speed, respectful service."
+},
+"keywords_sw": [
+"ulaini",
+"mikanda",
+"milango",
+"mwendo"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 12",
+"status": "draft"
+},
+{
+"id": "SA043",
+"type": "short_answer",
+"module": 13,
+"question": {
+"sw": "Eleza hatua nne za kuchukua mara baada ya ajali.",
+"en": "Describe four steps to take right after a crash."
+},
+"model_answer": {
+"sw": "Tulia, simamisha gari mahali salama, washa hazard, weka pembetatu, zima injini, kagua majeruhi, piga simu ya dharura.",
+"en": "Stay calm, stop safely, switch on hazards, place triangles, switch off engine, check casualties, call emergency services."
+},
+"keywords_sw": [
+"tulia",
+"hazard",
+"pembetatu",
+"zima",
+"majeruhi",
+"simu"
+],
+"min_keywords": 3,
+"source": "Kanuni za Udereva Sura 8.2",
+"status": "draft"
+},
+{
+"id": "SA044",
+"type": "short_answer",
+"module": 14,
+"question": {
+"sw": "Eleza matumizi sahihi ya klachi kwenye gari la manual.",
+"en": "Explain correct use of the clutch in a manual car."
+},
+"model_answer": {
+"sw": "Kanyaga klachi chini kabisa ukibadilisha gia au kusimama, iachilie polepole hadi bite point huku ukiongeza gesi taratibu.",
+"en": "Press the clutch fully to change gear or stop, release slowly to the bite point while gently adding gas."
+},
+"keywords_sw": [
+"chini kabisa",
+"gia",
+"polepole",
+"bite point"
+],
+"min_keywords": 2,
+"source": "Kitabu cha Wanafunzi Moduli 14",
+"status": "draft"
+}
+]
+}
