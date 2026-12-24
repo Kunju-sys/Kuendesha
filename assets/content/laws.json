@@ -1,0 +1,625 @@
+{
+ "laws": [
+  {
+   "id": "rta",
+   "short": {
+    "sw": "Sheria ya Usalama Barabarani",
+    "en": "Road Traffic Act"
+   },
+   "title": {
+    "sw": "Sheria ya Usalama Barabarani, Sura ya 168 (Toleo la 2023)",
+    "en": "The Road Traffic Act, Cap. 168 (R.E. 2023)"
+   },
+   "about": {
+    "sw": "Sheria kuu ya udereva Tanzania: leseni, mwendo, pombe, makutano, maegesho na ajali.",
+    "en": "Tanzania's main driving law: licences, speed, alcohol, intersections, parking and accidents."
+   },
+   "note": {
+    "sw": "Muhtasari wa toleo la 2023. Sheria ya Fedha ya 2026 ilibadilisha kifungu cha 13(1) kuhusu usajili wa magari.",
+    "en": "Summary of the 2023 revised edition. The Finance Act, 2026 changed section 13(1) on vehicle registration."
+   },
+   "sections": [
+    {
+     "ref": "s.13, s.18, s.19, s.21",
+     "modules": [
+      2
+     ],
+     "title": {
+      "sw": "Usajili wa gari na kadi ya gari",
+      "en": "Vehicle registration and the registration card"
+     },
+     "body": {
+      "sw": "Gari lazima lisajiliwe kabla ya kutumika barabarani. Dereva anatakiwa kubeba cheti halisi cha usajili au nakala iliyothibitishwa na Msajili, na kukionyesha askari polisi au mkaguzi wa magari anapokihitaji. Namba za usajili lazima zifungwe na zisomeke vizuri; zikifichwa au kuchafuka, mmiliki na dereva wote wanaweza kuwa na kosa. Ukiuza gari, mjulishe Msajili ndani ya siku saba.",
+      "en": "A vehicle must be registered before it is used on the road. The driver must carry the original registration certificate, or a copy authorised by the Registrar, and show it when a police officer or vehicle inspector asks. Number plates must be fixed and easy to read; if they are hidden or dirty, both the owner and the driver can be charged. If you sell a vehicle, tell the Registrar within seven days."
+     }
+    },
+    {
+     "ref": "s.24, s.30",
+     "modules": [
+      2
+     ],
+     "title": {
+      "sw": "Leseni na umri wa kuendesha",
+      "en": "Licences and driving age"
+     },
+     "body": {
+      "sw": "Huruhusiwi kuendesha bila leseni halali ya daraja la gari hilo, na mmiliki haruhusiwi kumpa gari mtu asiye na leseni. Leseni ya udereva hudumu miaka mitano. Isipohuishwa ndani ya miaka mitano au zaidi tangu ilipotolewa au kuhuishwa mara ya mwisho, inakoma na haiwezi kuhuishwa tena. Umri wa chini ni miaka 18; mwenye miaka 16 au 17 anaweza kupewa leseni ya moped pekee. Basi au gari kubwa la biashara linahitaji umri zaidi ya miaka 21 na uzoefu wa miaka mitatu au zaidi.",
+      "en": "You may not drive without a valid licence for that class of vehicle, and an owner may not let an unlicensed person drive. A driving licence lasts five years. If it is not renewed within five years or more of its issue or last renewal, it lapses and can no longer be renewed. The minimum age is 18; a person aged 16 or 17 can only be licensed for a moped. A bus or heavy commercial vehicle needs a driver over 21 with at least three years of driving experience."
+     }
+    },
+    {
+     "ref": "s.26, s.27, s.28, s.29, s.43",
+     "modules": [
+      2,
+      16
+     ],
+     "title": {
+      "sw": "Leseni ya mwanafunzi na mtihani",
+      "en": "Learner licence and driving test"
+     },
+     "body": {
+      "sw": "Leseni ya mwanafunzi hudumu miezi mitatu na inaweza kuhuishwa kwa miezi mitatu mitatu. Baada ya miezi 15 haihuishwi tena kama hujafanya angalau mtihani mmoja. Unaweza kuomba mtihani mwezi mmoja baada ya kupata leseni hiyo. Ukijifunza gari, lazima uwe na mtu mwenye leseni halali ya gari hilo ndani ya gari, na gari lionyeshe alama za mwanafunzi. Cheti cha umahiri hutolewa ukithibitisha kuwa unaweza kuendesha na unaijua vizuri Sheria hii, Kanuni za Barabara (Highway Code), ishara na alama za barabarani.",
+      "en": "A learner licence lasts three months and can be renewed three months at a time. After 15 months it cannot be renewed unless you have taken at least one driving test. You can apply for the test one month after first getting it. While learning to drive a car, a person with a valid licence for that vehicle must be in it, and the car must show learner marks. The certificate of competence is given when you show that you can drive and have a good knowledge of this Act, the Highway Code, road signals and road signs."
+     }
+    },
+    {
+     "ref": "s.31, s.33, s.34, s.35",
+     "modules": [
+      2,
+      12
+     ],
+     "title": {
+      "sw": "Pointi, kusimamishwa na kufutiwa leseni",
+      "en": "Points, suspension and cancellation"
+     },
+     "body": {
+      "sw": "Leseni ina pointi zinazoweza kupunguzwa dereva anapotenda kosa. Mahakama hufuta leseni kwa angalau miaka mitatu kwa kosa la kwanza la kusababisha kifo au majeraha kwa uendeshaji hatari au wa kizembe, uendeshaji hatari, au kuendesha ukiwa umelewa kiasi cha kushindwa kudhibiti gari; kosa la pili ni angalau miaka sita. Kukiuka wajibu baada ya ajali husimamisha leseni kwa angalau miezi 12. Mahakama inaweza kupunguza muda kwa sababu maalum. Baada ya kusimamishwa, lazima ufanye mtihani wa udereva kabla ya kuomba leseni tena.",
+      "en": "A licence carries points that can be deducted when the driver commits an offence. The court cancels the licence for at least three years on a first conviction for causing death or injury by dangerous or careless driving, for dangerous driving, or for driving when too drunk or drugged to control the vehicle; a second offence means at least six years. Breaking the duties after an accident suspends the licence for at least 12 months. The court may shorten these periods for special reasons. After a suspension you must take a driving test before applying for a licence again."
+     }
+    },
+    {
+     "ref": "s.45(1), s.45(14), s.45(15)",
+     "modules": [
+      6
+     ],
+     "title": {
+      "sw": "Hali ya gari barabarani",
+      "en": "Condition of the vehicle"
+     },
+     "body": {
+      "sw": "Gari na sehemu zake zote, zikiwemo breki, matairi na taa, lazima ziwe nzima na zifanye kazi vizuri ili zisihatarishe abiria au watumiaji wengine, mchana na usiku. Anayetumia gari bovu, lenye mzigo uliozidi au uliopangwa vibaya anaweza kutozwa faini ya TZS 50,000 hadi 300,000, kifungo kisichozidi miaka mitatu, au vyote. Epuka kelele na moshi usio wa lazima, hasa maeneo ya makazi.",
+      "en": "The vehicle and all its parts, including brakes, tyres and lights, must be in good repair and working order so that it is not a danger to passengers or other road users, by day or night. Using a defective, overloaded or badly loaded vehicle can bring a fine of TZS 50,000 to 300,000, up to three years in prison, or both. Avoid undue noise and unnecessary smoke, especially in residential areas."
+     }
+    },
+    {
+     "ref": "s.45(11), s.45(12), s.69, s.70, s.71",
+     "modules": [
+      7,
+      11
+     ],
+     "title": {
+      "sw": "Mkanda, kofia ngumu na abiria",
+      "en": "Seat belts, helmets and passengers"
+     },
+     "body": {
+      "sw": "Dereva na abiria wa kiti cha mbele lazima wafunge mikanda. Mwendesha pikipiki lazima avae kofia ngumu. Pikipiki ya magurudumu mawili haibebi zaidi ya abiria mmoja, na lazima akae kwenye kiti kilichofungwa vizuri. Hairuhusiwi kupanda kwenye ngazi, bodi ya nyuma au paa la gari. Usimshike mtoto mchanga karibu nawe kiasi cha kukuvuruga unapoendesha, na abiria hawaruhusiwi kumsumbua dereva.",
+      "en": "The driver and the front-seat passenger must wear seat belts. A motorcycle rider must wear a helmet. A two-wheeled motorcycle may carry only one passenger, on a proper seat securely fixed to it. No one may ride on the steps, tailboard or roof of a vehicle. Do not have an infant so close that it disturbs your driving, and passengers must not obstruct the driver."
+     }
+    },
+    {
+     "ref": "s.45(2)-(4), s.46",
+     "modules": [
+      6,
+      12
+     ],
+     "title": {
+      "sw": "Mzigo na idadi ya abiria",
+      "en": "Loads and passenger numbers"
+     },
+     "body": {
+      "sw": "Usizidishe uzito unaoruhusiwa na mtengenezaji au sheria. Funga mzigo ili usianguke, usizuie kuona, usiyumbishe gari na usifiche taa, viashiria au namba za gari. Mzigo unaochomoza na usioonekana kwa urahisi lazima uwekewe alama. Abiria huhesabiwa kama sehemu ya mzigo: watoto wawili wenye umri zaidi ya miaka mitatu na chini ya 12 huhesabiwa kama abiria mmoja, na mtoto chini ya miaka mitatu asiyekaa kwenye kiti hahesabiwi.",
+      "en": "Do not exceed the weight allowed by the manufacturer or the law. Secure the load so that it cannot fall, block your view, make the vehicle unstable or hide lights, indicators or number plates. A projecting load that is hard to notice must be marked. Passengers count as part of the load: two children over three and under twelve count as one passenger, and a child under three who does not take a seat is not counted."
+     }
+    },
+    {
+     "ref": "s.47",
+     "modules": [
+      4,
+      3
+     ],
+     "title": {
+      "sw": "Honi na ishara za dereva",
+      "en": "Horn and driver signals"
+     },
+     "body": {
+      "sw": "Tumia honi au taa za onyo kuzuia hatari tu, na usizipige kwa muda mrefu kuliko inavyohitajika. Kabla ya kuondoka kando ya barabara, kugeuka au kubadili njia, washa kiashiria mapema; kama gari halina, nyoosha mkono sambamba na ardhi upande unaokwenda. Unapopunguza mwendo ghafla au kusimama, taa za breki hutoa ishara; kama hazipo, inua mkono. Zima ishara mara unapomaliza.",
+      "en": "Use the horn or warning lights only to prevent danger, and no longer than needed. Before moving off, turning or changing lanes, signal early with your indicator; if the vehicle has none, stretch your arm out horizontally towards the side you are moving to. When you stop or slow down abruptly, the brake lights signal it; if there are none, raise your arm. Stop signalling as soon as you finish."
+     }
+    },
+    {
+     "ref": "s.48",
+     "modules": [
+      10
+     ],
+     "title": {
+      "sw": "Matumizi ya taa usiku",
+      "en": "Using lights at night"
+     },
+     "body": {
+      "sw": "Kisheria, usiku ni kuanzia jua kuzama hadi kuchomoza, na pia wakati mwonekano ni hafifu kwa ukungu, mvua au ndani ya handaki. Gari lazima liwe na angalau taa mbili nyeupe mbele na mbili nyekundu nyuma. Tumia taa za mwanga mfupi (dipped) mjini penye taa za barabarani, unapokutana na gari linalokuja, na unapokaribia kulipita gari lililo mbele, ili usiwapofushe madereva wengine.",
+      "en": "In law, night is from sunset to sunrise, and also any time visibility is low because of fog, rain or a tunnel. A vehicle must use at least two white lights in front and two red lights behind. Use dipped headlights in built-up areas with street lighting, when meeting oncoming traffic, and when about to overtake, so that you do not dazzle other drivers."
+     }
+    },
+    {
+     "ref": "s.52",
+     "modules": [
+      3
+     ],
+     "title": {
+      "sw": "Msafara rasmi",
+      "en": "Official motorcades"
+     },
+     "body": {
+      "sw": "Msafara rasmi ni magari mawili au zaidi yanayosindikizwa na polisi au yaliyombeba askari polisi. Unapokaribia au kupita, simama mwisho kabisa wa kushoto wa barabara. Kama umesimama kwenye makutano yanayodhibitiwa, baki ulipo hadi msafara upite au askari akuruhusu kwa ishara ya mkono. Kuuzuia msafara ni kosa.",
+      "en": "An official motorcade is two or more vehicles escorted by, or carrying, a police officer. When it approaches or passes, stop at the extreme left of the road. If you are stopped at a controlled intersection, stay there until the motorcade has passed or an officer signals you to go. Obstructing a motorcade is an offence."
+     }
+    },
+    {
+     "ref": "s.53-s.60, s.75",
+     "modules": [
+      11
+     ],
+     "title": {
+      "sw": "Pombe na dawa za kulevya",
+      "en": "Alcohol and drugs"
+     },
+     "body": {
+      "sw": "Kiwango cha juu cha pombe ni miligramu 80 katika mililita 100 za damu. Ni kosa kuendesha, kujaribu kuendesha au kusimamia gari ukizidi kiwango hicho. Polisi wanaweza kukupima pumzi au damu; kukataa kupimwa ni kosa, na mahakama inaweza kuchukulia kuwa ulizidi kiwango. Adhabu ni faini au kifungo cha kuanzia miaka miwili, na leseni husimamishwa au kufutwa. Dereva wa gari la biashara lenye leseni ya usafirishaji haruhusiwi kunywa pombe yoyote akiwa kazini.",
+      "en": "The limit is 80 milligrams of alcohol in 100 millilitres of blood. It is an offence to drive, try to drive or be in charge of a vehicle above it. Police may require a breath or blood test; refusing is an offence, and the court can take the refusal as evidence that you were over the limit. Penalties are a fine or at least two years in prison, and the licence is suspended or cancelled. The driver of a vehicle licensed for commercial transport may not drink any alcohol while driving or on duty."
+     }
+    },
+    {
+     "ref": "s.61(2)-(11)",
+     "modules": [
+      3
+     ],
+     "title": {
+      "sw": "Njia, kupita na kupitwa",
+      "en": "Lanes and overtaking"
+     },
+     "body": {
+      "sw": "Endesha karibu na ukingo wa kushoto; usiendeshe kwenye njia ya waenda kwa miguu. Pita gari lingine upande wa kulia. Unaweza kupita kushoto tu kama gari la mbele limeashiria kugeuka kulia na limesogea upande huo. Kabla ya kupita, hakikisha hakuna aliyeanza kukupita, wa mbele hajaashiria kupita, na njia iko wazi vya kutosha. Usipite karibu na kilele cha mlima au kona isiyoonekana. Ukipitwa, kaa kushoto na usiongeze mwendo.",
+      "en": "Keep near the left edge; never drive on a pavement or footpath. Overtake on the right. You may pass on the left only if the driver ahead has signalled a right turn and moved over to that side. Before overtaking, make sure no one behind has begun to overtake you, the driver ahead has not signalled to overtake, and the way is clear far enough. Do not overtake near a hill crest or a blind bend. When being overtaken, keep left and do not accelerate."
+     }
+    },
+    {
+     "ref": "s.61(12)-(27)",
+     "modules": [
+      3
+     ],
+     "title": {
+      "sw": "Makutano na kugeuka",
+      "en": "Intersections and turning"
+     },
+     "body": {
+      "sw": "Karibia makutano kwa mwendo unaokuwezesha kusimama. Pasipo ishara au askari, mpishe gari linalotoka kulia. Ukitoka kwenye njia ya vumbi, kichochoro au eneo binafsi, wapishe walio kwenye barabara kuu. Usiingie kwenye makutano hata taa ikiwa ya kijani kama msongamano utakufanya usimame katikati. Ukigeuka kushoto, kaa karibu na ukingo; ukigeuka kulia, sogea karibu na mstari wa katikati. Lipe nafasi basi la abiria linapoondoka kituoni mjini, na usifunge breki ghafla bila sababu ya usalama.",
+      "en": "Approach an intersection at a speed that lets you stop. Where there is no sign or officer, give way to vehicles from the right. When you come out of a path, earth track or private property, give way to traffic on the road. Do not enter an intersection, even on green, if traffic would leave you stopped in the middle of it. Turning left, keep close to the edge; turning right, move close to the centre. Let a passenger bus pull away from a bus stop in built-up areas, and do not brake suddenly except for safety."
+     }
+    },
+    {
+     "ref": "s.62, s.64, s.67",
+     "modules": [
+      3,
+      9
+     ],
+     "title": {
+      "sw": "Mwendo na umbali",
+      "en": "Speed and distance"
+     },
+     "body": {
+      "sw": "Bila alama nyingine, mwendo wa juu mjini ni kilomita 50 kwa saa. Nje ya mji fuata alama zilizowekwa. Gari lenye uzito wa juu unaoruhusiwa zaidi ya kilo 3,500 halizidi kilomita 80 kwa saa. Endesha kwa mwendo unaokuwezesha kusimama ndani ya umbali unaouona, na acha nafasi ya kutosha nyuma ya gari la mbele. Kuendesha polepole mno na kuzuia wengine bila sababu pia ni kosa. Kufuata kikomo cha mwendo si utetezi kama uendeshaji wako ulikuwa hatari.",
+      "en": "Unless a sign says otherwise, the limit in a built-up area is 50 km/h. Outside built-up areas follow the posted signs. A vehicle with a maximum permissible weight over 3,500 kg must not exceed 80 km/h. Drive at a speed that lets you stop within the distance you can see, and keep enough distance behind the vehicle ahead. Driving so slowly that you obstruct others without good reason is also an offence. Staying within the limit is no defence if your driving was dangerous."
+     }
+    },
+    {
+     "ref": "s.65",
+     "modules": [
+      3
+     ],
+     "title": {
+      "sw": "Magari ya dharura",
+      "en": "Emergency vehicles"
+     },
+     "body": {
+      "sw": "Gari la dharura la polisi, zimamoto, wagonjwa au jeshi linapokaribia likipiga king'ora au kuwasha taa ya kumulika, mpe njia mara moja: sogea karibu kabisa na ukingo wa kushoto, nje ya makutano, simama na usubiri lipite. Dereva wa gari la dharura naye lazima aendeshe kwa uangalifu.",
+      "en": "When a police, fire, ambulance or military emergency vehicle approaches with its siren or flashing beacon on, give way at once: pull over as close as possible to the left edge, clear of any intersection, stop and wait until it has passed. The emergency driver must still drive with care."
+     }
+    },
+    {
+     "ref": "s.66",
+     "modules": [
+      3
+     ],
+     "title": {
+      "sw": "Kivuko cha reli",
+      "en": "Railway level crossings"
+     },
+     "body": {
+      "sw": "Gari la abiria wa kulipia, la vilipuzi au la vimiminika vinavyoshika moto kwa wingi lazima lisimame kabla ya reli na kuhakikisha njia iko wazi, isipokuwa pale panapodhibitiwa na askari au penye kizuizi. Hii ni kanuni nzuri kwa kila dereva: angalia pande zote kabla ya kuvuka, na usiegeshe kwenye kivuko cha reli.",
+      "en": "A vehicle carrying paying passengers, explosives or bulk inflammable goods must stop before the line and check that it is clear, unless an officer controls the crossing or there is a barrier. It is a good rule for every driver: look both ways before crossing, and never park on a level crossing."
+     }
+    },
+    {
+     "ref": "s.68",
+     "modules": [
+      13
+     ],
+     "title": {
+      "sw": "Wajibu baada ya ajali",
+      "en": "Duties after an accident"
+     },
+     "body": {
+      "sw": "Simama kama ni salama, angalia kama kuna majeruhi na uwape msaada wote unaowezekana. Kama si salama kusimama, ripoti mara moja kituo cha polisi kilicho karibu. Mtu akijeruhiwa, toa jina na anwani yako, za mmiliki, na namba ya gari, kisha ripoti polisi haraka iwezekanavyo na si zaidi ya saa 12. Hata pasipo majeruhi, lazima umpe mhusika taarifa hizo. Ukikiuka, leseni inaweza kusimamishwa kwa angalau miezi 12.",
+      "en": "Stop if it is safe, check whether anyone is hurt and give all the help you can. If it is not safe to stop, report at once to the nearest police station. If someone is injured, give your name and address, the owner's, and the registration number, and report to the police as soon as possible and within 12 hours. Even when no one is hurt you must give those details to the person concerned. Breaking these duties can suspend your licence for at least 12 months."
+     }
+    },
+    {
+     "ref": "s.77, s.78",
+     "modules": [
+      3,
+      11
+     ],
+     "title": {
+      "sw": "Watembea kwa miguu na vivuko",
+      "en": "Pedestrians and crossings"
+     },
+     "body": {
+      "sw": "Simama kabla ya kivuko kisichodhibitiwa kama mtu anavuka au anakaribia kuvuka. Unapogeuka kuingia barabara nyingine yenye kivuko, geuka polepole na uwapishe. Kama gari la mbele limesimama kwenye kivuko, usilipite; simama kwanza na uhakikishe hakuna anayevuka. Usikatize msururu wa wanafunzi, askari au msafara wa watu. Pasipo njia ya miguu, watembea kwa miguu hutembea upande wa kulia wakikabili magari yanayokuja.",
+      "en": "Stop before an uncontrolled crossing if someone is using it or about to. When you turn into a road with a crossing at its entrance, turn slowly and give way. If a vehicle ahead has stopped at a crossing, do not pass it; stop first and make sure no one is crossing. Never cut through a line of school children, a troop column or a procession. Where there is no pavement, pedestrians walk on the right side, facing oncoming traffic."
+     }
+    },
+    {
+     "ref": "s.85",
+     "modules": [
+      3
+     ],
+     "title": {
+      "sw": "Kuegesha na kusimama",
+      "en": "Parking and standing"
+     },
+     "body": {
+      "sw": "Usiegeshe ndani ya mita 5 za kivuko cha waenda kwa miguu, makutano au kivuko cha reli, wala ndani ya mita 15 kila upande wa alama ya kituo cha basi. Usisimame karibu na kilele cha mlima au kona isiyoonekana, ndani ya handaki, kwenye daraja, kituo cha teksi, au mbele ya mlango wa kuingilia magari. Ukiondoka kwenye gari, vuta breki. Gari likikwama nje ya mji usiku au mahali pasiporuhusiwa kusimama, weka alama ya tahadhari angalau mita 30 kutoka kwenye gari, mbele na nyuma.",
+      "en": "Do not park within 5 metres of a pedestrian crossing, an intersection or a level crossing, or within 15 metres either side of a bus stop sign. Do not stop near a hill crest or blind bend, in a tunnel, on a bridge, at a taxi stand, or park in front of a vehicle entrance. Set the brake before leaving the vehicle. If you are stuck on the road outside a built-up area at night, or where stopping is not allowed, place a warning device at least 30 metres from the vehicle, on both sides of it."
+     }
+    },
+    {
+     "ref": "s.76, s.87",
+     "modules": [
+      4
+     ],
+     "title": {
+      "sw": "Nani anatangulia: askari, taa au alama",
+      "en": "Which comes first: officer, lights or signs"
+     },
+     "body": {
+      "sw": "Watumiaji wote wa barabara lazima watii alama, taa na michoro ya barabarani. Maelekezo ya askari polisi anayeongoza magari yako juu ya vyote. Taa za barabarani ziko juu ya alama za kipaumbele. Ukiharibu alama ya barabarani, mahakama inaweza kukuamuru ulipe gharama za matengenezo.",
+      "en": "All road users must obey signs, signals and road markings. The directions of a police officer controlling traffic come before everything else. Traffic lights come before priority signs. If you damage a traffic sign, the court can order you to pay for the repair."
+     }
+    },
+    {
+     "ref": "s.91, s.92, s.95, s.102",
+     "modules": [
+      2
+     ],
+     "title": {
+      "sw": "Ukisimamishwa na polisi",
+      "en": "When the police stop you"
+     },
+     "body": {
+      "sw": "Simama polisi wanapokuomba. Lazima ubebe leseni yako; ukisahau, unaweza kuiwasilisha kituo cha polisi utakachoelekezwa ndani ya siku tatu bila kutiwa hatiani. Toa jina na anwani ya kweli, na za mmiliki kama gari si lako. Polisi wanaweza kukagua gari wanaloona si salama au limezidisha mzigo. Ukivuka mpaka, beba leseni, cheti cha usajili na cheti cha bima.",
+      "en": "Stop when a police officer asks you to. You must carry your licence; if you do not have it, you can bring it to the police station you are told within three days without being convicted. Give your true name and address, and the owner's if the vehicle is not yours. Police may examine a vehicle that looks unsafe or overloaded. When crossing the border, carry your licence, registration certificate and insurance certificate."
+     }
+    },
+    {
+     "ref": "s.98, s.99, s.106, s.109",
+     "modules": [
+      2
+     ],
+     "title": {
+      "sw": "Taarifa ya kosa na gari lililokwama",
+      "en": "Penalty notices and broken-down vehicles"
+     },
+     "body": {
+      "sw": "Askari anaweza kukupa taarifa ya maandishi ya faini kwa makosa yaliyotajwa na Waziri. Ukilipa ndani ya siku 28, hutashtakiwa kwa kosa hilo. Ukipewa hati ya mashtaka na wito wa mahakama, lazima uhudhurie. Gari likiharibika, dereva na mmiliki lazima waliondoe barabarani haraka iwezekanavyo; polisi wanaweza kuliondoa kwa gharama za mmiliki.",
+      "en": "For offences named by the Minister, an officer can give you a written fixed-penalty notice. If you pay within 28 days, you are not prosecuted for that offence. If you are served with a traffic charge and summons, you must go to court. If a vehicle breaks down, the driver and owner must get it off the road as soon as possible; police can remove it at the owner's cost."
+     }
+    }
+   ]
+  },
+  {
+   "id": "roads",
+   "short": {
+    "sw": "Sheria ya Barabara",
+    "en": "Roads Act"
+   },
+   "title": {
+    "sw": "Sheria ya Barabara, Na. 13 ya 2007",
+    "en": "The Roads Act, No. 13 of 2007"
+   },
+   "about": {
+    "sw": "Usimamizi na ulinzi wa barabara, TANROADS, na makosa ya kuharibu au kuzuia barabara.",
+    "en": "Managing and protecting roads, TANROADS, and offences of damaging or obstructing the road."
+   },
+   "note": {
+    "sw": "Muhtasari wa Sheria kama ilivyopitishwa mwaka 2007. Marekebisho ya baadaye hayajajumuishwa.",
+    "en": "Summary of the Act as passed in 2007. Later amendments are not included."
+   },
+   "sections": [
+    {
+     "ref": "s.5, s.6, s.12",
+     "modules": [
+      2
+     ],
+     "title": {
+      "sw": "Nani anasimamia barabara",
+      "en": "Who manages the roads"
+     },
+     "body": {
+      "sw": "Sheria hii inahusu Tanzania Bara. Barabara za umma ni za aina mbili: barabara za taifa (kuu na za mkoa) na barabara za wilaya. Mamlaka ya barabara hujenga, hutunza na kusimamia barabara. TANROADS ni Wakala wa Barabara Tanzania.",
+      "en": "This Act covers Mainland Tanzania. Public roads are national roads (trunk and regional) or district roads. The road authority develops, maintains and manages them. TANROADS is the Tanzania National Roads Agency."
+     }
+    },
+    {
+     "ref": "s.31, s.32",
+     "modules": [
+      4,
+      3
+     ],
+     "title": {
+      "sw": "Alama za barabarani na mwendo",
+      "en": "Road furniture and speed limits"
+     },
+     "body": {
+      "sw": "Samani za barabara ni pamoja na taa, alama na uzio wa barabarani. Ni kosa kutotii ujumbe wake. Kuharibu, kuondoa au kufunika alama kunaleta faini isiyopungua TZS 200,000, kifungo kisichozidi mwaka mmoja, au vyote. Adhabu hiyo hiyo inahusu kutofuata kikomo cha mwendo kilichowekwa na mamlaka ya barabara.",
+      "en": "Road furniture includes traffic lights, signs and roadside rails and fences. Not obeying its message is an offence. Damaging, removing or hiding it brings a fine of at least TZS 200,000, up to one year in prison, or both. The same penalty applies to breaking a speed limit set by the road authority."
+     }
+    },
+    {
+     "ref": "s.27, s.41, s.42",
+     "modules": [
+      3
+     ],
+     "title": {
+      "sw": "Barabara iliyofungwa au inayotengenezwa",
+      "en": "Closed roads and road works"
+     },
+     "body": {
+      "sw": "Mamlaka inaweza kufunga au kuzuia barabara mpya au inayotengenezwa, na kuweka kikomo cha uzito, mwendo au ukubwa wa magari kwa tangazo linaloonekana. Fuata vizuizi na maelekezo hayo. Kutumia barabara iliyozuiwa wakati wa matengenezo kunaleta faini isiyozidi TZS 100,000 au kifungo kisichozidi mwezi mmoja kwa kosa la kwanza.",
+      "en": "The authority can close or restrict a new road or one under repair, and can set weight, speed or size limits with a clear notice. Obey those barriers and directions. Using a road that is restricted for repairs brings a fine of up to TZS 100,000 or up to one month in prison for a first offence."
+     }
+    },
+    {
+     "ref": "s.48, s.49",
+     "modules": [
+      12,
+      6
+     ],
+     "title": {
+      "sw": "Usiharibu barabara",
+      "en": "Do not damage the road"
+     },
+     "body": {
+      "sw": "Ni kosa kumwaga mafuta ya petroli au vitu vingine vinavyoharibu barabara ya lami, kuburuta magogo au mawe barabarani, kuendesha kwenye bega la barabara au njia ya miguu kwa namna inayoharibu barabara, au kuchimba barabara. Faini si chini ya TZS milioni 1, kifungo kisichozidi miaka mitatu, au vyote. Kuweka tuta bila ruhusa au kuharibu daraja, taa au uzio kuna faini isiyopungua TZS 500,000, kifungo kisichozidi miaka miwili, au vyote.",
+      "en": "It is an offence to spill petroleum or other substances that damage a paved road, drag timber or stones along it, drive on the shoulder or a walkway in a way that damages the road, or dig it up. The fine is at least TZS 1 million, up to three years in prison, or both. Making a speed hump without authority, or damaging a bridge, lamp or railing, brings a fine of at least TZS 500,000, up to two years in prison, or both."
+     }
+    },
+    {
+     "ref": "s.50, s.51",
+     "modules": [
+      12,
+      3
+     ],
+     "title": {
+      "sw": "Usizuie barabara",
+      "en": "Do not obstruct the road"
+     },
+     "body": {
+      "sw": "Ukiweka jiwe au gogo kuzuia gari lililokwama lisiteleze, liondoe kabla ya kuondoka. Ni kosa pia kuacha mifugo au kuifunga ikazuia barabara, kufanya biashara inayozuia njia, kuwasha moto barabarani bila ruhusa, au kutembea barabarani ukiwa umelewa. Faini si chini ya TZS 300,000, kifungo kisichozidi mwaka mmoja, au vyote.",
+      "en": "If you put a stone or log behind the wheel of a stopped vehicle, remove it before you leave. It is also an offence to let animals loose or tether them so that they block the road, to trade in a way that blocks it, to light a fire on it without permission, or to walk along it under the influence of alcohol. The fine is at least TZS 300,000, up to one year in prison, or both."
+     }
+    },
+    {
+     "ref": "s.33, s.54",
+     "modules": [
+      11,
+      12
+     ],
+     "title": {
+      "sw": "Usalama wa watumiaji na gharama za uharibifu",
+      "en": "Road user safety and paying for damage"
+     },
+     "body": {
+      "sw": "Mamlaka ya barabara lazima izingatie usalama wa watumiaji kwa kuweka njia za miguu, madaraja ya juu na vivuko. Watumiaji nao lazima watumie barabara bila kujihatarisha au kuwahatarisha wengine. Gari likiharibu barabara au alama kwa kukiuka sheria, mamlaka inaweza kudai gharama kutoka kwa mmiliki wa gari.",
+      "en": "The road authority must provide for safety with sidewalks, overhead bridges and zebra crossings. Road users must use the road without putting themselves or others at risk. If a vehicle damages the road or its signs in breach of the law, the authority can recover the cost from the vehicle's owner."
+     }
+    }
+   ]
+  },
+  {
+   "id": "eac-load",
+   "short": {
+    "sw": "Udhibiti wa Uzito EAC",
+    "en": "EAC Vehicle Load Act"
+   },
+   "title": {
+    "sw": "Sheria ya Udhibiti wa Uzito wa Magari ya Jumuiya ya Afrika Mashariki, 2016",
+    "en": "The East African Community Vehicle Load Control Act, 2016"
+   },
+   "about": {
+    "sw": "Uzito wa juu wa magari makubwa na mizani kwenye barabara kuu za kikanda.",
+    "en": "Weight limits and weighbridges for heavy vehicles on regional trunk roads."
+   },
+   "note": {
+    "sw": "Inahusu hasa magari makubwa, si gari dogo la Daraja B.",
+    "en": "Mainly for heavy vehicles, not Class B private cars."
+   },
+   "sections": [
+    {
+     "ref": "s.3, s.4, s.8",
+     "modules": [
+      2
+     ],
+     "title": {
+      "sw": "Sheria hii inamhusu nani",
+      "en": "Who this Act applies to"
+     },
+     "body": {
+      "sw": "Sheria hii inadhibiti uzito wa magari kwenye Mtandao wa Barabara Kuu za Kikanda, kama Dar es Salaam-Dodoma, Morogoro-Iringa-Mbeya-Tunduma na Arusha-Namanga. Gari lenye uzito wa jumla wa kilo 3,500 au zaidi lazima lipimwe kwenye kila mzani lililopo njiani. Magari madogo ya binafsi kwa kawaida hayafiki uzito huo, lakini dereva anayeendelea na madaraja makubwa lazima aijue.",
+      "en": "This Act controls vehicle weights on the Regional Trunk Road Network, such as Dar es Salaam-Dodoma, Morogoro-Iringa-Mbeya-Tunduma and Arusha-Namanga. A vehicle with a gross weight of 3,500 kg or more must be weighed at every weighing station on its route. Private cars are normally below that, but drivers moving up to heavier classes must know it."
+     }
+    },
+    {
+     "ref": "s.4, s.5, Jedwali 2-4 / Schedules 2-4",
+     "modules": [
+      2
+     ],
+     "title": {
+      "sw": "Uzito na vipimo vya juu",
+      "en": "Maximum weights and sizes"
+     },
+     "body": {
+      "sw": "Uzito wa jumla hauzidi tani 56, na gari halizidi ekseli saba. Ekseli moja yenye matairi mawili ya kawaida hubeba hadi tani 8, na yenye matairi manne hadi tani 10. Kundi la ekseli mbili (matairi 8) ni tani 18, na la ekseli tatu (matairi 12) ni tani 24. Upana wa juu ni mita 2.65 na urefu wa kwenda juu mita 4.3. Mzigo hauchomozi zaidi ya mita 1.25 mbele au nyuma, na mita 0.15 pembeni.",
+      "en": "Gross weight may not exceed 56 tonnes, with at most seven axles. A single axle with two conventional tyres carries up to 8 tonnes, and with four tyres up to 10 tonnes. A tandem axle group (8 tyres) is 18 tonnes and a tridem group (12 tyres) is 24 tonnes. Maximum width is 2.65 metres and height 4.3 metres. A load may not project more than 1.25 metres at the front or rear, or 0.15 metres at the sides."
+     }
+    },
+    {
+     "ref": "s.6, s.15, s.16, s.17",
+     "modules": [
+      2
+     ],
+     "title": {
+      "sw": "Gari likizidi uzito",
+      "en": "If the vehicle is overloaded"
+     },
+     "body": {
+      "sw": "Dereva lazima atii ofisa aliyeidhinishwa anayemwelekeza kwenye mzani. Gari likizidi uzito, haliendelei na safari hadi mzigo upunguzwe au upangwe upya, lipimwe tena, na tozo ilipwe au dhamana itolewe. Dereva lazima amjulishe mmiliki. Msafirishaji hulipa tozo na uharibifu wowote wa barabara au daraja.",
+      "en": "The driver must obey an authorised officer who directs the vehicle to a weighing station. An overloaded vehicle may not continue until the load is reduced or rearranged, the vehicle is weighed again, and the fee is paid or a guarantee given. The driver must tell the owner. The transporter pays the overloading fee and any damage to the road or a bridge."
+     }
+    },
+    {
+     "ref": "s.18, s.20, s.21",
+     "modules": [
+      2
+     ],
+     "title": {
+      "sw": "Makosa na adhabu",
+      "en": "Offences and penalties"
+     },
+     "body": {
+      "sw": "Ni kosa kukwepa mzani, kubeba mzigo maalum bila kibali, kughushi cheti cha uzito, kutoa rushwa au kumzuia ofisa. Adhabu ya juu ni faini ya dola za Marekani 15,000, kifungo cha miaka mitatu, au vyote. Msafirishaji anayerudia kuzidisha uzito anaweza kuwekewa pointi za makosa, kupigwa marufuku kutumia barabara fulani au kupendekezwa kunyang'anywa leseni ya usafirishaji.",
+      "en": "It is an offence to dodge a weighbridge, carry a special load without a permit, forge a weighing certificate, offer a bribe or obstruct an officer. The maximum penalty is a fine of 15,000 US dollars, three years in prison, or both. Transporters who keep overloading can collect demerit points, be banned from certain roads or be recommended for withdrawal of their operating licence."
+     }
+    }
+   ]
+  },
+  {
+   "id": "eac-special",
+   "short": {
+    "sw": "Mizigo Maalum EAC",
+    "en": "EAC Special Loads"
+   },
+   "title": {
+    "sw": "Kanuni za Mizigo Maalum za Jumuiya ya Afrika Mashariki, 2018",
+    "en": "The EAC Vehicle Load Control (Special Loads) Regulations, 2018"
+   },
+   "about": {
+    "sw": "Vibali, alama na masharti ya kusafirisha mizigo mikubwa, mizito au hatarishi.",
+    "en": "Permits, markings and conditions for oversized, very heavy or hazardous loads."
+   },
+   "note": {
+    "sw": "Inahusu hasa magari makubwa, si gari dogo la Daraja B.",
+    "en": "Mainly for heavy vehicles, not Class B private cars."
+   },
+   "sections": [
+    {
+     "ref": "reg.2, reg.3, reg.4",
+     "modules": [
+      2
+     ],
+     "title": {
+      "sw": "Aina za mizigo maalum na kibali",
+      "en": "Special loads and permits"
+     },
+     "body": {
+      "sw": "Mizigo maalum ni: mzigo usio wa kawaida kwa ukubwa (abnormal), mzigo mgumu kushughulikia (awkward), mzigo hatarishi (hazardous), mzigo usiotulia (unstable) na mzigo mzito kupita kiasi usiogawanyika (super load). Safari haianzi kabla Waziri hajatoa kibali maalum. Mwenye kibali huijulisha mamlaka ya barabara angalau siku 14 kabla ya safari.",
+      "en": "Special loads are abnormal loads (too large and cannot be divided), awkward loads, hazardous loads, unstable loads and super loads (too heavy and cannot be divided). The journey may not start before the Minister issues a special permit. The permit holder must notify the roads authority at least 14 days before the journey."
+     }
+    },
+    {
+     "ref": "reg.7, reg.9, reg.10, reg.11, reg.12",
+     "modules": [
+      2,
+      3
+     ],
+     "title": {
+      "sw": "Ukikutana na mzigo maalum barabarani",
+      "en": "Meeting a special load on the road"
+     },
+     "body": {
+      "sw": "Gari la mzigo maalum hutambulika kwa bendera nyekundu kwenye pembe nne, taa ya kumulika na maandishi 'ABNORMAL LOAD' mbele na nyuma. Gari la mzigo hatarishi huandikwa 'HAZARDOUS AND DANGEROUS CARGO' pande zote. Kwa kawaida husafiri kati ya saa 12:30 asubuhi na saa 12:30 jioni, na huenda likawa na msindikizo. Ukiliona, punguza mwendo, acha nafasi kubwa na upite tu pale ni salama kabisa.",
+      "en": "A special load can be recognised by red flags on its four corners, a flashing light and 'ABNORMAL LOAD' signs at the front and rear. Hazardous cargo is marked 'HAZARDOUS AND DANGEROUS CARGO' on all sides. These vehicles normally travel between 6:30 am and 6:30 pm and may have an escort. When you see one, slow down, leave plenty of space and pass only when it is completely safe."
+     }
+    }
+   ]
+  },
+  {
+   "id": "eac-dims",
+   "short": {
+    "sw": "Vipimo vya Magari EAC",
+    "en": "EAC Vehicle Dimensions"
+   },
+   "title": {
+    "sw": "Kanuni za Vipimo vya Magari na Mpangilio wa Ekseli za Jumuiya ya Afrika Mashariki, 2018",
+    "en": "The EAC Vehicle Load Control (Vehicle Dimensions and Axle Configurations) Regulations, 2018"
+   },
+   "about": {
+    "sw": "Vipimo vya magari, ekseli, matairi na matangi ya vimiminika.",
+    "en": "Vehicle sizes, axles, tyres and liquid tanks."
+   },
+   "note": {
+    "sw": "Inahusu hasa magari makubwa, si gari dogo la Daraja B.",
+    "en": "Mainly for heavy vehicles, not Class B private cars."
+   },
+   "sections": [
+    {
+     "ref": "reg.3, reg.5",
+     "modules": [
+      6
+     ],
+     "title": {
+      "sw": "Vipimo na matairi",
+      "en": "Dimensions and tyres"
+     },
+     "body": {
+      "sw": "Upana wa gari haujumuishi kioo cha pembeni isipokuwa kikichomoza zaidi ya sentimita 20 kupita sehemu pana zaidi ya gari au mzigo. Usiendeshe gari lisilo na matairi yenye upepo wa kutosha kubeba uzito wake kwa usalama, au lenye gurudumu au tairi lililoharibika kiasi cha kutogusa barabara sawasawa.",
+      "en": "A vehicle's width does not include an outside mirror unless it sticks out more than 20 centimetres beyond the widest part of the vehicle or load. Do not drive a vehicle unless its tyres are inflated well enough to carry its weight safely, or if a wheel or tyre is so damaged that it does not press evenly on the road."
+     }
+    },
+    {
+     "ref": "reg.4, reg.6, reg.7",
+     "modules": [
+      2
+     ],
+     "title": {
+      "sw": "Ekseli na mizigo ya vimiminika",
+      "en": "Axles and liquid loads"
+     },
+     "body": {
+      "sw": "Gari lisilo na tela halizidi ekseli tatu, isipokuwa lenye ekseli mbili za usukani. Ekseli inayoinuliwa lazima ijishushe yenyewe ekseli ya jirani inapofikia uzito wa juu, na vitovu vyake vya magurudumu hupakwa rangi ya chungwa au nyekundu. Tangi la vimiminika lina ujazo wa juu kulingana na aina ya gari na bidhaa, na lazima liwe na mchoro na jedwali la ujazo kila upande.",
+      "en": "A rigid vehicle has at most three axles, unless it has two steering axles. A liftable axle must drop by itself when the axle beside it reaches the legal limit, and its wheel hubs are painted bright orange or red. A liquid tank has a maximum volume that depends on the vehicle and product, and must show a diagram and volume table on each side."
+     }
+    }
+   ]
+  }
+ ]
+}

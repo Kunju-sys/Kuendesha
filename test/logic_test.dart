@@ -7,7 +7,7 @@ import 'package:kuendesha/logic/mock_test.dart';
 
 Content loadContent() {
   Map<String, dynamic> j(String f) => jsonDecode(File('assets/content/$f').readAsStringSync());
-  return Content.fromJson(j('modules.json'), j('book.json'), j('questions.json'));
+  return Content.fromJson(j('modules.json'), j('book.json'), j('questions.json'), j('laws.json'));
 }
 
 void main() {
@@ -26,6 +26,40 @@ void main() {
     expect(c.format.total, 50);
     expect(c.format.minutes, 120);
     expect(c.format.passPercent, 70);
+  });
+
+  test('the five laws are complete in both languages and linked to real modules', () {
+    expect(c.laws.map((l) => l.id), ['rta', 'roads', 'eac-load', 'eac-special', 'eac-dims']);
+    final ids = {for (final m in c.modules) m.id};
+    for (final l in c.laws) {
+      expect(l.sections, isNotEmpty);
+      for (final x in l.sections) {
+        expect([x.ref, x.title.sw, x.title.en, x.body.sw, x.body.en].every((t) => t.isNotEmpty), isTrue);
+        expect(x.modules, isNotEmpty);
+        expect(ids.containsAll(x.modules), isTrue, reason: '${l.id} ${x.ref}');
+      }
+    }
+    expect(c.lawSectionsFor(3), isNotEmpty);
+  });
+
+  test('question bank is well formed', () {
+    expect({for (final q in c.questions) q.id}.length, c.questions.length);
+    for (final q in c.questions) {
+      expect(q.question.sw.isNotEmpty && q.question.en.isNotEmpty, isTrue, reason: q.id);
+      if (q.type == QType.mcq) {
+        expect(q.answer as int, inInclusiveRange(0, q.options.length - 1), reason: q.id);
+        expect({for (final o in q.options) o.sw}.length, q.options.length, reason: q.id);
+      }
+      if (q.type == QType.matching) {
+        expect(q.pairs.length, 5, reason: q.id);
+        expect({for (final p in q.pairs) p.right.sw}.length, 5, reason: q.id);
+      }
+      if (q.type == QType.shortAnswer) {
+        // The model answer must earn the mark in either language.
+        expect(markShort(q, q.modelAnswer!.sw), 1, reason: '${q.id} sw');
+        expect(markShort(q, q.modelAnswer!.en), 1, reason: '${q.id} en');
+      }
+    }
   });
 
   test('approved questions are enough for a full mock test', () {

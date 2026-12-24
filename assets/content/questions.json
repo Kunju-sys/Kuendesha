@@ -4970,6 +4970,1780 @@
 "source": "Kitabu cha Wanafunzi Moduli 14",
 "status": "approved",
 "review_note": "Approved by owner 2026-12-12"
+},
+{
+"id": "MC077",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Dereva anayesimamishwa na polisi bila leseni mkononi anaweza kuiwasilisha kituoni ndani ya muda gani bila kutiwa hatiani?",
+"en": "A driver stopped without the licence in hand can bring it to the police station within what time without being convicted?"
+},
+"options": [
+{
+"sw": "Saa 24",
+"en": "24 hours"
+},
+{
+"sw": "Siku 3",
+"en": "3 days"
+},
+{
+"sw": "Siku 14",
+"en": "14 days"
+},
+{
+"sw": "Mwezi 1",
+"en": "1 month"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Dereva lazima abebe leseni, lakini sheria inampa siku tatu kuiwasilisha kituo alichoelekezwa.",
+"en": "A driver must carry the licence, but the law gives three days to bring it to the station named by the officer."
+},
+"source": "Road Traffic Act Cap.168 s.91",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC078",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Ukiuza gari, Msajili anapaswa kujulishwa ndani ya:",
+"en": "When you sell a vehicle, the Registrar must be told within:"
+},
+"options": [
+{
+"sw": "Siku 7",
+"en": "7 days"
+},
+{
+"sw": "Siku 30",
+"en": "30 days"
+},
+{
+"sw": "Miezi 3",
+"en": "3 months"
+},
+{
+"sw": "Mwaka 1",
+"en": "1 year"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Mabadiliko ya umiliki huripotiwa ndani ya siku saba.",
+"en": "A change of ownership is reported within seven days."
+},
+"source": "Road Traffic Act Cap.168 s.21",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC079",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Leseni ya mwanafunzi haiwezi kuhuishwa baada ya miezi mingapi kama hajafanya mtihani wowote wa udereva?",
+"en": "After how many months can a learner licence no longer be renewed if the learner has taken no driving test?"
+},
+"options": [
+{
+"sw": "3",
+"en": "3"
+},
+{
+"sw": "6",
+"en": "6"
+},
+{
+"sw": "15",
+"en": "15"
+},
+{
+"sw": "24",
+"en": "24"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Lazima ufanye angalau mtihani mmoja ndani ya miezi 15 tangu leseni ya kwanza ya mwanafunzi.",
+"en": "You must take at least one test within 15 months of first getting the learner licence."
+},
+"source": "Road Traffic Act Cap.168 s.26",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC080",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Mtu mwenye miaka 16 au 17 anaweza kupewa leseni ya kuendesha:",
+"en": "A person aged 16 or 17 may be licensed to drive:"
+},
+"options": [
+{
+"sw": "Moped pekee",
+"en": "A moped only"
+},
+{
+"sw": "Gari dogo",
+"en": "A private car"
+},
+{
+"sw": "Basi",
+"en": "A bus"
+},
+{
+"sw": "Lori",
+"en": "A truck"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Vyombo vingine vyote vya moto vinahitaji umri wa miaka 18 au zaidi.",
+"en": "All other motor vehicles need a driver aged 18 or over."
+},
+"source": "Road Traffic Act Cap.168 s.30",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC081",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Umelipa faini ya papo kwa papo ndani ya siku 28. Matokeo yake ni:",
+"en": "You pay a fixed-penalty notice within 28 days. The result is:"
+},
+"options": [
+{
+"sw": "Bado utashtakiwa kwa kosa hilo",
+"en": "You are still prosecuted for that offence"
+},
+{
+"sw": "Leseni inafutwa",
+"en": "Your licence is cancelled"
+},
+{
+"sw": "Gari linataifishwa",
+"en": "The vehicle is forfeited"
+},
+{
+"sw": "Hushtakiwi kwa kosa hilo",
+"en": "You are not prosecuted for that offence"
+}
+],
+"answer": 3,
+"explanation": {
+"sw": "Kulipa kwa wakati kunaondoa uwezekano wa kutiwa hatiani kwa kosa hilo.",
+"en": "Paying in time removes liability to conviction for that offence."
+},
+"source": "Road Traffic Act Cap.168 s.109",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC082",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Kutokea njia ya vumbi au eneo binafsi kuingia barabara ya umma, dereva anapaswa:",
+"en": "Coming out of an earth track or private property onto a public road, a driver must:"
+},
+"options": [
+{
+"sw": "Kupiga honi na kuingia",
+"en": "Hoot and pull out"
+},
+{
+"sw": "Kuongeza mwendo",
+"en": "Speed up"
+},
+{
+"sw": "Kuwapisha walio kwenye barabara hiyo",
+"en": "Give way to vehicles on that road"
+},
+{
+"sw": "Kusubiri kupishwa",
+"en": "Wait to be given way"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Magari yaliyo tayari kwenye barabara yana haki ya kupita kwanza.",
+"en": "Vehicles already on the road go first."
+},
+"source": "Road Traffic Act Cap.168 s.61(20)-(21)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC083",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Taa ni ya kijani, lakini msongamano utakufanya usimame katikati ya makutano. Unapaswa:",
+"en": "The light is green, but traffic would leave you stopped in the middle of the intersection. You should:"
+},
+"options": [
+{
+"sw": "Kuingia kwa sababu taa ni ya kijani",
+"en": "Enter because the light is green"
+},
+{
+"sw": "Kubaki nje ya makutano hadi kuwe na nafasi",
+"en": "Stay out of the intersection until there is room"
+},
+{
+"sw": "Kupiga honi",
+"en": "Hoot"
+},
+{
+"sw": "Kupita kulia",
+"en": "Pass on the right"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Sheria inakataza kuingia kwenye makutano ukijua utayaziba, hata taa ikiwa ya kijani.",
+"en": "The law forbids entering an intersection you would block, even on green."
+},
+"source": "Road Traffic Act Cap.168 s.61(22)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC084",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Unaruhusiwa kulipita gari upande wa kushoto wakati:",
+"en": "You may overtake a vehicle on the left when:"
+},
+"options": [
+{
+"sw": "Limeashiria kugeuka kulia na limesogea upande huo",
+"en": "It has signalled right and moved over to the right"
+},
+{
+"sw": "Una haraka",
+"en": "You are in a hurry"
+},
+{
+"sw": "Linaenda polepole",
+"en": "It is moving slowly"
+},
+{
+"sw": "Hakuna askari",
+"en": "There is no police officer"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Kwa kawaida kupita ni upande wa kulia; hii ndiyo hali inayoruhusu upande wa kushoto.",
+"en": "Overtaking is normally on the right; this is the case where the left is allowed."
+},
+"source": "Road Traffic Act Cap.168 s.61(3)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC085",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Dereva mwingine anapoanza kukupita, unapaswa:",
+"en": "When another driver starts to overtake you, you must:"
+},
+"options": [
+{
+"sw": "Kuongeza mwendo",
+"en": "Accelerate"
+},
+{
+"sw": "Kusogea katikati",
+"en": "Move to the middle"
+},
+{
+"sw": "Kufunga breki ghafla",
+"en": "Brake suddenly"
+},
+{
+"sw": "Kukaa kushoto na kutoongeza mwendo",
+"en": "Keep left and not accelerate"
+}
+],
+"answer": 3,
+"explanation": {
+"sw": "Kuongeza mwendo humweka anayepita kwenye hatari ya gari linalokuja.",
+"en": "Speeding up puts the overtaking driver at risk from oncoming traffic."
+},
+"source": "Road Traffic Act Cap.168 s.61(10)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC086",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Huruhusiwi kuegesha ndani ya umbali gani kutoka kivuko cha waenda kwa miguu?",
+"en": "You may not park within what distance of a pedestrian crossing?"
+},
+"options": [
+{
+"sw": "Mita 2",
+"en": "2 metres"
+},
+{
+"sw": "Mita 5",
+"en": "5 metres"
+},
+{
+"sw": "Mita 15",
+"en": "15 metres"
+},
+{
+"sw": "Mita 30",
+"en": "30 metres"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Umbali huo huo wa mita 5 unahusu makutano na kivuko cha reli.",
+"en": "The same 5 metres applies to intersections and level crossings."
+},
+"source": "Road Traffic Act Cap.168 s.85(3)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC087",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Huruhusiwi kuegesha ndani ya umbali gani kila upande wa alama ya kituo cha basi?",
+"en": "You may not park within what distance either side of a bus stop sign?"
+},
+"options": [
+{
+"sw": "Mita 3",
+"en": "3 metres"
+},
+{
+"sw": "Mita 5",
+"en": "5 metres"
+},
+{
+"sw": "Mita 15",
+"en": "15 metres"
+},
+{
+"sw": "Mita 50",
+"en": "50 metres"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Eneo la mita 15 kila upande huachwa wazi kwa mabasi.",
+"en": "15 metres on each side is kept clear for buses."
+},
+"source": "Road Traffic Act Cap.168 s.85(3)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC088",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Msafara rasmi unakaribia kwenye barabara yenye njia moja kila upande. Unapaswa:",
+"en": "An official motorcade approaches on a road with one lane each way. You must:"
+},
+"options": [
+{
+"sw": "Kusimama mwisho wa kushoto wa barabara",
+"en": "Stop at the extreme left of the road"
+},
+{
+"sw": "Kuufuata kwa nyuma",
+"en": "Follow behind it"
+},
+{
+"sw": "Kuongeza mwendo mbele yake",
+"en": "Speed up ahead of it"
+},
+{
+"sw": "Kusimama katikati",
+"en": "Stop in the middle"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Madereva wote husimama kushoto kabisa hadi msafara upite.",
+"en": "All drivers stop at the extreme left until the motorcade has passed."
+},
+"source": "Road Traffic Act Cap.168 s.52",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC089",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Basi la abiria linawasha ishara ya kuondoka kituoni mjini. Unapaswa:",
+"en": "A passenger bus signals to leave a bus stop in a built-up area. You should:"
+},
+"options": [
+{
+"sw": "Kulipita haraka",
+"en": "Rush past it"
+},
+{
+"sw": "Kupiga honi lisubiri",
+"en": "Hoot so it waits"
+},
+{
+"sw": "Kusimama mbele yake",
+"en": "Stop in front of it"
+},
+{
+"sw": "Kupunguza mwendo au kusimama ili liondoke",
+"en": "Slow down or stop to let it move off"
+}
+],
+"answer": 3,
+"explanation": {
+"sw": "Mabasi ya abiria hupewa nafasi ya kuondoka kituoni mjini.",
+"en": "Passenger buses are given priority to move off from bus stops in built-up areas."
+},
+"source": "Road Traffic Act Cap.168 s.61(14)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC090",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Taa ni nyekundu lakini askari anakuelekeza upite. Unafuata nini?",
+"en": "The light is red but a police officer directs you to go. What do you follow?"
+},
+"options": [
+{
+"sw": "Taa",
+"en": "The light"
+},
+{
+"sw": "Alama ya kipaumbele",
+"en": "The priority sign"
+},
+{
+"sw": "Askari",
+"en": "The officer"
+},
+{
+"sw": "Gari la mbele",
+"en": "The vehicle ahead"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Maelekezo ya askari anayeongoza magari yako juu ya taa, alama na michoro.",
+"en": "Directions of an officer controlling traffic come before lights, signs and markings."
+},
+"source": "Road Traffic Act Cap.168 s.87",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC091",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Faini ya kuharibu, kuondoa au kufunika alama ya barabarani si chini ya:",
+"en": "The fine for damaging, removing or hiding a road sign is at least:"
+},
+"options": [
+{
+"sw": "TZS 10,000",
+"en": "TZS 10,000"
+},
+{
+"sw": "TZS 50,000",
+"en": "TZS 50,000"
+},
+{
+"sw": "TZS 200,000",
+"en": "TZS 200,000"
+},
+{
+"sw": "TZS 5,000,000",
+"en": "TZS 5,000,000"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Kosa hili linaweza pia kuleta kifungo kisichozidi mwaka mmoja.",
+"en": "It can also bring up to one year in prison."
+},
+"source": "Roads Act 2007 s.31",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC092",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Gari halina viashiria. Kuonyesha unageuka, dereva:",
+"en": "A vehicle has no indicators. To show a turn, the driver:"
+},
+"options": [
+{
+"sw": "Ananyoosha mkono sambamba na ardhi upande anaokwenda",
+"en": "Stretches an arm out horizontally towards that side"
+},
+{
+"sw": "Anapiga honi mara mbili",
+"en": "Hoots twice"
+},
+{
+"sw": "Anawasha taa za mbele",
+"en": "Switches on the headlights"
+},
+{
+"sw": "Anainua mkono juu",
+"en": "Raises an arm"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Mkono ulionyooshwa huonyesha upande; mkono ulioinuliwa huonyesha kusimama.",
+"en": "An outstretched arm shows direction; a raised arm shows stopping."
+},
+"source": "Road Traffic Act Cap.168 s.47",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC093",
+"type": "mcq",
+"module": 6,
+"question": {
+"sw": "Tairi lenye uharibifu unaolifanya lisiguse barabara sawasawa:",
+"en": "A tyre so damaged that it does not press evenly on the road:"
+},
+"options": [
+{
+"sw": "Linaruhusiwa mjini",
+"en": "Is allowed in town"
+},
+{
+"sw": "Linaruhusiwa ukienda polepole",
+"en": "Is allowed if you drive slowly"
+},
+{
+"sw": "Linaruhusiwa siku kavu",
+"en": "Is allowed on dry days"
+},
+{
+"sw": "Haliruhusiwi kuendeshwa",
+"en": "Must not be driven on"
+}
+],
+"answer": 3,
+"explanation": {
+"sw": "Kanuni zinakataza kuendesha gari lenye gurudumu au tairi la namna hiyo.",
+"en": "The regulations forbid driving a vehicle with such a wheel or tyre."
+},
+"source": "EAC Vehicle Dimensions Regulations 2018 reg.5",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC094",
+"type": "mcq",
+"module": 7,
+"question": {
+"sw": "Kwa mujibu wa Sheria ya Usalama Barabarani, gari haliendeshwi mpaka mikanda ifungwe na:",
+"en": "Under the Road Traffic Act, a vehicle may not be driven unless seat belts are worn by:"
+},
+"options": [
+{
+"sw": "Dereva pekee",
+"en": "The driver only"
+},
+{
+"sw": "Abiria wa nyuma pekee",
+"en": "Rear passengers only"
+},
+{
+"sw": "Dereva na abiria wa mbele",
+"en": "The driver and the front-seat passenger"
+},
+{
+"sw": "Hakuna",
+"en": "Nobody"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Huo ndio wajibu wa chini wa kisheria; kwa usalama, kila abiria afunge mkanda.",
+"en": "That is the legal minimum; for safety, every passenger should wear a belt."
+},
+"source": "Road Traffic Act Cap.168 s.45(11)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC095",
+"type": "mcq",
+"module": 9,
+"question": {
+"sw": "Umbali sahihi nyuma ya gari la mbele ni ule unaokuwezesha:",
+"en": "The right distance behind the vehicle ahead is one that lets you:"
+},
+"options": [
+{
+"sw": "Kusoma namba zake",
+"en": "Read its number plate"
+},
+{
+"sw": "Kuepuka kuligonga likisimama ghafla",
+"en": "Avoid hitting it if it stops suddenly"
+},
+{
+"sw": "Kulipita haraka",
+"en": "Overtake it quickly"
+},
+{
+"sw": "Kuzuia wengine kuingia",
+"en": "Stop others from pulling in"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Sheria inataka umbali wa kutosha kuzuia mgongano gari la mbele likipunguza mwendo au kusimama ghafla.",
+"en": "The law requires enough distance to avoid a collision if the vehicle ahead slows or stops suddenly."
+},
+"source": "Road Traffic Act Cap.168 s.62(10)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC096",
+"type": "mcq",
+"module": 10,
+"question": {
+"sw": "Kisheria, taa za usiku zinahitajika pia mchana wakati:",
+"en": "In law, night-time lights are also needed by day when:"
+},
+"options": [
+{
+"sw": "Mwonekano ni hafifu kwa mvua au ukungu",
+"en": "Visibility is low because of rain or fog"
+},
+{
+"sw": "Kuna jua kali",
+"en": "The sun is bright"
+},
+{
+"sw": "Uko mjini",
+"en": "You are in town"
+},
+{
+"sw": "Barabara ni tupu",
+"en": "The road is empty"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Sheria inahesabu vipindi vya mwonekano hafifu kama usiku.",
+"en": "The law counts periods of low visibility as night."
+},
+"source": "Road Traffic Act Cap.168 s.48",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC097",
+"type": "mcq",
+"module": 10,
+"question": {
+"sw": "Unapaswa kutumia taa za mwanga mfupi (dipped) usiku wakati:",
+"en": "At night you must use dipped headlights when:"
+},
+"options": [
+{
+"sw": "Uko peke yako barabarani nje ya mji",
+"en": "You are alone on a rural road"
+},
+{
+"sw": "Umeegesha",
+"en": "You are parked"
+},
+{
+"sw": "Kuna mwanga wa jua",
+"en": "There is sunlight"
+},
+{
+"sw": "Unakutana na gari linalokuja",
+"en": "You are meeting an oncoming vehicle"
+}
+],
+"answer": 3,
+"explanation": {
+"sw": "Mwanga mrefu humpofusha dereva anayekuja.",
+"en": "Full beam dazzles the oncoming driver."
+},
+"source": "Road Traffic Act Cap.168 s.48(5)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC098",
+"type": "mcq",
+"module": 11,
+"question": {
+"sw": "Dereva anakataa kupimwa pumzi baada ya polisi kumshuku amelewa. Mahakama inaweza:",
+"en": "A driver suspected of drinking refuses a breath test. The court can:"
+},
+"options": [
+{
+"sw": "Kumwachia huru",
+"en": "Let the driver go"
+},
+{
+"sw": "Kumpa onyo la mdomo tu",
+"en": "Give only a verbal warning"
+},
+{
+"sw": "Kuchukulia kuwa alizidi kiwango cha pombe",
+"en": "Take it as evidence that the driver was over the limit"
+},
+{
+"sw": "Kumwongezea pointi",
+"en": "Add points in the driver's favour"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Kukataa kupimwa ni kosa, na pia ni ushahidi wa awali kuwa kiwango kilizidi.",
+"en": "Refusing is itself an offence and is also prima facie evidence of being over the limit."
+},
+"source": "Road Traffic Act Cap.168 s.57",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC099",
+"type": "mcq",
+"module": 11,
+"question": {
+"sw": "Gari la mbele limesimama kwenye kivuko cha waenda kwa miguu. Unapaswa:",
+"en": "The vehicle ahead has stopped at a pedestrian crossing. You should:"
+},
+"options": [
+{
+"sw": "Kulipita kulia",
+"en": "Pass it on the right"
+},
+{
+"sw": "Kusimama na kuhakikisha hakuna anayevuka",
+"en": "Stop and make sure no one is crossing"
+},
+{
+"sw": "Kupiga honi",
+"en": "Hoot"
+},
+{
+"sw": "Kulipita kushoto",
+"en": "Pass it on the left"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Gari lililosimama linaweza kumficha mtu anayevuka.",
+"en": "The stopped vehicle may be hiding someone who is crossing."
+},
+"source": "Road Traffic Act Cap.168 s.78(12)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC100",
+"type": "mcq",
+"module": 12,
+"question": {
+"sw": "Umeweka jiwe nyuma ya tairi gari lilipokwama mlimani. Kabla ya kuondoka unapaswa:",
+"en": "You put a stone behind the wheel when the car broke down on a hill. Before leaving you must:"
+},
+"options": [
+{
+"sw": "Kuliondoa barabarani",
+"en": "Remove it from the road"
+},
+{
+"sw": "Kuliacha limsaidie mwingine",
+"en": "Leave it to help someone else"
+},
+{
+"sw": "Kulisukuma katikati",
+"en": "Push it to the middle"
+},
+{
+"sw": "Kulipaka rangi",
+"en": "Paint it"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Kuacha jiwe au gogo barabarani ni kosa na husababisha ajali.",
+"en": "Leaving a stone or log on the road is an offence and causes accidents."
+},
+"source": "Roads Act 2007 s.50",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC101",
+"type": "mcq",
+"module": 12,
+"question": {
+"sw": "Kumwaga mafuta ya petroli yanayoharibu barabara ya lami:",
+"en": "Spilling petroleum that damages a paved road:"
+},
+"options": [
+{
+"sw": "Ni jambo la kawaida",
+"en": "Is normal"
+},
+{
+"sw": "Ni kosa lenye faini isiyopungua TZS milioni 1",
+"en": "Is an offence with a fine of at least TZS 1 million"
+},
+{
+"sw": "Linaruhusiwa usiku",
+"en": "Is allowed at night"
+},
+{
+"sw": "Ni kosa la mmiliki wa duka pekee",
+"en": "Is only the shopkeeper's offence"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Adhabu inaweza pia kuwa kifungo kisichozidi miaka mitatu.",
+"en": "The penalty can also be up to three years in prison."
+},
+"source": "Roads Act 2007 s.49",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC102",
+"type": "mcq",
+"module": 13,
+"question": {
+"sw": "Ajali yenye majeruhi lazima iripotiwe polisi haraka na si zaidi ya:",
+"en": "An accident with injuries must be reported to the police as soon as possible and within:"
+},
+"options": [
+{
+"sw": "Saa 12",
+"en": "12 hours"
+},
+{
+"sw": "Saa 48",
+"en": "48 hours"
+},
+{
+"sw": "Siku 7",
+"en": "7 days"
+},
+{
+"sw": "Siku 30",
+"en": "30 days"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Isipokuwa kama dereva mwenyewe ameumia kiasi cha kushindwa kuripoti.",
+"en": "Unless the driver is too badly injured to report it."
+},
+"source": "Road Traffic Act Cap.168 s.68",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC103",
+"type": "mcq",
+"module": 13,
+"question": {
+"sw": "Baada ya ajali, si salama kusimama eneo la tukio. Dereva anapaswa:",
+"en": "After an accident it is not safe to stop at the scene. The driver must:"
+},
+"options": [
+{
+"sw": "Kwenda nyumbani na kusubiri",
+"en": "Go home and wait"
+},
+{
+"sw": "Kuripoti mara moja kituo cha polisi kilicho karibu",
+"en": "Report at once to the nearest police station"
+},
+{
+"sw": "Kuripoti baada ya wiki",
+"en": "Report after a week"
+},
+{
+"sw": "Kumpigia rafiki tu",
+"en": "Only call a friend"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Kutosimama kunaruhusiwa tu kama si salama, na lazima uripoti mara moja.",
+"en": "Not stopping is allowed only when it is unsafe, and you must then report at once."
+},
+"source": "Road Traffic Act Cap.168 s.68(1)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC104",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Kwenye barabara kuu za kikanda za EAC, magari ya uzito gani lazima yapimwe kwenye kila mzani?",
+"en": "On the EAC regional trunk roads, vehicles of what gross weight must be weighed at every weighing station?"
+},
+"options": [
+{
+"sw": "Kilo 1,000 au zaidi",
+"en": "1,000 kg or more"
+},
+{
+"sw": "Kilo 3,500 au zaidi",
+"en": "3,500 kg or more"
+},
+{
+"sw": "Kilo 10,000 au zaidi",
+"en": "10,000 kg or more"
+},
+{
+"sw": "Kilo 56,000 au zaidi",
+"en": "56,000 kg or more"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Kanuni hii inahusu magari ya mizigo na mabasi makubwa zaidi kuliko magari binafsi.",
+"en": "This rule mostly affects goods vehicles and large buses, not private cars."
+},
+"source": "EAC Vehicle Load Control Act 2016 s.8",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC105",
+"type": "mcq",
+"module": 2,
+"question": {
+"sw": "Uzito wa jumla wa juu wa gari kwenye barabara kuu za kikanda za EAC ni:",
+"en": "The maximum gross vehicle weight on EAC regional trunk roads is:"
+},
+"options": [
+{
+"sw": "Tani 24",
+"en": "24 tonnes"
+},
+{
+"sw": "Tani 40",
+"en": "40 tonnes"
+},
+{
+"sw": "Tani 56",
+"en": "56 tonnes"
+},
+{
+"sw": "Tani 80",
+"en": "80 tonnes"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Gari hilo pia halizidi ekseli saba.",
+"en": "The vehicle may also have no more than seven axles."
+},
+"source": "EAC Vehicle Load Control Act 2016 Sch.3",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MC106",
+"type": "mcq",
+"module": 3,
+"question": {
+"sw": "Gari lenye bendera nyekundu kwenye pembe nne, taa ya kumulika na maandishi 'ABNORMAL LOAD' limebeba:",
+"en": "A vehicle with red flags on four corners, a flashing light and an 'ABNORMAL LOAD' sign is carrying:"
+},
+"options": [
+{
+"sw": "Abiria wa kawaida",
+"en": "Ordinary passengers"
+},
+{
+"sw": "Barua",
+"en": "Mail"
+},
+{
+"sw": "Mzigo maalum mkubwa kupita kiasi",
+"en": "An oversized special load"
+},
+{
+"sw": "Wagonjwa",
+"en": "Patients"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Punguza mwendo na acha nafasi kubwa.",
+"en": "Slow down and leave plenty of space."
+},
+"source": "EAC Special Loads Regulations 2018 reg.9, reg.11",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF046",
+"type": "true_false",
+"module": 2,
+"question": {
+"sw": "Askari anaweza kukuomba uonyeshe cheti cha usajili wa gari.",
+"en": "A police officer may ask you to show the vehicle's registration certificate."
+},
+"answer": true,
+"explanation": {
+"sw": "Dereva lazima abebe cheti halisi au nakala iliyothibitishwa.",
+"en": "The driver must carry the original or an authorised copy."
+},
+"source": "Road Traffic Act Cap.168 s.18",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF047",
+"type": "true_false",
+"module": 2,
+"question": {
+"sw": "Mmiliki wa gari anaweza kumruhusu mtu asiye na leseni aliendeshe.",
+"en": "A vehicle owner may allow an unlicensed person to drive it."
+},
+"answer": false,
+"explanation": {
+"sw": "Mmiliki naye anavunja sheria akimruhusu.",
+"en": "The owner also breaks the law by allowing it."
+},
+"source": "Road Traffic Act Cap.168 s.24",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF048",
+"type": "true_false",
+"module": 2,
+"question": {
+"sw": "Baada ya leseni kusimamishwa, lazima ufanye mtihani wa udereva kabla ya kuomba leseni tena.",
+"en": "After a licence suspension you must take a driving test before applying for a licence again."
+},
+"answer": true,
+"explanation": {
+"sw": "Hivyo ndivyo sheria inavyoagiza baada ya kipindi cha kusimamishwa.",
+"en": "The law requires it after a period of suspension."
+},
+"source": "Road Traffic Act Cap.168 s.34(5)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF049",
+"type": "true_false",
+"module": 3,
+"question": {
+"sw": "Kuendesha polepole mno na kuzuia wengine bila sababu si kosa.",
+"en": "Driving so slowly that you obstruct others without good reason is not an offence."
+},
+"answer": false,
+"explanation": {
+"sw": "Ni kosa kama kunazuia au kuudhi watumiaji wengine bila sababu ya msingi.",
+"en": "It is an offence if it obstructs or annoys other road users without reasonable excuse."
+},
+"source": "Road Traffic Act Cap.168 s.67",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF050",
+"type": "true_false",
+"module": 3,
+"question": {
+"sw": "Kuendesha ndani ya kikomo cha mwendo ni utetezi hata kama uendeshaji ulikuwa hatari.",
+"en": "Staying within the speed limit is a defence even if the driving was dangerous."
+},
+"answer": false,
+"explanation": {
+"sw": "Kufuata kikomo hakukuondolei kosa la uendeshaji hatari.",
+"en": "Obeying the limit does not excuse dangerous driving."
+},
+"source": "Road Traffic Act Cap.168 s.64",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF051",
+"type": "true_false",
+"module": 3,
+"question": {
+"sw": "Mashindano ya magari barabarani yanahitaji idhini ya Inspekta Jenerali wa Polisi au ofisa aliyemwidhinisha.",
+"en": "Racing on the road needs approval from the Inspector-General of Police or an officer they authorise."
+},
+"answer": true,
+"explanation": {
+"sw": "Bila idhini hiyo ni kosa.",
+"en": "Without that approval it is an offence."
+},
+"source": "Road Traffic Act Cap.168 s.62(11)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF052",
+"type": "true_false",
+"module": 3,
+"question": {
+"sw": "Barabara iliyofungwa kwa matengenezo inaweza kutumika kama huoni mafundi.",
+"en": "A road closed for repairs may be used if you see no workers."
+},
+"answer": false,
+"explanation": {
+"sw": "Vizuizi na matangazo ya mamlaka ya barabara hufuatwa wakati wote.",
+"en": "The road authority's barriers and notices must be obeyed at all times."
+},
+"source": "Roads Act 2007 s.41",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF053",
+"type": "true_false",
+"module": 3,
+"question": {
+"sw": "Unapokutana na gari la dharura linalopiga king'ora, sogea kushoto na usimame nje ya makutano.",
+"en": "When an emergency vehicle comes with its siren on, move to the left and stop clear of any intersection."
+},
+"answer": true,
+"explanation": {
+"sw": "Subiri hadi lipite, isipokuwa askari akielekeza vingine.",
+"en": "Wait until it has passed, unless an officer directs otherwise."
+},
+"source": "Road Traffic Act Cap.168 s.65(4)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF054",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Taa za barabarani ziko juu ya alama za kipaumbele.",
+"en": "Traffic lights take precedence over priority signs."
+},
+"answer": true,
+"explanation": {
+"sw": "Lakini askari anayeongoza magari yuko juu ya vyote viwili.",
+"en": "A police officer directing traffic comes before both."
+},
+"source": "Road Traffic Act Cap.168 s.87",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF055",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Honi inaweza kutumika kumsalimia rafiki.",
+"en": "The horn may be used to greet a friend."
+},
+"answer": false,
+"explanation": {
+"sw": "Honi ni ya kuzuia hatari tu.",
+"en": "The horn is only for preventing danger."
+},
+"source": "Road Traffic Act Cap.168 s.47",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF056",
+"type": "true_false",
+"module": 6,
+"question": {
+"sw": "Gari lenye breki mbovu linaweza kutumika barabarani ukiendesha polepole.",
+"en": "A vehicle with faulty brakes may be used on the road if you drive slowly."
+},
+"answer": false,
+"explanation": {
+"sw": "Gari lazima liwe katika hali nzuri; faini ni kuanzia TZS 50,000.",
+"en": "The vehicle must be in good working order; the fine starts at TZS 50,000."
+},
+"source": "Road Traffic Act Cap.168 s.45",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF057",
+"type": "true_false",
+"module": 9,
+"question": {
+"sw": "Dereva anapaswa kuweza kusimama ndani ya umbali anaouona mbele.",
+"en": "A driver should be able to stop within the distance they can see ahead."
+},
+"answer": true,
+"explanation": {
+"sw": "Rekebisha mwendo kulingana na mwonekano.",
+"en": "Adjust your speed to how far you can see."
+},
+"source": "Road Traffic Act Cap.168 s.62(7)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF058",
+"type": "true_false",
+"module": 10,
+"question": {
+"sw": "Kisheria, ukungu mzito mchana huhesabiwa kama usiku kwa matumizi ya taa.",
+"en": "In law, thick fog by day counts as night for the use of lights."
+},
+"answer": true,
+"explanation": {
+"sw": "Usiku kisheria unajumuisha mwonekano hafifu.",
+"en": "Legal night includes times of low visibility."
+},
+"source": "Road Traffic Act Cap.168 s.48(1)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF059",
+"type": "true_false",
+"module": 11,
+"question": {
+"sw": "Kuwa msimamizi wa gari ukiwa umezidi kiwango cha pombe kunaweza kuwa kosa hata kama huendeshi.",
+"en": "Being in charge of a vehicle while over the alcohol limit can be an offence even if you are not driving."
+},
+"answer": true,
+"explanation": {
+"sw": "Isipokuwa ukithibitisha hapakuwa na uwezekano wa kuendesha ukiwa bado umezidi kiwango.",
+"en": "Unless you prove there was no likelihood of driving while still over the limit."
+},
+"source": "Road Traffic Act Cap.168 s.54",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF060",
+"type": "true_false",
+"module": 11,
+"question": {
+"sw": "Dereva anaweza kukatiza katikati ya msururu wa wanafunzi wanaovuka kama ana haraka.",
+"en": "A driver in a hurry may cut through a line of school children crossing."
+},
+"answer": false,
+"explanation": {
+"sw": "Sheria inakataza kukata msururu wa wanafunzi au msafara wowote.",
+"en": "The law forbids cutting through a line of school children or any procession."
+},
+"source": "Road Traffic Act Cap.168 s.78(13)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF061",
+"type": "true_false",
+"module": 12,
+"question": {
+"sw": "Dereva akiharibu alama ya barabarani, mahakama inaweza kumwamuru alipe gharama za matengenezo.",
+"en": "If a driver damages a road sign, the court can order them to pay for the repair."
+},
+"answer": true,
+"explanation": {
+"sw": "Uharibifu wa alama au nguzo hulipwa na aliyesababisha.",
+"en": "Damage to signs or poles is paid for by the person who caused it."
+},
+"source": "Road Traffic Act Cap.168 s.76",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF062",
+"type": "true_false",
+"module": 13,
+"question": {
+"sw": "Ajali isiyo na majeruhi haihitaji kutoa jina wala namba ya gari.",
+"en": "In an accident with no injuries you need not give your name or registration number."
+},
+"answer": false,
+"explanation": {
+"sw": "Lazima umpe mhusika jina, anwani, za mmiliki na namba ya gari.",
+"en": "You must give the person concerned your name and address, the owner's, and the registration number."
+},
+"source": "Road Traffic Act Cap.168 s.68(3)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "TF063",
+"type": "true_false",
+"module": 2,
+"question": {
+"sw": "Kutoa rushwa kwa ofisa wa mzani ni kosa.",
+"en": "Offering a bribe to a weighbridge officer is an offence."
+},
+"answer": true,
+"explanation": {
+"sw": "Adhabu ya juu ni dola 15,000, miaka mitatu gerezani, au vyote.",
+"en": "The maximum penalty is 15,000 US dollars, three years in prison, or both."
+},
+"source": "EAC Vehicle Load Control Act 2016 s.20, s.21",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MT009",
+"type": "matching",
+"module": 3,
+"question": {
+"sw": "Oanisha hali na umbali au kikomo cha kisheria",
+"en": "Match the situation to the legal limit or distance"
+},
+"pairs": [
+{
+"left": {
+"sw": "Mwendo wa juu mjini",
+"en": "Speed limit in a built-up area"
+},
+"right": {
+"sw": "Kilomita 50 kwa saa",
+"en": "50 km/h"
+}
+},
+{
+"left": {
+"sw": "Mwendo wa juu wa gari zaidi ya kilo 3,500",
+"en": "Speed limit for a vehicle over 3,500 kg"
+},
+"right": {
+"sw": "Kilomita 80 kwa saa",
+"en": "80 km/h"
+}
+},
+{
+"left": {
+"sw": "Kuegesha karibu na makutano",
+"en": "Parking near an intersection"
+},
+"right": {
+"sw": "Si ndani ya mita 5",
+"en": "Not within 5 metres"
+}
+},
+{
+"left": {
+"sw": "Kuegesha karibu na alama ya kituo cha basi",
+"en": "Parking near a bus stop sign"
+},
+"right": {
+"sw": "Si ndani ya mita 15",
+"en": "Not within 15 metres"
+}
+},
+{
+"left": {
+"sw": "Alama ya tahadhari kwa gari lililokwama",
+"en": "Warning device for a stranded vehicle"
+},
+"right": {
+"sw": "Angalau mita 30",
+"en": "At least 30 metres"
+}
+}
+],
+"source": "Road Traffic Act Cap.168 s.62, s.85",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MT010",
+"type": "matching",
+"module": 2,
+"question": {
+"sw": "Oanisha jambo na muda wa kisheria",
+"en": "Match the matter to its legal time"
+},
+"pairs": [
+{
+"left": {
+"sw": "Leseni ya udereva hudumu",
+"en": "A driving licence lasts"
+},
+"right": {
+"sw": "Miaka 5",
+"en": "5 years"
+}
+},
+{
+"left": {
+"sw": "Leseni ya mwanafunzi hudumu",
+"en": "A learner licence lasts"
+},
+"right": {
+"sw": "Miezi 3",
+"en": "3 months"
+}
+},
+{
+"left": {
+"sw": "Kuripoti ajali yenye majeruhi",
+"en": "Reporting an accident with injuries"
+},
+"right": {
+"sw": "Ndani ya saa 12",
+"en": "Within 12 hours"
+}
+},
+{
+"left": {
+"sw": "Kuwasilisha leseni uliyoisahau",
+"en": "Bringing a licence you did not carry"
+},
+"right": {
+"sw": "Ndani ya siku 3",
+"en": "Within 3 days"
+}
+},
+{
+"left": {
+"sw": "Kulipa faini ya papo kwa papo",
+"en": "Paying a fixed-penalty notice"
+},
+"right": {
+"sw": "Ndani ya siku 28",
+"en": "Within 28 days"
+}
+}
+],
+"source": "Road Traffic Act Cap.168 s.26, s.30, s.68, s.91, s.109",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "MT011",
+"type": "matching",
+"module": 12,
+"question": {
+"sw": "Oanisha sheria na inachosimamia",
+"en": "Match the law to what it covers"
+},
+"pairs": [
+{
+"left": {
+"sw": "Sheria ya Usalama Barabarani, Sura ya 168",
+"en": "Road Traffic Act, Cap. 168"
+},
+"right": {
+"sw": "Leseni, mwendo na tabia ya dereva",
+"en": "Licences, speed and driver conduct"
+}
+},
+{
+"left": {
+"sw": "Sheria ya Barabara, 2007",
+"en": "Roads Act, 2007"
+},
+"right": {
+"sw": "Kujenga, kutunza na kulinda barabara",
+"en": "Building, maintaining and protecting roads"
+}
+},
+{
+"left": {
+"sw": "Sheria ya Udhibiti wa Uzito wa Magari ya EAC, 2016",
+"en": "EAC Vehicle Load Control Act, 2016"
+},
+"right": {
+"sw": "Uzito wa magari na mizani",
+"en": "Vehicle weights and weighbridges"
+}
+},
+{
+"left": {
+"sw": "Kanuni za Mizigo Maalum za EAC, 2018",
+"en": "EAC Special Loads Regulations, 2018"
+},
+"right": {
+"sw": "Vibali vya mizigo mikubwa au hatarishi",
+"en": "Permits for oversized or hazardous loads"
+}
+},
+{
+"left": {
+"sw": "Kanuni za Vipimo vya Magari za EAC, 2018",
+"en": "EAC Vehicle Dimensions Regulations, 2018"
+},
+"right": {
+"sw": "Vipimo vya magari na mpangilio wa ekseli",
+"en": "Vehicle sizes and axle layout"
+}
+}
+],
+"source": "Sheria tano / the five laws",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "SA045",
+"type": "short_answer",
+"module": 2,
+"question": {
+"sw": "Taja nyaraka mbili ambazo dereva anapaswa kubeba akiendesha.",
+"en": "Name two documents a driver must carry while driving."
+},
+"model_answer": {
+"sw": "Leseni ya udereva na cheti cha usajili wa gari (na cheti cha bima anapovuka mpaka).",
+"en": "Driving licence and vehicle registration certificate (and insurance certificate when crossing the border)."
+},
+"keywords_sw": [
+"leseni",
+"usajili",
+"kadi ya gari",
+"bima"
+],
+"min_keywords": 2,
+"source": "Road Traffic Act Cap.168 s.18, s.91",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "SA046",
+"type": "short_answer",
+"module": 3,
+"question": {
+"sw": "Taja mambo mawili ya kuhakikisha kabla ya kulipita gari lingine.",
+"en": "Name two things to make sure of before overtaking."
+},
+"model_answer": {
+"sw": "Hakuna aliyeanza kukupita nyuma, gari la mbele halijaashiria kupita, na njia iko wazi mbele vya kutosha.",
+"en": "No one behind has begun overtaking, the vehicle ahead has not signalled to overtake, and the road ahead is clear far enough."
+},
+"keywords_sw": [
+"nyuma",
+"mbele",
+"wazi",
+"ishara",
+"ashiria",
+"vioo"
+],
+"min_keywords": 2,
+"source": "Road Traffic Act Cap.168 s.61(4)",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "SA047",
+"type": "short_answer",
+"module": 3,
+"question": {
+"sw": "Taja sehemu tatu ambazo sheria inakataza kuegesha gari.",
+"en": "Name three places where the law forbids parking."
+},
+"model_answer": {
+"sw": "Kivuko cha waenda kwa miguu, makutano, kituo cha basi, kivuko cha reli, kilele cha mlima au kona, daraja, mbele ya mlango wa magari.",
+"en": "Pedestrian crossing, intersection, bus stop, level crossing, hill crest or bend, bridge, in front of a vehicle entrance."
+},
+"keywords_sw": [
+"kivuko",
+"makutano",
+"basi",
+"reli",
+"mlima",
+"kona",
+"daraja",
+"handaki",
+"mlango"
+],
+"min_keywords": 3,
+"source": "Road Traffic Act Cap.168 s.85",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "SA048",
+"type": "short_answer",
+"module": 3,
+"question": {
+"sw": "Eleza unachofanya gari la dharura linapokaribia likipiga king'ora.",
+"en": "Explain what to do when an emergency vehicle approaches with its siren on."
+},
+"model_answer": {
+"sw": "Sogea kushoto kabisa nje ya makutano, simama, na subiri hadi lipite.",
+"en": "Pull over to the left edge clear of the intersection, stop, and wait until it has passed."
+},
+"keywords_sw": [
+"kushoto",
+"simama",
+"subiri",
+"lipite",
+"pisha",
+"njia"
+],
+"min_keywords": 2,
+"source": "Road Traffic Act Cap.168 s.65",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "SA049",
+"type": "short_answer",
+"module": 4,
+"question": {
+"sw": "Panga kwa mpangilio wa nguvu: taa, askari, alama ya kipaumbele. Eleza.",
+"en": "Put in order of authority: traffic light, police officer, priority sign. Explain."
+},
+"model_answer": {
+"sw": "Kwanza askari anayeongoza magari, kisha taa za barabarani, kisha alama za kipaumbele.",
+"en": "First the police officer directing traffic, then the traffic lights, then priority signs."
+},
+"keywords_sw": [
+"askari",
+"polisi",
+"taa",
+"alama"
+],
+"min_keywords": 3,
+"source": "Road Traffic Act Cap.168 s.87",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "SA050",
+"type": "short_answer",
+"module": 6,
+"question": {
+"sw": "Taja sehemu tatu za gari ambazo sheria inataka ziwe nzima barabarani.",
+"en": "Name three parts of a vehicle the law requires to be in good order on the road."
+},
+"model_answer": {
+"sw": "Breki, matairi, taa, injini, gia, chasi na bodi.",
+"en": "Brakes, tyres, lights, engine, gears, chassis and bodywork."
+},
+"keywords_sw": [
+"breki",
+"tairi",
+"taa",
+"injini",
+"gia",
+"chasi",
+"bodi"
+],
+"min_keywords": 3,
+"source": "Road Traffic Act Cap.168 s.45",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "SA051",
+"type": "short_answer",
+"module": 11,
+"question": {
+"sw": "Taja madhara mawili ya kisheria ya kuendesha ukiwa umezidi kiwango cha pombe.",
+"en": "Name two legal consequences of driving over the alcohol limit."
+},
+"model_answer": {
+"sw": "Faini, kifungo, na leseni kusimamishwa au kufutwa.",
+"en": "A fine, prison, and the licence being suspended or cancelled."
+},
+"keywords_sw": [
+"faini",
+"kifungo",
+"jela",
+"simamish",
+"kufut",
+"kufungiw"
+],
+"min_keywords": 2,
+"source": "Road Traffic Act Cap.168 s.33, s.75",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "SA052",
+"type": "short_answer",
+"module": 12,
+"question": {
+"sw": "Taja mambo mawili ambayo ni kosa kwa sababu yanaharibu au kuzuia barabara.",
+"en": "Name two acts that are offences because they damage or block the road."
+},
+"model_answer": {
+"sw": "Kumwaga mafuta, kuacha mawe au magogo, kuburuta mizigo, kufunga mifugo, kufanya biashara barabarani, kuharibu alama.",
+"en": "Spilling oil, leaving stones or logs, dragging loads, tethering animals, trading on the road, damaging signs."
+},
+"keywords_sw": [
+"mafuta",
+"mawe",
+"jiwe",
+"gogo",
+"buruta",
+"mifugo",
+"biashara",
+"alama",
+"tuta"
+],
+"min_keywords": 2,
+"source": "Roads Act 2007 s.48-s.50",
+"status": "draft",
+"added": "laws-2026-12"
+},
+{
+"id": "SA053",
+"type": "short_answer",
+"module": 13,
+"question": {
+"sw": "Taja taarifa tatu unazotakiwa kutoa kwa mhusika baada ya ajali.",
+"en": "Name three details you must give the other person after an accident."
+},
+"model_answer": {
+"sw": "Jina lako, anwani yako, jina na anwani ya mmiliki, na namba ya usajili wa gari.",
+"en": "Your name, your address, the owner's name and address, and the vehicle registration number."
+},
+"keywords_sw": [
+"jina",
+"anwani",
+"mmiliki",
+"namba"
+],
+"min_keywords": 3,
+"source": "Road Traffic Act Cap.168 s.68",
+"status": "draft",
+"added": "laws-2026-12"
 }
 ]
 }

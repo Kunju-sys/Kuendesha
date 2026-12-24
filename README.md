@@ -7,6 +7,7 @@ One Flutter codebase builds the Android app (APK) and the Windows app (installer
 
 **Learners (Mwanafunzi)**
 - The 16 modules of *Kitabu cha Wanafunzi* (220-hour curriculum), each topic in Kiswahili and English, plus the matching chapters of *Kanuni za Udereva V.2* (Kiswahili).
+- **Road laws (Sheria za barabarani):** 36 plain-language lessons in both languages from the Road Traffic Act Cap. 168 (R.E. 2023), the Roads Act 2007, and three EAC vehicle load laws (2016 and 2018), in a library and inside the matching modules.
 - Practice by module with instant feedback, explanation and book reference; a 5-question quick quiz.
 - Mock tests in the official format: 50 items (20 multiple choice, 10 true/false, 10 matching, 10 short answer), 2 hours, pass mark 70% (35/50). Short answers are marked by key words, then the model answer is shown.
 - Results history, weak modules to practise, road sign gallery and flashcard quiz.
@@ -17,7 +18,7 @@ One Flutter codebase builds the Android app (APK) and the Windows app (installer
 
 **School admin / reviewer:** question review queue (approve, reject, back to draft), school details and prices, add/remove instructors, all school bookings.
 
-Only **approved** questions reach learners. The owner approved all 173 questions of bank v1 on 2026-12-12. The mock test needs at least 20 MCQ, 10 T/F, 2 matching sets and 10 short answers approved. Reviewers can switch on "preview questions not yet approved" in Profile to try tests on their own device.
+Only **approved** questions reach learners. The owner approved all 173 questions of bank v1 on 2026-12-12. The 60 law questions added in 1.1.0 (MC077-MC106, TF046-TF063, MT009-MT011, SA045-SA053) are drafts until a reviewer approves them. The mock test needs at least 20 MCQ, 10 T/F, 2 matching sets and 10 short answers approved. Reviewers can switch on "preview questions not yet approved" in Profile to try tests on their own device.
 
 ## Two ways to run
 
@@ -47,6 +48,8 @@ Online build: `flutter build apk --dart-define=SUPABASE_URL=... --dart-define=SU
 python3 tool/build_content.py <curriculum folder> <questions_tz_classB_v1.json>
 python3 tool/import_review.py Question_bank_review_v1.xlsx   # apply approvals from the review sheet
 ```
+
+`laws.json` is edited by hand: each section has a reference, the modules it supports, and text in both languages. The law questions are in `assets/content/questions.json` with `"added": "laws-2026-12"`; running `build_content.py` with the old bank would remove them, so pass it the current `questions.json`.
 
 English topic text lives in `tool/kitabu_en.json`. Mock test rules follow `mock_test_generator.py` from the question bank (ported to `lib/logic/mock_test.dart`).
 

@@ -50,6 +50,37 @@ void main() {
     expect(find.text('What driving is'), findsOneWidget);
   });
 
+  testWidgets('learner opens a law from the library and from a module', (tester) async {
+    final s = await boot(tester);
+    s.setLang('en');
+    s.setUser(await tester.runAsync(
+        () => s.backend.signInLocal(name: 'Asha', phone: '+255712345678', role: Role.learner)));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Modules').last);
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('laws_tile')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('law_roads')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('section_roads_1')));
+    await tester.pumpAndSettle();
+    expect(find.text('Road furniture and speed limits'), findsOneWidget);
+    await tester.tap(find.text('SW').first);
+    await tester.pumpAndSettle();
+    expect(find.text('Alama za barabarani na mwendo'), findsOneWidget);
+    s.setLang('en');
+    for (var i = 0; i < 3; i++) {
+      await tester.tap(find.byType(BackButton).last);
+      await tester.pumpAndSettle();
+    }
+
+    await tester.tap(find.byKey(const Key('module_13')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Duties after an accident'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('within 12 hours'), findsOneWidget);
+  });
+
   testWidgets('mock test stays closed while questions are not approved', (tester) async {
     final s = await boot(tester);
     for (final q in s.content.questions) {

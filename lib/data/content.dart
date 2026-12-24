@@ -55,6 +55,45 @@ class Chapter {
   String get label => id == 'A' ? 'Nyongeza' : 'Sura $id';
 }
 
+/// One section of a law, summarised for learners, with the modules it supports.
+class LawSection {
+  final String ref;
+  final Bi title;
+  final Bi body;
+  final List<int> modules;
+  LawSection(this.ref, this.title, this.body, this.modules);
+}
+
+/// A law or regulation from assets/content/laws.json.
+class Law {
+  final String id;
+  final Bi shortTitle;
+  final Bi title;
+  final Bi about;
+  final Bi note; // edition and limits of the summary
+  final List<LawSection> sections;
+  Law({
+    required this.id,
+    required this.shortTitle,
+    required this.title,
+    required this.about,
+    required this.note,
+    required this.sections,
+  });
+
+  factory Law.fromJson(Map<String, dynamic> j) => Law(
+        id: j['id'],
+        shortTitle: Bi.fromJson(j['short']),
+        title: Bi.fromJson(j['title']),
+        about: Bi.fromJson(j['about']),
+        note: Bi.fromJson(j['note']),
+        sections: [
+          for (final s in j['sections'])
+            LawSection(s['ref'], Bi.fromJson(s['title']), Bi.fromJson(s['body']), [for (final m in s['modules']) m as int])
+        ],
+      );
+}
+
 enum QType { mcq, trueFalse, matching, shortAnswer }
 
 QType qTypeFrom(String s) => switch (s) {
@@ -153,6 +192,7 @@ class Content {
   final List<Module> modules;
   final Map<String, Chapter> chapters;
   final List<Question> questions;
+  final List<Law> laws;
   final TestFormat format;
   final String bookSource;
   final String curriculumSource;
@@ -161,6 +201,7 @@ class Content {
     required this.modules,
     required this.chapters,
     required this.questions,
+    this.laws = const [],
     required this.format,
     required this.bookSource,
     required this.curriculumSource,
@@ -170,10 +211,12 @@ class Content {
     final m = jsonDecode(await rootBundle.loadString('assets/content/modules.json'));
     final b = jsonDecode(await rootBundle.loadString('assets/content/book.json'));
     final q = jsonDecode(await rootBundle.loadString('assets/content/questions.json'));
-    return Content.fromJson(m, b, q);
+    final l = jsonDecode(await rootBundle.loadString('assets/content/laws.json'));
+    return Content.fromJson(m, b, q, l);
   }
 
-  factory Content.fromJson(Map<String, dynamic> m, Map<String, dynamic> b, Map<String, dynamic> q) {
+  factory Content.fromJson(Map<String, dynamic> m, Map<String, dynamic> b, Map<String, dynamic> q,
+      [Map<String, dynamic> l = const {}]) {
     final chapters = <String, Chapter>{};
     for (final c in b['chapters']) {
       chapters['${c['id']}'] = Chapter('${c['id']}', c['title'], [
@@ -185,11 +228,19 @@ class Content {
       modules: [for (final x in m['modules']) Module.fromJson(x)],
       chapters: chapters,
       questions: [for (final x in q['questions']) Question.fromJson(x)],
+      laws: [for (final x in (l['laws'] ?? [])) Law.fromJson(x)],
       format: TestFormat.fromJson(q['test_format']),
       bookSource: b['source'] ?? '',
       curriculumSource: m['source'] ?? '',
     );
   }
+
+  /// Law sections that support a module, in the order of the laws.
+  List<(Law, int)> lawSectionsFor(int module) => [
+        for (final l in laws)
+          for (var i = 0; i < l.sections.length; i++)
+            if (l.sections[i].modules.contains(module)) (l, i)
+      ];
 
   Module module(int id) => modules.firstWhere((m) => m.id == id, orElse: () => modules.first);
 }

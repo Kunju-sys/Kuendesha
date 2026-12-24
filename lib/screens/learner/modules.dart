@@ -7,6 +7,7 @@ import '../../core/theme.dart';
 import '../../data/app_state.dart';
 import '../../data/content.dart';
 import '../../widgets/common.dart';
+import 'laws.dart';
 import 'practice.dart';
 
 class ModulesPage extends StatelessWidget {
@@ -20,6 +21,18 @@ class ModulesPage extends StatelessWidget {
       builder: (context, sessions) => ListView(padding: const EdgeInsets.all(12), children: [
         Body(
           child: Column(children: [
+            Card(
+              color: const Color(0xFFE8F0EA),
+              child: ListTile(
+                key: const Key('laws_tile'),
+                leading: const Icon(Icons.gavel, color: kGreen),
+                title: Text(context.tr('Sheria za barabarani', 'Road laws'), style: const TextStyle(fontWeight: FontWeight.w600)),
+                subtitle: Text(context.tr('Sheria na kanuni ${s.content.laws.length} kwa lugha rahisi',
+                    '${s.content.laws.length} laws and regulations in plain language')),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const LawsPage())),
+              ),
+            ),
             for (final m in s.content.modules) _ModuleTile(m: m, sessions: sessions),
           ]),
         ),
@@ -76,6 +89,7 @@ class ModulePage extends StatelessWidget {
     final s = context.watch<AppState>();
     final m = module;
     final qCount = s.usableQuestions.where((q) => q.module == m.id && q.type != QType.matching).length;
+    final lawSections = s.content.lawSectionsFor(m.id);
     return Scaffold(
       appBar: AppBar(title: Text('${context.tr('Moduli', 'Module')} ${m.id}'), actions: const [LangSwitch()]),
       body: ListView(padding: const EdgeInsets.all(16), children: [
@@ -119,6 +133,21 @@ class ModulePage extends StatelessWidget {
                           context, MaterialPageRoute(builder: (_) => ChapterPage(chapter: s.content.chapters[c]!))),
                     ),
               ]),
+            ],
+            if (lawSections.isNotEmpty) ...[
+              SectionTitle(context.tr('Sheria inasemaje', 'What the law says')),
+              for (final (law, i) in lawSections)
+                Card(
+                  child: ListTile(
+                    key: Key('law_${law.id}_$i'),
+                    leading: const Icon(Icons.gavel, color: kGreen),
+                    title: Text(context.bi(law.sections[i].title)),
+                    subtitle: Text('${context.bi(law.shortTitle)}, ${law.sections[i].ref}'),
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () => Navigator.push(
+                        context, MaterialPageRoute(builder: (_) => LawSectionPage(law: law, index: i))),
+                  ),
+                ),
             ],
             const SizedBox(height: 20),
             FilledButton.icon(
