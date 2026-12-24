@@ -29,11 +29,27 @@ android {
         versionName = flutter.versionName
     }
 
+    signingConfigs {
+        // Shared sideload key, committed so every build (CI or local) has the same signature
+        // and new APKs install as updates over old ones. Not secret: before publishing on the
+        // Play Store, replace it with a private upload key kept out of the repo.
+        create("sideload") {
+            storeFile = file("debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
+        getByName("debug") {
+            storeFile = file("debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName("sideload")
         }
     }
 }
