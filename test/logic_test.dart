@@ -7,7 +7,7 @@ import 'package:kuendesha/logic/mock_test.dart';
 
 Content loadContent() {
   Map<String, dynamic> j(String f) => jsonDecode(File('assets/content/$f').readAsStringSync());
-  return Content.fromJson(j('modules.json'), j('book.json'), j('questions.json'), j('laws.json'));
+  return Content.fromJson(j('modules.json'), j('book.json'), j('questions.json'), j('laws.json'), j('signs.json'));
 }
 
 void main() {
@@ -40,6 +40,33 @@ void main() {
       }
     }
     expect(c.lawSectionsFor(3), isNotEmpty);
+  });
+
+  test('road signs from the guide have a picture and text in both languages', () {
+    expect(c.signs.length, greaterThanOrEqualTo(190));
+    expect({for (final x in c.signs) x.code}.length, c.signs.length);
+    for (final g in SignGroup.values) {
+      expect(c.signs.where((x) => x.group == g), isNotEmpty, reason: g.name);
+    }
+    for (final x in c.signs) {
+      expect(File(x.image).existsSync(), isTrue, reason: x.image);
+      expect([x.name.sw, x.name.en, x.meaning.sw, x.meaning.en].every((t) => t.isNotEmpty), isTrue, reason: x.code);
+    }
+    final ids = {for (final m in c.modules) m.id};
+    expect(c.signLessons.length, greaterThanOrEqualTo(10));
+    for (final l in c.signLessons) {
+      expect([l.title.sw, l.title.en, l.body.sw, l.body.en].every((t) => t.isNotEmpty), isTrue, reason: l.id);
+      expect(ids.containsAll(l.modules), isTrue, reason: l.id);
+      for (final code in l.signs) {
+        expect(c.sign(code), isNotNull, reason: '${l.id} $code');
+      }
+    }
+    expect(c.signLessonsFor(4), isNotEmpty);
+    // Every question that shows a sign points to a sign that exists.
+    for (final q in c.questions.where((q) => q.sign != null)) {
+      expect(c.sign(q.sign), isNotNull, reason: q.id);
+    }
+    expect(c.questions.where((q) => q.sign != null).length, greaterThanOrEqualTo(20));
   });
 
   test('question bank is well formed', () {

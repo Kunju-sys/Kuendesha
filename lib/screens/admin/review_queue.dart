@@ -6,6 +6,7 @@ import '../../core/theme.dart';
 import '../../data/app_state.dart';
 import '../../data/content.dart';
 import '../../widgets/common.dart';
+import '../../widgets/road_sign.dart';
 import '../learner/tests.dart';
 
 /// Approve or reject questions before learners see them.
@@ -118,6 +119,7 @@ class _ReviewCard extends StatelessWidget {
           ]),
           const SizedBox(height: 6),
           both(q.question, style: const TextStyle(fontWeight: FontWeight.w600)),
+          QuestionSign(code: q.sign, size: 90),
           const SizedBox(height: 6),
           if (q.type == QType.mcq)
             for (var i = 0; i < q.options.length; i++)

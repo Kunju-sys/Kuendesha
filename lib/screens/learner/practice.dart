@@ -10,6 +10,7 @@ import '../../data/app_state.dart';
 import '../../data/content.dart';
 import '../../logic/mock_test.dart';
 import '../../widgets/common.dart';
+import '../../widgets/road_sign.dart';
 
 /// 10 questions from one module (or 5 from all for a quick quiz) with instant feedback.
 class PracticePage extends StatefulWidget {
@@ -141,6 +142,7 @@ class _PracticePageState extends State<PracticePage> {
       const SizedBox(height: 8),
       Text('${i + 1} / ${qs.length}', style: const TextStyle(color: Colors.black54)),
       const SizedBox(height: 12),
+      QuestionSign(code: q.sign),
       Text(context.bi(q.question), style: Theme.of(context).textTheme.titleLarge),
       const SizedBox(height: 16),
       if (q.type == QType.mcq)

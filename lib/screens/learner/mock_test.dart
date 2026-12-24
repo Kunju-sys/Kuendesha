@@ -10,6 +10,7 @@ import '../../core/theme.dart';
 import '../../data/app_state.dart';
 import '../../logic/mock_test.dart';
 import '../../widgets/common.dart';
+import '../../widgets/road_sign.dart';
 import 'practice.dart';
 
 class MockTestPage extends StatefulWidget {
@@ -149,7 +150,7 @@ class _MockTestPageState extends State<MockTestPage> with SingleTickerProviderSt
           _list([
             _hint(context.tr('Sehemu A: Chagua jibu sahihi', 'Section A: Choose the correct answer')),
             for (var i = 0; i < t.mcq.length; i++)
-              _QCard(n: i + 1, text: context.bi(t.mcq[i].q.question), children: [
+              _QCard(n: i + 1, text: context.bi(t.mcq[i].q.question), sign: t.mcq[i].q.sign, children: [
                 for (var k = 0; k < t.mcq[i].options.length; k++)
                   OptionTile(
                     label: '${String.fromCharCode(65 + k)}. ${context.bi(t.mcq[i].options[k])}',
@@ -163,7 +164,7 @@ class _MockTestPageState extends State<MockTestPage> with SingleTickerProviderSt
           _list([
             _hint(context.tr('Sehemu B: Kweli au si kweli', 'Section B: True or false')),
             for (var i = 0; i < t.trueFalse.length; i++)
-              _QCard(n: t.mcq.length + i + 1, text: context.bi(t.trueFalse[i].question), children: [
+              _QCard(n: t.mcq.length + i + 1, text: context.bi(t.trueFalse[i].question), sign: t.trueFalse[i].sign, children: [
                 Row(children: [
                   for (final v in [true, false])
                     Expanded(
@@ -280,7 +281,8 @@ class _QCard extends StatelessWidget {
   final int? n;
   final String text;
   final List<Widget> children;
-  const _QCard({required this.n, required this.text, required this.children});
+  final String? sign;
+  const _QCard({required this.n, required this.text, required this.children, this.sign});
 
   @override
   Widget build(BuildContext context) => Card(
@@ -288,6 +290,7 @@ class _QCard extends StatelessWidget {
           padding: const EdgeInsets.all(14),
           child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             Text(n == null ? text : '$n. $text', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600)),
+            QuestionSign(code: sign, size: 120),
             const SizedBox(height: 10),
             ...children,
           ]),

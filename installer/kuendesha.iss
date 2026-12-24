@@ -1,6 +1,6 @@
 ; Inno Setup script: builds dist\Kuendesha-Setup.exe from the Flutter Windows release build.
 #define AppName "Kuendesha"
-#define AppVersion "1.1.0"
+#define AppVersion "1.2.0"
 
 [Setup]
 AppId={{6B0B6E8E-6F43-4C59-9B54-6C1D2E7A0D11}

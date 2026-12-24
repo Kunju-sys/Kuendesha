@@ -123,6 +123,7 @@ class Question {
   final Bi? explanation;
   final String source;
   final String status; // status shipped in the bank: draft / approved / rejected
+  final String? sign; // code of a road sign shown with the question, from signs.json
 
   Question({
     required this.id,
@@ -138,6 +139,7 @@ class Question {
     this.explanation,
     this.source = '',
     this.status = 'draft',
+    this.sign,
   });
 
   factory Question.fromJson(Map<String, dynamic> j) => Question(
@@ -156,6 +158,7 @@ class Question {
         explanation: j['explanation'] == null ? null : Bi.fromJson(j['explanation']),
         source: j['source'] ?? '',
         status: j['status'] ?? 'draft',
+        sign: j['sign'],
       );
 
   /// Points this question is worth in a mock test (a matching set counts each pair).
@@ -187,12 +190,54 @@ class TestFormat {
   int get total => mcq + trueFalse + matchingItems + shortAnswer;
 }
 
+enum SignGroup { regulatory, warning, guidance, roadworks }
+
+SignGroup signGroupFrom(String s) =>
+    SignGroup.values.firstWhere((g) => g.name == s, orElse: () => SignGroup.guidance);
+
+/// An official road sign from assets/content/signs.json, with its picture from the guide.
+class RoadSign {
+  final String code;
+  final String image;
+  final SignGroup group;
+  final Bi category;
+  final Bi name;
+  final Bi meaning;
+  RoadSign(this.code, this.image, this.group, this.category, this.name, this.meaning);
+
+  factory RoadSign.fromJson(Map<String, dynamic> j) => RoadSign(j['code'], j['image'], signGroupFrom(j['group']),
+      Bi.fromJson(j['category']), Bi.fromJson(j['name']), Bi.fromJson(j['meaning']));
+}
+
+/// A lesson about signs, markings or signals from the traffic signing guide.
+class SignLesson {
+  final String id;
+  final String ref;
+  final List<int> modules;
+  final Bi title;
+  final Bi body;
+  final List<String> signs;
+  SignLesson(this.id, this.ref, this.modules, this.title, this.body, this.signs);
+
+  factory SignLesson.fromJson(Map<String, dynamic> j) => SignLesson(
+        j['id'],
+        j['ref'] ?? '',
+        [for (final m in (j['modules'] ?? [])) m as int],
+        Bi.fromJson(j['title']),
+        Bi.fromJson(j['body']),
+        [for (final c in (j['signs'] ?? [])) '$c'],
+      );
+}
+
 /// All bundled learning content. Loaded once at start-up; works offline.
 class Content {
   final List<Module> modules;
   final Map<String, Chapter> chapters;
   final List<Question> questions;
   final List<Law> laws;
+  final List<RoadSign> signs;
+  final List<SignLesson> signLessons;
+  final Bi signSource;
   final TestFormat format;
   final String bookSource;
   final String curriculumSource;
@@ -202,6 +247,9 @@ class Content {
     required this.chapters,
     required this.questions,
     this.laws = const [],
+    this.signs = const [],
+    this.signLessons = const [],
+    this.signSource = const Bi('', ''),
     required this.format,
     required this.bookSource,
     required this.curriculumSource,
@@ -212,11 +260,12 @@ class Content {
     final b = jsonDecode(await rootBundle.loadString('assets/content/book.json'));
     final q = jsonDecode(await rootBundle.loadString('assets/content/questions.json'));
     final l = jsonDecode(await rootBundle.loadString('assets/content/laws.json'));
-    return Content.fromJson(m, b, q, l);
+    final sg = jsonDecode(await rootBundle.loadString('assets/content/signs.json'));
+    return Content.fromJson(m, b, q, l, sg);
   }
 
   factory Content.fromJson(Map<String, dynamic> m, Map<String, dynamic> b, Map<String, dynamic> q,
-      [Map<String, dynamic> l = const {}]) {
+      [Map<String, dynamic> l = const {}, Map<String, dynamic> sg = const {}]) {
     final chapters = <String, Chapter>{};
     for (final c in b['chapters']) {
       chapters['${c['id']}'] = Chapter('${c['id']}', c['title'], [
@@ -229,6 +278,9 @@ class Content {
       chapters: chapters,
       questions: [for (final x in q['questions']) Question.fromJson(x)],
       laws: [for (final x in (l['laws'] ?? [])) Law.fromJson(x)],
+      signs: [for (final x in (sg['signs'] ?? [])) RoadSign.fromJson(x)],
+      signLessons: [for (final x in (sg['lessons'] ?? [])) SignLesson.fromJson(x)],
+      signSource: sg['source'] == null ? const Bi('', '') : Bi.fromJson(sg['source']),
       format: TestFormat.fromJson(q['test_format']),
       bookSource: b['source'] ?? '',
       curriculumSource: m['source'] ?? '',
@@ -241,6 +293,17 @@ class Content {
           for (var i = 0; i < l.sections.length; i++)
             if (l.sections[i].modules.contains(module)) (l, i)
       ];
+
+  /// Sign lessons that support a module.
+  List<SignLesson> signLessonsFor(int module) => [for (final x in signLessons) if (x.modules.contains(module)) x];
+
+  RoadSign? sign(String? code) {
+    if (code == null) return null;
+    for (final x in signs) {
+      if (x.code == code) return x;
+    }
+    return null;
+  }
 
   Module module(int id) => modules.firstWhere((m) => m.id == id, orElse: () => modules.first);
 }

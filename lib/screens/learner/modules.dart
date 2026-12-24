@@ -9,6 +9,7 @@ import '../../data/content.dart';
 import '../../widgets/common.dart';
 import 'laws.dart';
 import 'practice.dart';
+import 'signs.dart';
 
 class ModulesPage extends StatelessWidget {
   const ModulesPage({super.key});
@@ -90,6 +91,7 @@ class ModulePage extends StatelessWidget {
     final m = module;
     final qCount = s.usableQuestions.where((q) => q.module == m.id && q.type != QType.matching).length;
     final lawSections = s.content.lawSectionsFor(m.id);
+    final signLessons = s.content.signLessonsFor(m.id);
     return Scaffold(
       appBar: AppBar(title: Text('${context.tr('Moduli', 'Module')} ${m.id}'), actions: const [LangSwitch()]),
       body: ListView(padding: const EdgeInsets.all(16), children: [
@@ -146,6 +148,20 @@ class ModulePage extends StatelessWidget {
                     trailing: const Icon(Icons.chevron_right),
                     onTap: () => Navigator.push(
                         context, MaterialPageRoute(builder: (_) => LawSectionPage(law: law, index: i))),
+                  ),
+                ),
+            ],
+            if (signLessons.isNotEmpty) ...[
+              SectionTitle(context.tr('Alama, michoro na taa', 'Signs, markings and signals')),
+              for (final x in signLessons)
+                Card(
+                  child: ListTile(
+                    key: Key('sign_lesson_${m.id}_${x.id}'),
+                    leading: const Icon(Icons.traffic, color: kGreen),
+                    title: Text(context.bi(x.title)),
+                    subtitle: Text(context.tr('Mwongozo wa Alama za Barabarani', 'A Guide to Traffic Signing')),
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => SignLessonPage(lesson: x))),
                   ),
                 ),
             ],

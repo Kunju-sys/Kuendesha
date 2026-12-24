@@ -6744,6 +6744,1551 @@
 "source": "Road Traffic Act Cap.168 s.68",
 "status": "draft",
 "added": "laws-2026-12"
+},
+{
+"id": "MC107",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii ina maana gani?",
+"en": "What does this sign mean?"
+},
+"options": [
+{
+"sw": "Hakuna kusimama kabisa",
+"en": "No stopping at all"
+},
+{
+"sw": "Hakuna maegesho",
+"en": "No parking"
+},
+{
+"sw": "Kituo cha mabasi",
+"en": "Bus stop"
+},
+{
+"sw": "Mwendo wa polepole",
+"en": "Slow down"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Herufi S yenye mstari mwekundu ni hakuna kusimama, hata kupakia abiria.",
+"en": "The S with a red slash means no stopping, not even to pick up passengers."
+},
+"sign": "R217",
+"source": "A Guide to Traffic Signing 2009, s.4.2 R217",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC108",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii ina maana gani?",
+"en": "What does this sign mean?"
+},
+"options": [
+{
+"sw": "Maegesho yanaruhusiwa",
+"en": "Parking allowed"
+},
+{
+"sw": "Hakuna maegesho",
+"en": "No parking"
+},
+{
+"sw": "Hakuna kusimama kabisa",
+"en": "No stopping at all"
+},
+{
+"sw": "Maegesho ya teksi",
+"en": "Taxi parking"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "P yenye mstari mwekundu ni hakuna maegesho; unaweza kusimama kwa muda mfupi kupakia au kushusha.",
+"en": "P with a red slash means no parking; you may stop briefly to pick up or set down."
+},
+"sign": "R216",
+"source": "A Guide to Traffic Signing 2009, s.4.2 R216",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC109",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii ya kijivu yenye mistari myeusi ina maana gani?",
+"en": "What does this grey sign with black bars mean?"
+},
+"options": [
+{
+"sw": "Hakuna kupita magari",
+"en": "No overtaking"
+},
+{
+"sw": "Barabara imefungwa",
+"en": "Road closed"
+},
+{
+"sw": "Mwisho wa marufuku ya kupita magari",
+"en": "End of the no-overtaking restriction"
+},
+{
+"sw": "Magari mawili tu",
+"en": "Only two vehicles"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Alama ya kijivu yenye mistari minne myeusi ni mwisho wa marufuku.",
+"en": "A grey sign with four black diagonal bars ends a restriction."
+},
+"sign": "R214-600",
+"source": "A Guide to Traffic Signing 2009, s.4.2 R214-600",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC110",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Ukiona alama hii kabla ya daraja jembamba, ufanye nini?",
+"en": "You see this sign before a narrow bridge. What must you do?"
+},
+"options": [
+{
+"sw": "Una haki ya njia",
+"en": "You have right of way"
+},
+{
+"sw": "Ongeza mwendo upite haraka",
+"en": "Speed up to pass quickly"
+},
+{
+"sw": "Piga honi kisha upite",
+"en": "Hoot and pass"
+},
+{
+"sw": "Toa nafasi kwa magari yanayokuja",
+"en": "Give way to oncoming traffic"
+}
+],
+"answer": 3,
+"explanation": {
+"sw": "Mshale mwekundu ni upande wako: lazima usubiri magari yanayokuja.",
+"en": "The red arrow is your direction: you must wait for oncoming vehicles."
+},
+"sign": "R6",
+"source": "A Guide to Traffic Signing 2009, s.4.2 R6",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC111",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii ya bluu ina maana gani?",
+"en": "What does this blue sign mean?"
+},
+"options": [
+{
+"sw": "Zunguka kwa mwelekeo wa mishale",
+"en": "Go round in the direction of the arrows"
+},
+{
+"sw": "Mzunguko mbele (tahadhari)",
+"en": "Roundabout ahead (warning)"
+},
+{
+"sw": "Hakuna kugeuza",
+"en": "No U-turn"
+},
+{
+"sw": "Barabara ya njia moja",
+"en": "One-way road"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Duara la bluu ni amri: lazima uzunguke kama mishale inavyoonyesha.",
+"en": "A blue circle is a command: you must go round as the arrows show."
+},
+"sign": "R137",
+"source": "A Guide to Traffic Signing 2009, s.4.2 R137",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC112",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii ina maana gani?",
+"en": "What does this sign mean?"
+},
+"options": [
+{
+"sw": "Hakuna watembea kwa miguu",
+"en": "No pedestrians"
+},
+{
+"sw": "Watembea kwa miguu tu",
+"en": "Pedestrians only"
+},
+{
+"sw": "Kivuko cha watembea kwa miguu mbele",
+"en": "Pedestrian crossing ahead"
+},
+{
+"sw": "Watoto",
+"en": "Children"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Duara la bluu ni amri: njia hii ni ya watembea kwa miguu tu.",
+"en": "A blue circle is a command: this path is for pedestrians only."
+},
+"sign": "R110",
+"source": "A Guide to Traffic Signing 2009, s.4.2 R110",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC113",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii ina maana gani?",
+"en": "What does this sign mean?"
+},
+"options": [
+{
+"sw": "Kikomo cha upana mita 4.4",
+"en": "Width limit 4.4 m"
+},
+{
+"sw": "Kikomo cha uzito tani 4.4",
+"en": "Mass limit 4.4 t"
+},
+{
+"sw": "Kikomo cha kimo mita 4.4",
+"en": "Height limit 4.4 m"
+},
+{
+"sw": "Kikomo cha mwendo 44",
+"en": "Speed limit 44"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Mishale ya juu na chini inaonyesha kimo: magari marefu zaidi ya mita 4.4 hayaruhusiwi.",
+"en": "Arrows top and bottom show height: vehicles taller than 4.4 m may not pass."
+},
+"sign": "R204",
+"source": "A Guide to Traffic Signing 2009, s.4.2 R204",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC114",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii ina maana gani?",
+"en": "What does this sign mean?"
+},
+"options": [
+{
+"sw": "Kikomo cha mwendo km 12",
+"en": "Speed limit 12 km/h"
+},
+{
+"sw": "Maegesho ya saa 12",
+"en": "12-hour parking"
+},
+{
+"sw": "Malori 12 tu",
+"en": "Only 12 lorries"
+},
+{
+"sw": "Magari yenye uzito zaidi ya tani 12 hayaruhusiwi",
+"en": "No vehicles heavier than 12 tonnes"
+}
+],
+"answer": 3,
+"explanation": {
+"sw": "\"t\" ni tani: hiki ni kikomo cha uzito wa gari.",
+"en": "\"t\" means tonnes: this is a vehicle mass limit."
+},
+"sign": "R202",
+"source": "A Guide to Traffic Signing 2009, s.4.2 R202",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC115",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii ina maana gani?",
+"en": "What does this sign mean?"
+},
+"options": [
+{
+"sw": "Usipige honi wala kelele",
+"en": "No hooting or excessive noise"
+},
+{
+"sw": "Pembe ya gari mbovu",
+"en": "Faulty horn"
+},
+{
+"sw": "Kituo cha redio",
+"en": "Radio station"
+},
+{
+"sw": "Piga honi kabla ya kona",
+"en": "Hoot before the bend"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Honi yenye mstari mwekundu ni marufuku ya kelele.",
+"en": "A horn with a red slash prohibits noise."
+},
+"sign": "R206",
+"source": "A Guide to Traffic Signing 2009, s.4.2 R206",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC116",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii inakataza magari gani?",
+"en": "Which vehicles does this sign prohibit?"
+},
+"options": [
+{
+"sw": "Mabasi makubwa",
+"en": "Large buses"
+},
+{
+"sw": "Mabasi madogo (daladala)",
+"en": "Minibuses (daladala)"
+},
+{
+"sw": "Magari ya mizigo",
+"en": "Goods vehicles"
+},
+{
+"sw": "Teksi",
+"en": "Taxis"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Picha ni basi dogo: mabasi madogo hayaruhusiwi.",
+"en": "The picture is a minibus: minibuses are not allowed."
+},
+"sign": "R225",
+"source": "A Guide to Traffic Signing 2009, s.4.2 R225",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC117",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii ina maana gani?",
+"en": "What does this sign mean?"
+},
+"options": [
+{
+"sw": "Maegesho ya bure siku nzima",
+"en": "Free parking all day"
+},
+{
+"sw": "Mwendo km 60",
+"en": "Speed 60 km/h"
+},
+{
+"sw": "Maegesho kwa dakika 60 tu",
+"en": "Parking for 60 minutes only"
+},
+{
+"sw": "Hakuna maegesho dakika 60",
+"en": "No parking for 60 minutes"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Mstatili wa bluu wenye P na \"60 min\" ni maegesho ya muda maalum.",
+"en": "A blue P with \"60 min\" is limited-duration parking."
+},
+"sign": "R306-P",
+"source": "A Guide to Traffic Signing 2009, s.4.2 R306-P",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC118",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii ina maana gani?",
+"en": "What does this sign mean?"
+},
+"options": [
+{
+"sw": "Kituo cha basi",
+"en": "Bus stop"
+},
+{
+"sw": "Hakuna mabasi",
+"en": "No buses"
+},
+{
+"sw": "Maegesho ya mabasi",
+"en": "Bus parking"
+},
+{
+"sw": "Njia ya mabasi tu",
+"en": "Bus lane"
+}
+],
+"answer": 3,
+"explanation": {
+"sw": "R kwenye mstatili wa bluu ni eneo maalum; mstari wa njano unaonyesha njia ya mabasi.",
+"en": "R on a blue rectangle is a reservation; the yellow line marks the bus lane."
+},
+"sign": "R302",
+"source": "A Guide to Traffic Signing 2009, s.4.2 R302",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC119",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii inakuonya kuhusu nini?",
+"en": "What does this sign warn you about?"
+},
+"options": [
+{
+"sw": "Kona ya kurudi nyuma kulia",
+"en": "Hairpin bend to the right"
+},
+{
+"sw": "Kugeuza kunaruhusiwa",
+"en": "U-turn allowed"
+},
+{
+"sw": "Barabara ya njia moja",
+"en": "One-way road"
+},
+{
+"sw": "Mzunguko",
+"en": "Roundabout"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Pembetatu ni tahadhari: kona kali sana inayorudi nyuma. Endesha polepole sana.",
+"en": "A triangle is a warning: a very sharp bend that turns back. Drive very slowly."
+},
+"sign": "W206",
+"source": "A Guide to Traffic Signing 2009, s.4.3 W206",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC120",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii inakuonya kuhusu nini?",
+"en": "What does this sign warn you about?"
+},
+"options": [
+{
+"sw": "Njia panda",
+"en": "Crossroads"
+},
+{
+"sw": "Makutano ya umbo la T mbele",
+"en": "T-junction ahead"
+},
+{
+"sw": "Barabara ya pembeni kushoto",
+"en": "Side road on the left"
+},
+{
+"sw": "Mwisho wa barabara pacha",
+"en": "End of dual roadway"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Barabara inaishia mbele: utageuka kushoto au kulia.",
+"en": "The road ends ahead: you will turn left or right."
+},
+"sign": "W104",
+"source": "A Guide to Traffic Signing 2009, s.4.3 W104",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC121",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii inakuonya kuhusu nini?",
+"en": "What does this sign warn you about?"
+},
+"options": [
+{
+"sw": "Simama hapa hapa",
+"en": "Stop right here"
+},
+{
+"sw": "Kituo cha polisi",
+"en": "Police station"
+},
+{
+"sw": "Kuna alama ya SIMAMA mbele",
+"en": "A STOP sign ahead"
+},
+{
+"sw": "Taa za barabarani",
+"en": "Traffic lights"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Ni tahadhari: alama ya SIMAMA iko mbele, jiandae kusimama.",
+"en": "It is a warning: a STOP sign is ahead, get ready to stop."
+},
+"sign": "W302",
+"source": "A Guide to Traffic Signing 2009, s.4.3 W302",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC122",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii inakuonya kuhusu nini?",
+"en": "What does this sign warn you about?"
+},
+"options": [
+{
+"sw": "Kituo cha treni",
+"en": "Railway station"
+},
+{
+"sw": "Malori mazito",
+"en": "Heavy lorries"
+},
+{
+"sw": "Handaki",
+"en": "Tunnel"
+},
+{
+"sw": "Kivuko cha reli mbele",
+"en": "Railway crossing ahead"
+}
+],
+"answer": 3,
+"explanation": {
+"sw": "Punguza mwendo, angalia na sikiliza treni.",
+"en": "Slow down, look and listen for trains."
+},
+"sign": "W318",
+"source": "A Guide to Traffic Signing 2009, s.4.3 W318",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC123",
+"type": "mcq",
+"module": 10,
+"question": {
+"sw": "Alama hii inakuonya kuhusu nini?",
+"en": "What does this sign warn you about?"
+},
+"options": [
+{
+"sw": "Mkondo wa maji unaokatiza barabara (drift)",
+"en": "A drift where a stream crosses the road"
+},
+{
+"sw": "Matuta barabarani",
+"en": "Road humps"
+},
+{
+"sw": "Daraja jembamba",
+"en": "Narrow bridge"
+},
+{
+"sw": "Barabara telezi",
+"en": "Slippery road"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Barabara inashuka kupita mkondo; inaweza kujaa maji baada ya mvua.",
+"en": "The road dips through a stream bed; it may flood after rain."
+},
+"sign": "W350",
+"source": "A Guide to Traffic Signing 2009, s.4.3 W350",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC124",
+"type": "mcq",
+"module": 10,
+"question": {
+"sw": "Ukiona alama hii, ufanye nini?",
+"en": "What should you do when you see this sign?"
+},
+"options": [
+{
+"sw": "Weka gia ya juu na uongeze mwendo",
+"en": "Use a high gear and speed up"
+},
+{
+"sw": "Tumia gia ndogo na dhibiti mwendo",
+"en": "Use a low gear and control your speed"
+},
+{
+"sw": "Zima injini",
+"en": "Switch off the engine"
+},
+{
+"sw": "Weka gia N (neutral)",
+"en": "Select neutral"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Mteremko mkali mbele: gia ndogo inasaidia breki.",
+"en": "A steep descent ahead: a low gear helps the brakes."
+},
+"sign": "W322",
+"source": "A Guide to Traffic Signing 2009, s.4.3 W322",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC125",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Kibao hiki chekundu na cheupe kinamaanisha nini?",
+"en": "What does this red and white plate mean?"
+},
+"options": [
+{
+"sw": "Barabara inaendelea moja kwa moja",
+"en": "The road continues straight"
+},
+{
+"sw": "Mwisho wa matengenezo",
+"en": "End of roadworks"
+},
+{
+"sw": "Barabara inaishia: geuka kushoto au kulia",
+"en": "The road ends: turn left or right"
+},
+{
+"sw": "Maegesho",
+"en": "Parking"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Ni kibao cha makutano ya T, kinachowekwa mwisho wa barabara.",
+"en": "It is the T-junction chevron placed where the road ends."
+},
+"sign": "W409",
+"source": "A Guide to Traffic Signing 2009, s.4.3 W409",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC126",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Kibao hiki kinawekwa wapi?",
+"en": "Where is this plate placed?"
+},
+"options": [
+{
+"sw": "Mwanzo wa mji",
+"en": "At the start of a town"
+},
+{
+"sw": "Kwenye kituo cha mafuta",
+"en": "At a filling station"
+},
+{
+"sw": "Kwenye daraja",
+"en": "On a bridge"
+},
+{
+"sw": "Nje ya kona kali ya kulia",
+"en": "On the outside of a sharp bend to the right"
+}
+],
+"answer": 3,
+"explanation": {
+"sw": "Mshale unaonyesha upande barabara inaelekea kwenye kona kali.",
+"en": "The chevron shows the way the road goes at a sharp bend."
+},
+"sign": "W405",
+"source": "A Guide to Traffic Signing 2009, s.4.3 W405",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC127",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii yenye rangi ya njano inamaanisha nini?",
+"en": "What does this yellow sign mean?"
+},
+"options": [
+{
+"sw": "Matengenezo ya barabara mbele",
+"en": "Roadworks ahead"
+},
+{
+"sw": "Wafanyakazi wa shambani",
+"en": "Farm workers"
+},
+{
+"sw": "Watembea kwa miguu",
+"en": "Pedestrians"
+},
+{
+"sw": "Eneo la uchimbaji madini",
+"en": "Mining area"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Alama za muda zina rangi ya njano; hii ni alama ya kwanza ya matengenezo.",
+"en": "Temporary signs are yellow; this is the first roadworks sign."
+},
+"sign": "TW336",
+"source": "A Guide to Traffic Signing 2009, s.7.1 TW336",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC128",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii ya kijani inayoorodhesha miji na umbali inaitwaje?",
+"en": "What is this green sign listing towns and distances called?"
+},
+"options": [
+{
+"sw": "Alama ya maelekezo ya mbele",
+"en": "Advance direction sign"
+},
+{
+"sw": "Alama ya uthibitisho",
+"en": "Confirmation sign"
+},
+{
+"sw": "Jina la mji",
+"en": "Town name sign"
+},
+{
+"sw": "Alama ya utalii",
+"en": "Tourism sign"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Alama ya uthibitisho iko karibu mita 100 baada ya makutano.",
+"en": "A confirmation sign is about 100 m after a junction."
+},
+"sign": "GD3",
+"source": "A Guide to Traffic Signing 2009, s.4.4 GD3",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC129",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama hii ya kahawia inaonyesha nini?",
+"en": "What does this brown sign show?"
+},
+"options": [
+{
+"sw": "Helikopta",
+"en": "Helicopter pad"
+},
+{
+"sw": "Hoteli",
+"en": "Hotel"
+},
+{
+"sw": "Hospitali",
+"en": "Hospital"
+},
+{
+"sw": "Barabara kuu",
+"en": "Highway"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Alama za kahawia zinaonyesha huduma; H ni hospitali.",
+"en": "Brown signs show services; H is a hospital."
+},
+"sign": "GFS B1-3",
+"source": "A Guide to Traffic Signing 2009, s.4.4 GFS B1-3",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC130",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Taa ya njano ikiwaka ukiwa unakaribia makutano, ufanye nini?",
+"en": "The yellow light comes on as you approach a junction. What should you do?"
+},
+"options": [
+{
+"sw": "Ongeza mwendo upite",
+"en": "Speed up to get through"
+},
+{
+"sw": "Endelea kama taa ya kijani",
+"en": "Carry on as if green"
+},
+{
+"sw": "Washa taa za hatari",
+"en": "Switch on hazard lights"
+},
+{
+"sw": "Simama, isipokuwa uko karibu sana kiasi kwamba huwezi kusimama kwa usalama",
+"en": "Stop, unless you are so close you cannot stop safely"
+}
+],
+"answer": 3,
+"explanation": {
+"sw": "Njano ni simama, isipokuwa huwezi kusimama kwa usalama kabla ya mstari.",
+"en": "Yellow means stop unless you cannot stop safely before the line."
+},
+"source": "A Guide to Traffic Signing 2009, s.6.2 S1",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC131",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Mtu wa kijani anawaka na kuzima kwenye taa ya watembea kwa miguu. Maana yake ni nini?",
+"en": "The green man is flashing at a pedestrian signal. What does it mean?"
+},
+"options": [
+{
+"sw": "Usianze kuvuka",
+"en": "Do not start to cross"
+},
+{
+"sw": "Vuka haraka",
+"en": "Cross quickly"
+},
+{
+"sw": "Magari yasimame",
+"en": "Vehicles must stop"
+},
+{
+"sw": "Taa imeharibika",
+"en": "The signal is broken"
+}
+],
+"answer": 0,
+"explanation": {
+"sw": "Mtu wa kijani anayewaka na kuzima ni usianze kuvuka.",
+"en": "A flashing green man means do not start to cross."
+},
+"source": "A Guide to Traffic Signing 2009, s.6.2 S11",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC132",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Kioo cha barabarani (roadstud) cha rangi nyekundu kinamaanisha nini?",
+"en": "What does a red roadstud mean?"
+},
+"options": [
+{
+"sw": "Maelekezo",
+"en": "Guidance"
+},
+{
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+{
+"sw": "Tahadhari",
+"en": "Warning"
+},
+{
+"sw": "Maegesho",
+"en": "Parking"
+}
+],
+"answer": 1,
+"explanation": {
+"sw": "Nyekundu ni marufuku, njano ni tahadhari, nyeupe ni maelekezo.",
+"en": "Red is prohibition, yellow is warning, white is guidance."
+},
+"source": "A Guide to Traffic Signing 2009, s.5.7",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC133",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Kwa mwendo wa km 80 kwa saa, alama ya tahadhari huwekwa umbali gani kabla ya hatari?",
+"en": "At 80 km/h, how far before the hazard is a warning sign placed?"
+},
+"options": [
+{
+"sw": "Mita 50",
+"en": "50 m"
+},
+{
+"sw": "Mita 100",
+"en": "100 m"
+},
+{
+"sw": "Mita 160",
+"en": "160 m"
+},
+{
+"sw": "Mita 400",
+"en": "400 m"
+}
+],
+"answer": 2,
+"explanation": {
+"sw": "Mita 100 kwa km 60, mita 160 kwa km 80 na mita 240 kwa km 100.",
+"en": "100 m at 60 km/h, 160 m at 80 km/h and 240 m at 100 km/h."
+},
+"source": "A Guide to Traffic Signing 2009, s.4.3 Table 7",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MC134",
+"type": "mcq",
+"module": 4,
+"question": {
+"sw": "Alama za muda kwenye matengenezo ya barabara zina rangi gani nyuma?",
+"en": "What background colour do temporary signs at roadworks have?"
+},
+"options": [
+{
+"sw": "Nyeupe",
+"en": "White"
+},
+{
+"sw": "Kijani",
+"en": "Green"
+},
+{
+"sw": "Kahawia",
+"en": "Brown"
+},
+{
+"sw": "Njano",
+"en": "Yellow"
+}
+],
+"answer": 3,
+"explanation": {
+"sw": "Alama za muda zina rangi ya njano, isipokuwa SIMAMA na TOA NAFASI.",
+"en": "Temporary signs are yellow, except STOP and GIVE WAY."
+},
+"source": "A Guide to Traffic Signing 2009, s.4.2, s.7.1",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "TF064",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Alama hii ya bluu ni amri: lazima upite upande wa kushoto wa kizuizi.",
+"en": "This blue sign is a command: you must pass on the left of the obstruction."
+},
+"answer": true,
+"explanation": {
+"sw": "Duara la bluu ni amri; R103 ni kaa kushoto.",
+"en": "A blue circle is a command; R103 is keep left."
+},
+"sign": "R103",
+"source": "A Guide to Traffic Signing 2009, s.4.2 R103",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "TF065",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Alama hii ni amri ya kuzunguka mzunguko.",
+"en": "This sign is an order to go round a roundabout."
+},
+"answer": false,
+"explanation": {
+"sw": "Pembetatu ni tahadhari: mzunguko uko mbele. Amri ni duara la bluu (R137).",
+"en": "A triangle is a warning: a roundabout is ahead. The command is the blue circle (R137)."
+},
+"sign": "W201",
+"source": "A Guide to Traffic Signing 2009, s.4.3 W201",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "TF066",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Kutotii alama ya amri (regulatory) ni kosa kisheria.",
+"en": "Failing to obey a regulatory sign is an offence."
+},
+"answer": true,
+"explanation": {
+"sw": "Alama za amri zina nguvu ya kisheria.",
+"en": "Regulatory signs have legal force."
+},
+"source": "A Guide to Traffic Signing 2009, s.4.2",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "TF067",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Alama mbili za tahadhari zikiwa kwenye nguzo moja, ya juu inahusu hatari iliyo karibu zaidi.",
+"en": "When two warning signs share one pole, the top one refers to the nearer hazard."
+},
+"answer": true,
+"explanation": {
+"sw": "Ya juu ni hatari ya kwanza utakayofika.",
+"en": "The top one is the first hazard you reach."
+},
+"source": "A Guide to Traffic Signing 2009, s.4.1",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "TF068",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Mstari wa vipande (uliokatika) katikati ya barabara unakataza kupita magari kabisa.",
+"en": "A broken centre line forbids overtaking completely."
+},
+"answer": false,
+"explanation": {
+"sw": "Mstari wa vipande unaruhusu; mstari mfululizo ndio unazuia.",
+"en": "A broken line permits; a solid line restricts."
+},
+"source": "A Guide to Traffic Signing 2009, s.5.2",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "TF069",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Kwenye mstari mfululizo wa kutopita (RM1) unaweza kuuvuka ili kuingia barabara ya pembeni.",
+"en": "You may cross an RM1 solid no-overtaking line to turn into a side road."
+},
+"answer": true,
+"explanation": {
+"sw": "RM1 unakutaka ukae kushoto isipokuwa unaingia au kutoka barabara ya pembeni.",
+"en": "RM1 requires you to keep left except when turning into or out of a side access."
+},
+"source": "A Guide to Traffic Signing 2009, s.5.4",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "TF070",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Unaweza kuingia kisanduku cha njano (box junction) hata kama njia ya kutoka haiko wazi.",
+"en": "You may enter a yellow box junction even if your exit is not clear."
+},
+"answer": false,
+"explanation": {
+"sw": "Usiingie kisanduku mpaka njia yako ya kutoka iwe wazi.",
+"en": "Do not enter the box unless your exit is clear."
+},
+"source": "A Guide to Traffic Signing 2009, s.5.3 RM10",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "TF071",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Taa ikiwa nyekundu unaweza kugeuka kushoto bila mshale wa kijani.",
+"en": "You may turn left on red without a green arrow."
+},
+"answer": false,
+"explanation": {
+"sw": "Kugeuka kushoto taa ikiwa nyekundu hairuhusiwi bila mshale wa kijani.",
+"en": "Turning left on red is not allowed without a green arrow."
+},
+"source": "A Guide to Traffic Signing 2009, s.6.3",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "TF072",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Taa nyekundu zinazowaka na kuzima kwenye kivuko cha reli zinamaanisha simama.",
+"en": "Flashing red lights at a railway crossing mean stop."
+},
+"answer": true,
+"explanation": {
+"sw": "Simama kwenye mstari wa kusimama: treni inakuja.",
+"en": "Stop at the stop line: a train is coming."
+},
+"source": "A Guide to Traffic Signing 2009, s.6.5",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "TF073",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Kwenye matengenezo, mdhibiti akikuonyesha kibao cha SIMAMA lazima usimame.",
+"en": "At roadworks you must stop when the controller shows you the STOP board."
+},
+"answer": true,
+"explanation": {
+"sw": "Vibao vya SIMAMA/NENDA (R1.5) vina nguvu ya kisheria.",
+"en": "STOP/GO boards (R1.5) have legal force."
+},
+"sign": "R1.5",
+"source": "A Guide to Traffic Signing 2009, s.7.2 R1.5",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "TF074",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Kibao cha \"200 m\" chini ya alama ya tahadhari kinaonyesha umbali hadi hatari.",
+"en": "A \"200 m\" plate under a warning sign shows the distance to the hazard."
+},
+"answer": true,
+"explanation": {
+"sw": "IN11.3 ni kibao cha umbali \"hadi\".",
+"en": "IN11.3 is the distance \"to\" plate."
+},
+"sign": "IN11.3",
+"source": "A Guide to Traffic Signing 2009, s.4.3 IN11.3",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "TF075",
+"type": "true_false",
+"module": 4,
+"question": {
+"sw": "Kwenye alama ya maelekezo, mji ulio mbali zaidi huandikwa juu.",
+"en": "On a direction sign, the furthest town is written at the top."
+},
+"answer": false,
+"explanation": {
+"sw": "Mji ulio karibu zaidi huandikwa juu.",
+"en": "The nearest destination is at the top."
+},
+"source": "A Guide to Traffic Signing 2009, s.4.4",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MT012",
+"type": "matching",
+"module": 4,
+"question": {
+"sw": "Oanisha umbo au rangi ya alama na maana yake",
+"en": "Match the sign shape or colour to its meaning"
+},
+"pairs": [
+{
+"left": {
+"sw": "Duara la bluu",
+"en": "Blue circle"
+},
+"right": {
+"sw": "Amri: lazima ufanye",
+"en": "Command: you must"
+}
+},
+{
+"left": {
+"sw": "Duara lenye ukingo mwekundu",
+"en": "Red-bordered circle"
+},
+"right": {
+"sw": "Marufuku: usifanye",
+"en": "Prohibition: you must not"
+}
+},
+{
+"left": {
+"sw": "Pembetatu yenye ncha juu",
+"en": "Triangle point up"
+},
+"right": {
+"sw": "Tahadhari ya hatari mbele",
+"en": "Warning of danger ahead"
+}
+},
+{
+"left": {
+"sw": "Rangi ya kahawia",
+"en": "Brown"
+},
+"right": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+}
+},
+{
+"left": {
+"sw": "Rangi ya njano nyuma",
+"en": "Yellow background"
+},
+"right": {
+"sw": "Alama ya muda",
+"en": "Temporary sign"
+}
+}
+],
+"source": "A Guide to Traffic Signing 2009, s.4",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MT013",
+"type": "matching",
+"module": 4,
+"question": {
+"sw": "Oanisha rangi ya kioo cha barabarani au mstari na maana yake",
+"en": "Match the roadstud or line to its meaning"
+},
+"pairs": [
+{
+"left": {
+"sw": "Kioo chekundu",
+"en": "Red roadstud"
+},
+"right": {
+"sw": "Marufuku",
+"en": "Prohibition"
+}
+},
+{
+"left": {
+"sw": "Kioo cha njano",
+"en": "Yellow roadstud"
+},
+"right": {
+"sw": "Tahadhari",
+"en": "Warning"
+}
+},
+{
+"left": {
+"sw": "Kioo cheupe",
+"en": "White roadstud"
+},
+"right": {
+"sw": "Maelekezo",
+"en": "Guidance"
+}
+},
+{
+"left": {
+"sw": "Mstari wa vipande",
+"en": "Broken line"
+},
+"right": {
+"sw": "Unaruhusu kuvuka kwa usalama",
+"en": "You may cross when safe"
+}
+},
+{
+"left": {
+"sw": "Mistari miwili mfululizo",
+"en": "Double solid lines"
+},
+"right": {
+"sw": "Hakuna anayeruhusiwa kuvuka",
+"en": "Nobody may cross"
+}
+}
+],
+"source": "A Guide to Traffic Signing 2009, s.5.2, s.5.7",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "MT014",
+"type": "matching",
+"module": 4,
+"question": {
+"sw": "Oanisha mwendo na umbali wa alama ya tahadhari kabla ya hatari",
+"en": "Match the speed to how far before the hazard a warning sign stands"
+},
+"pairs": [
+{
+"left": {
+"sw": "Hadi km 60 kwa saa",
+"en": "Up to 60 km/h"
+},
+"right": {
+"sw": "Mita 100",
+"en": "100 m"
+}
+},
+{
+"left": {
+"sw": "Km 80 kwa saa",
+"en": "80 km/h"
+},
+"right": {
+"sw": "Mita 160",
+"en": "160 m"
+}
+},
+{
+"left": {
+"sw": "Km 100 kwa saa au zaidi",
+"en": "100 km/h or more"
+},
+"right": {
+"sw": "Mita 240",
+"en": "240 m"
+}
+},
+{
+"left": {
+"sw": "Alama ya uthibitisho (GD3)",
+"en": "Confirmation sign (GD3)"
+},
+"right": {
+"sw": "Karibu mita 100 baada ya makutano",
+"en": "About 100 m after the junction"
+}
+},
+{
+"left": {
+"sw": "Taa ya njano",
+"en": "Yellow light"
+},
+"right": {
+"sw": "Sekunde 3",
+"en": "3 seconds"
+}
+}
+],
+"source": "A Guide to Traffic Signing 2009, s.4.3, s.4.4, s.6.3",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "SA054",
+"type": "short_answer",
+"module": 4,
+"question": {
+"sw": "Taja makundi manne ya alama za amri (regulatory).",
+"en": "Name the four groups of regulatory signs."
+},
+"model_answer": {
+"sw": "Udhibiti, amri ya kufanya, marufuku na eneo maalum.",
+"en": "Control, command, prohibition and reservation."
+},
+"keywords_sw": [
+"udhibiti",
+"amri",
+"marufuku",
+"eneo maalum"
+],
+"min_keywords": 3,
+"source": "A Guide to Traffic Signing 2009, s.4.2",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "SA055",
+"type": "short_answer",
+"module": 4,
+"question": {
+"sw": "Taja maana ya rangi tatu za vioo vya barabarani (roadstuds).",
+"en": "Give the meaning of the three roadstud colours."
+},
+"model_answer": {
+"sw": "Nyekundu ni marufuku, njano ni tahadhari, nyeupe ni maelekezo.",
+"en": "Red is prohibition, yellow is warning, white is guidance."
+},
+"keywords_sw": [
+"nyekundu",
+"njano",
+"nyeupe",
+"marufuku",
+"tahadhari",
+"maelekezo"
+],
+"min_keywords": 4,
+"source": "A Guide to Traffic Signing 2009, s.5.7",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "SA056",
+"type": "short_answer",
+"module": 4,
+"question": {
+"sw": "Alama ya mwisho wa marufuku inaonekanaje?",
+"en": "What does an end-of-restriction sign look like?"
+},
+"model_answer": {
+"sw": "Ni alama ile ile ya rangi ya kijivu yenye mistari minne myeusi ya mshazari.",
+"en": "The same sign in grey with four black diagonal bars across it."
+},
+"keywords_sw": [
+"kijivu",
+"mistari",
+"myeusi",
+"mshazari"
+],
+"min_keywords": 2,
+"source": "A Guide to Traffic Signing 2009, s.4.2",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "SA057",
+"type": "short_answer",
+"module": 4,
+"question": {
+"sw": "Taja maana ya taa tatu za barabarani: nyekundu, njano na kijani.",
+"en": "Give the meaning of the red, yellow and green traffic lights."
+},
+"model_answer": {
+"sw": "Nyekundu: simama. Njano: simama isipokuwa huwezi kusimama kwa usalama. Kijani: endelea ikiwa njia iko wazi.",
+"en": "Red: stop. Yellow: stop unless you cannot stop safely. Green: go if the way is clear."
+},
+"keywords_sw": [
+"simama",
+"endelea",
+"wazi",
+"salama"
+],
+"min_keywords": 3,
+"source": "A Guide to Traffic Signing 2009, s.6.2",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "SA058",
+"type": "short_answer",
+"module": 4,
+"question": {
+"sw": "Ufanye nini ukifika kwenye matengenezo ya barabara?",
+"en": "What should you do when you reach roadworks?"
+},
+"model_answer": {
+"sw": "Punguza mwendo (km 50 au chini), fuata alama za njano na koni, tii vibao vya SIMAMA/NENDA na uwe mwangalifu kwa wafanyakazi.",
+"en": "Slow down (50 km/h or less), follow the yellow signs and cones, obey STOP/GO boards and watch for workers."
+},
+"keywords_sw": [
+"punguza",
+"mwendo",
+"koni",
+"simama",
+"wafanyakazi",
+"njano"
+],
+"min_keywords": 2,
+"source": "A Guide to Traffic Signing 2009, s.7",
+"status": "draft",
+"added": "signs-2026-12"
+},
+{
+"id": "SA059",
+"type": "short_answer",
+"module": 4,
+"question": {
+"sw": "Mistari ya zigzag kabla ya kivuko cha zebra ina maana gani?",
+"en": "What do zig-zag lines before a zebra crossing mean?"
+},
+"model_answer": {
+"sw": "Usisimame wala kuegesha hapo, isipokuwa kuwaruhusu watembea kwa miguu kuvuka.",
+"en": "Do not stop or park there, except to let pedestrians cross."
+},
+"keywords_sw": [
+"usisimame",
+"kuegesha",
+"watembea",
+"kuvuka"
+],
+"min_keywords": 2,
+"source": "A Guide to Traffic Signing 2009, s.5.3 RM11",
+"status": "draft",
+"added": "signs-2026-12"
 }
 ]
 }

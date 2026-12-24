@@ -10,7 +10,8 @@ One Flutter codebase builds the Android app (APK) and the Windows app (installer
 - **Road laws (Sheria za barabarani):** 36 plain-language lessons in both languages from the Road Traffic Act Cap. 168 (R.E. 2023), the Roads Act 2007, and three EAC vehicle load laws (2016 and 2018), in a library and inside the matching modules.
 - Practice by module with instant feedback, explanation and book reference; a 5-question quick quiz.
 - Mock tests in the official format: 50 items (20 multiple choice, 10 true/false, 10 matching, 10 short answer), 2 hours, pass mark 70% (35/50). Short answers are marked by key words, then the model answer is shown.
-- Results history, weak modules to practise, road sign gallery and flashcard quiz.
+- **Road signs (Alama):** all 194 official signs from *A Guide to Traffic Signing* (Ministry of Infrastructure Development, 2009), with their real pictures, name and meaning in both languages, grouped as regulatory, warning, guidance/information and roadworks; a flashcard quiz; and 11 lessons on sign shapes and colours, road markings, roadstuds, traffic signals and roadworks, also shown inside the matching modules.
+- Results history, weak modules to practise.
 - Book a driving lesson or mock test session with a school's instructor, reschedule or cancel.
 - Learner licence number and expiry reminder.
 
@@ -18,7 +19,7 @@ One Flutter codebase builds the Android app (APK) and the Windows app (installer
 
 **School admin / reviewer:** question review queue (approve, reject, back to draft), school details and prices, add/remove instructors, all school bookings.
 
-Only **approved** questions reach learners. The owner approved all 173 questions of bank v1 on 2026-12-12. The 60 law questions added in 1.1.0 (MC077-MC106, TF046-TF063, MT009-MT011, SA045-SA053) are drafts until a reviewer approves them. The mock test needs at least 20 MCQ, 10 T/F, 2 matching sets and 10 short answers approved. Reviewers can switch on "preview questions not yet approved" in Profile to try tests on their own device.
+Only **approved** questions reach learners. The owner approved all 173 questions of bank v1 on 2026-12-12. The 60 law questions added in 1.1.0 (MC077-MC106, TF046-TF063, MT009-MT011, SA045-SA053) are drafts until a reviewer approves them. The 49 sign questions added in 1.2.0 (MC107-MC134, TF064-TF075, MT012-MT014, SA054-SA059) are also drafts; 27 of them show a sign picture. The mock test needs at least 20 MCQ, 10 T/F, 2 matching sets and 10 short answers approved. Reviewers can switch on "preview questions not yet approved" in Profile to try tests on their own device.
 
 ## Two ways to run
 
@@ -48,6 +49,8 @@ Online build: `flutter build apk --dart-define=SUPABASE_URL=... --dart-define=SU
 python3 tool/build_content.py <curriculum folder> <questions_tz_classB_v1.json>
 python3 tool/import_review.py Question_bank_review_v1.xlsx   # apply approvals from the review sheet
 ```
+
+`signs.json` and the pictures in `assets/signs/` come from *A Guide to Traffic Signing* (2009): each sign has its code, group, picture and text in both languages, and the file also holds the sign lessons. A question can show a sign by adding `"sign": "R201"`. The sign questions have `"added": "signs-2026-12"`.
 
 `laws.json` is edited by hand: each section has a reference, the modules it supports, and text in both languages. The law questions are in `assets/content/questions.json` with `"added": "laws-2026-12"`; running `build_content.py` with the old bank would remove them, so pass it the current `questions.json`.
 

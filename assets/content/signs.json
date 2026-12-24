@@ -1,0 +1,3543 @@
+{
+"source": {
+"sw": "Mwongozo wa Alama za Barabarani (A Guide to Traffic Signing), Wizara ya Miundombinu, 2009",
+"en": "A Guide to Traffic Signing, Ministry of Infrastructure Development, Tanzania, 2009"
+},
+"lessons": [
+{
+"id": "intro",
+"ref": "s.1-3",
+"modules": [
+4
+],
+"title": {
+"sw": "Alama za barabarani ni nini",
+"en": "What traffic signs are"
+},
+"body": {
+"sw": "Alama za barabarani ni alama zote, michoro ya barabarani na taa zinazotumiwa na mamlaka za barabara kuongoza, kuonya na kuelekeza watumiaji wa barabara. Tanzania inatumia mfumo wa alama wa SADC, unaofuata mikataba ya kimataifa.\n\nKuna makundi matatu makuu:\n• Alama za nguzo (road signs): za amri, za tahadhari, za maelekezo na za taarifa.\n• Michoro ya barabarani (road markings): mistari, mishale na maneno kwenye barabara.\n• Taa za barabarani (traffic signals).\n\nAlama nzuri inaonekana mapema, inasomeka, ina ujumbe mmoja ulio wazi na huwekwa mahali panapompa dereva muda wa kuchukua hatua. Alama nyingi hutumia picha badala ya maneno ili zieleweke hata na wasiojua kusoma. Alama zote huakisi mwanga ili zionekane usiku kwa taa za gari.",
+"en": "Traffic signs are all the road signs, road markings and traffic signals that road authorities use to regulate, warn and guide traffic. Tanzania uses the SADC system of traffic signs, which follows the international conventions.\n\nThere are three main kinds:\n• Road signs on poles: regulatory, warning, guidance and information signs.\n• Road markings: lines, arrows and words on the road surface.\n• Traffic signals.\n\nA good sign is seen early, is easy to read, gives one clear message and is placed where the driver has time to react. Most signs use pictures instead of words, so that people who cannot read also understand them. All signs are reflective so that they show up at night in vehicle headlights."
+},
+"signs": [
+"R1",
+"W204",
+"GD3",
+"IN11.3"
+]
+},
+{
+"id": "shapes",
+"ref": "s.4.2-4.5",
+"modules": [
+4
+],
+"title": {
+"sw": "Maumbo na rangi za alama",
+"en": "Sign shapes and colours"
+},
+"body": {
+"sw": "Umbo na rangi vinakuambia aina ya alama hata kabla hujasoma picha:\n• Pembe nane nyekundu (octagon): SIMAMA tu.\n• Pembetatu iliyopinduka (ncha chini) yenye ukingo mwekundu: TOA NAFASI tu.\n• Duara lenye ukingo mwekundu: marufuku (usifanye) au kikomo, kama kikomo cha mwendo.\n• Duara la bluu: amri (lazima ufanye), kama kaa kushoto.\n• Mstatili wa bluu: eneo maalum, kama maegesho au njia ya mabasi.\n• Pembetatu yenye ncha juu na ukingo mwekundu: tahadhari ya hatari mbele.\n• Vibao vyekundu na vyeupe vyenye mishale: viashiria vya hatari, kama kona kali.\n• Kijani: maelekezo ya njia na miji.\n• Kahawia: huduma na vivutio vya utalii.\n• Njano: alama za muda, kwa mfano kwenye matengenezo ya barabara.",
+"en": "Shape and colour tell you what kind of sign it is before you read the symbol:\n• Red octagon: STOP only.\n• Inverted triangle (point down) with a red border: GIVE WAY only.\n• Circle with a red border: a prohibition (do not) or a limit, such as a speed limit.\n• Blue circle: a command (you must), such as keep left.\n• Blue rectangle: a reservation, such as parking or a bus lane.\n• Triangle point up with a red border: warning of danger ahead.\n• Red and white plates with chevrons: hazard markers, such as at a sharp bend.\n• Green: directions to routes and towns.\n• Brown: services and tourist attractions.\n• Yellow background: temporary signs, for example at roadworks."
+},
+"signs": [
+"R1",
+"R2",
+"R201",
+"R103",
+"W333",
+"W405",
+"GD2",
+"GFS B1-3"
+]
+},
+{
+"id": "regulatory",
+"ref": "s.4.2",
+"modules": [
+2,
+4
+],
+"title": {
+"sw": "Alama za amri (regulatory)",
+"en": "Regulatory signs"
+},
+"body": {
+"sw": "Alama za amri zinadhibiti matendo ya watumiaji wa barabara. Kutotii alama ya amri ni kosa kisheria.\n\nZina makundi manne:\n• Udhibiti (R1-R6): nani ana haki ya njia, kama SIMAMA, TOA NAFASI na HAKUNA KUINGIA.\n• Amri ya kufanya (R103-R137): duara la bluu, linakuambia lazima ufanye nini.\n• Marufuku (R201-R245): duara lenye ukingo mwekundu, linakuambia usifanye nini.\n• Eneo maalum (R301-R360): mstatili wa bluu, eneo kwa ajili ya aina fulani ya gari.\n\nKibao cha nyongeza (secondary message) chini ya alama hufafanua alama hiyo, kwa mfano saa ambazo marufuku inatumika, au aina ya gari inayohusika. Kibao hicho kina rangi sawa na alama kuu na hakitumiki peke yake.\n\nAlama za amri huwekwa upande wa kushoto, mahali amri inapoanzia. Kwenye barabara pacha huwekwa pande zote mbili.",
+"en": "Regulatory signs control what road users do. Failing to obey a regulatory sign is an offence.\n\nThere are four groups:\n• Control (R1-R6): who has right of way, such as STOP, GIVE WAY and NO ENTRY.\n• Command (R103-R137): blue circles telling you what you must do.\n• Prohibition (R201-R245): red-bordered circles telling you what you must not do.\n• Reservation (R301-R360): blue rectangles reserving road space for certain vehicles.\n\nA secondary message sign under a regulatory sign qualifies it, for example the hours when the restriction applies or the type of vehicle it applies to. It has the same colours as the main sign and is never used on its own.\n\nRegulatory signs are placed on the left, at the point where the instruction starts. On dual carriageways they are put on both sides."
+},
+"signs": [
+"R1",
+"R107",
+"R214",
+"R302",
+"R216",
+"R501"
+]
+},
+{
+"id": "end_temp",
+"ref": "s.4.2",
+"modules": [
+4
+],
+"title": {
+"sw": "Mwisho wa marufuku na alama za muda",
+"en": "End of a restriction and temporary signs"
+},
+"body": {
+"sw": "Marufuku, kama kikomo cha mwendo au hakuna kupita magari, inaendelea hadi alama nyingine iibadilishe au iiondoe. Alama ya mwisho wa marufuku ni alama ile ile ikiwa ya rangi ya kijivu, yenye mistari minne myeusi ya mshazari juu yake.\n\nAlama za muda, kwa mfano kwenye matengenezo ya barabara, zina rangi ya njano nyuma badala ya nyeupe. Namba zake huanza na T: kwa mfano TR201 ni kikomo cha mwendo cha muda. Alama za udhibiti (SIMAMA na TOA NAFASI) hazibadilishi rangi hata zikitumika kwa muda. Alama ya muda ina nguvu sawa na ya kudumu: lazima uitii.",
+"en": "A restriction, such as a speed limit or no overtaking, stays in force until another sign changes or removes it. The end-of-restriction sign is the same sign in grey, with four black diagonal bars across it.\n\nTemporary signs, for example at roadworks, have a yellow background instead of white. Their numbers start with T: for example TR201 is a temporary speed limit. The control signs (STOP and GIVE WAY) keep their normal colours even when used temporarily. A temporary sign has the same force as a permanent one: you must obey it."
+},
+"signs": [
+"R214",
+"R214-600",
+"TW336"
+]
+},
+{
+"id": "warning",
+"ref": "s.4.3",
+"modules": [
+4,
+9
+],
+"title": {
+"sw": "Alama za tahadhari",
+"en": "Warning signs"
+},
+"body": {
+"sw": "Alama za tahadhari zinakuonya kuhusu hatari mbele. Zinakutaka uwe mwangalifu zaidi, na mara nyingi upunguze mwendo.\n\nHuwekwa kabla ya hatari ili upate muda wa kupunguza mwendo:\n• Mwendo hadi km 60 kwa saa: karibu mita 100 kabla ya hatari.\n• Km 80 kwa saa: karibu mita 160.\n• Km 100 kwa saa au zaidi: karibu mita 240.\n\nIkiwa alama iko mbali zaidi, kibao cha umbali (IN11.3) chini yake kinaonyesha umbali hadi hatari. Alama mbili za tahadhari zikiwa kwenye nguzo moja, ya juu inahusu hatari iliyo karibu zaidi. Alama za tahadhari za muda zina rangi ya njano nyuma.",
+"en": "Warning signs alert you to danger ahead. They call for extra care, and often for a lower speed.\n\nThey are placed before the hazard so that you have time to slow down:\n• Speeds up to 60 km/h: about 100 m before the hazard.\n• 80 km/h: about 160 m.\n• 100 km/h or more: about 240 m.\n\nIf the sign has to be further away, a distance plate (IN11.3) underneath shows the distance to the hazard. When two warning signs are on one pole, the top one refers to the nearer hazard. Temporary warning signs have a yellow background."
+},
+"signs": [
+"W204",
+"W308",
+"W318",
+"W332",
+"W339"
+]
+},
+{
+"id": "hazard",
+"ref": "s.4.3",
+"modules": [
+4,
+10
+],
+"title": {
+"sw": "Viashiria vya hatari na nguzo za ukingo",
+"en": "Hazard markers and delineators"
+},
+"body": {
+"sw": "Viashiria vya hatari ni vibao vyekundu na vyeupe vinavyowekwa karibu kabisa na hatari, tofauti na alama za tahadhari zinazowekwa kabla.\n• Vibao vya mishale (chevron) huwekwa nje ya kona kali: mishale inaonyesha upande barabara inaelekea.\n• Kibao cha makutano ya T (W409) kinaonyesha kuwa barabara inaishia: lazima ugeuke kushoto au kulia.\n• Vibao vya hatari (W401, W402) vinaonyesha kizuizi; mistari inashuka kuelekea upande unaopaswa kupita.\n• Nguzo za ukingo (delineators) zenye viakisi mwanga zinaonyesha ukingo wa barabara usiku.\nVinasaidia sana kuendesha usiku, hivyo vitazame kwa makini.",
+"en": "Hazard markers are red and white plates placed right at the hazard, unlike warning signs which are placed before it.\n• Chevron plates are placed on the outside of sharp bends: the chevrons point the way the road goes.\n• The T-junction chevron (W409) shows that the road ends: you must turn left or right.\n• Danger plates (W401, W402) mark an obstruction; the stripes slope down towards the side you should pass.\n• Delineator posts with reflectors show the edge of the road at night.\nThey are a great help at night, so watch for them."
+},
+"signs": [
+"W405",
+"W407",
+"W409",
+"W401",
+"D3"
+]
+},
+{
+"id": "guidance",
+"ref": "s.4.4-4.5",
+"modules": [
+4,
+15
+],
+"title": {
+"sw": "Alama za maelekezo na taarifa",
+"en": "Guidance and information signs"
+},
+"body": {
+"sw": "Alama za maelekezo zinakusaidia kufika unakokwenda na kupita makutano kwa usalama.\n• Alama ya maelekezo ya mbele (GD1, GD5, GD8) iko kabla ya makutano: mita 50-90 kwa mwendo wa km 60, mita 90-150 kwa km 80, na mita 150-220 kwa km 100 au zaidi. Itumie kuchagua mstari wako mapema.\n• Alama ya mwelekeo (GD2) iko kwenye makutano yenyewe na inaelekeza kila njia.\n• Alama ya uthibitisho (GD3) iko karibu mita 100 baada ya makutano, na inaorodhesha miji iliyo mbele na umbali wake.\n\nMji ulio karibu zaidi huandikwa juu. Namba ya barabara kuu (mfano T1) huandikwa kwa rangi ya njano. Alama za kahawia zinaonyesha huduma kama mafuta, chakula, vyoo na vivutio vya utalii.\n\nAlama za taarifa ni pamoja na vibao vya nyongeza vyeupe vyenye herufi nyeusi chini ya alama nyingine, kwa mfano umbali hadi hatari, na alama za kijani kama barabara isiyo na njia ya kutokea.",
+"en": "Guidance signs help you find your way and pass through junctions safely.\n• Advance direction signs (GD1, GD5, GD8) stand before the junction: 50-90 m at 60 km/h, 90-150 m at 80 km/h and 150-220 m at 100 km/h or more. Use them to choose your lane early.\n• Direction signs (GD2) stand at the junction and point along each route.\n• Confirmation signs (GD3) stand about 100 m after the junction and list the towns ahead with their distances.\n\nThe nearest destination is at the top. Trunk road numbers (for example T1) are shown in yellow. Brown signs show services such as fuel, food, toilets and tourist attractions.\n\nInformation signs include white supplementary plates with black letters under other signs, for example the distance to a hazard, and green signs such as a cul-de-sac (dead end)."
+},
+"signs": [
+"GD1",
+"GD2",
+"GD3",
+"GD8",
+"GFS B2-1",
+"IN11.3"
+]
+},
+{
+"id": "markings",
+"ref": "s.5.1-5.5",
+"modules": [
+3,
+4
+],
+"title": {
+"sw": "Michoro ya barabarani",
+"en": "Road markings"
+},
+"body": {
+"sw": "Michoro ya barabarani inadhibiti, inaonya au inaelekeza. Michoro ya amri ina nguvu ya kisheria: kuivunja ni kosa.\n\nKanuni ya mistari ya urefu wa barabara:\n• Mstari wa vipande (uliokatika) unaruhusu: unaweza kuuvuka kwa usalama.\n• Mstari mmoja mfululizo unazuia.\n• Mistari miwili mfululizo ni zuio kubwa zaidi.\n• Mstari mpana una uzito zaidi.\n\nMichoro muhimu:\n• RM1 mstari wa kutopita (mstari mweupe mfululizo): kaa kushoto mwa mstari; usiuvuke isipokuwa unaingia au kutoka barabara ya pembeni.\n• RM2 mistari ya kutovuka: mistari miwili mfululizo; hakuna anayeruhusiwa kuvuka.\n• WM3 mstari wa kati wa vipande: unaweza kupita gari ikiwa ni salama.\n• RTM1 mstari wa kusimama: simama nyuma yake kwenye alama ya SIMAMA au taa nyekundu.\n• RTM2 mstari wa kutoa nafasi (vipande): toa nafasi hapo.\n• RTM4 kivuko cha zebra: watembea kwa miguu wana haki ya njia.\n• RM4.1 mstari wa njano wa ukingo wa kushoto.\n• RM10 kisanduku cha njano (box junction): usiingie mpaka njia yako ya kutoka iwe wazi.\n• RM11 mistari ya zigzag kabla ya zebra: usisimame isipokuwa kuwaruhusu watembea kwa miguu kuvuka.\n• RM13 mstari wa njano wa ukingo: hakuna maegesho.",
+"en": "Road markings control, warn or guide. Regulatory markings have legal force: disobeying them is an offence.\n\nThe rule for lines along the road:\n• A broken line permits: you may cross it when safe.\n• A single solid line restricts.\n• Double solid lines are the strongest restriction.\n• A wider line carries more emphasis.\n\nKey markings:\n• RM1 No Overtaking Line (solid white line): keep to the left of it; do not cross it except to turn into or out of a side road or access.\n• RM2 No Crossing Lines: two solid lines; nobody may cross.\n• WM3 broken dividing line: you may overtake if it is safe.\n• RTM1 Stop Line: stop behind it at a STOP sign or a red light.\n• RTM2 Give Way Line (broken): give way there.\n• RTM4 zebra crossing: pedestrians have right of way.\n• RM4.1 yellow left edge line.\n• RM10 yellow box junction: do not enter the box unless your exit is clear.\n• RM11 zig-zag lines before a zebra crossing: do not stop except to let pedestrians cross.\n• RM13 yellow line along the edge: no parking."
+},
+"signs": []
+},
+{
+"id": "roadstuds",
+"ref": "s.5.7",
+"modules": [
+4,
+10
+],
+"title": {
+"sw": "Vioo vya barabarani (roadstuds)",
+"en": "Roadstuds (cat's eyes)"
+},
+"body": {
+"sw": "Vioo vya barabarani (roadstuds au \"cat's eyes\") ni vifaa vidogo vinavyoakisi mwanga, vilivyobandikwa barabarani. Vinasaidia sana usiku, kwenye ukungu na mvua, na kwenye barabara zenye kona nyingi.\n\nRangi zake zina maana:\n• NYEKUNDU: marufuku, kwa mfano kando ya mstari wa kutopita, au upande usiopaswa kuingia.\n• NJANO: tahadhari, kwa mfano ukingo wa kushoto wa barabara.\n• NYEUPE: maelekezo, kwa mfano mstari wa kati unaoruhusu kupita.",
+"en": "Roadstuds (\"cat's eyes\") are small reflective devices fixed to the road. They help a lot at night, in mist and rain, and on roads with many bends.\n\nTheir colours have meanings:\n• RED: prohibition, for example along a no-overtaking line, or the side you must not enter.\n• YELLOW: warning, for example the left edge of the road.\n• WHITE: guidance, for example a centre line that allows overtaking."
+},
+"signs": []
+},
+{
+"id": "signals",
+"ref": "s.6.2-6.5",
+"modules": [
+4
+],
+"title": {
+"sw": "Taa za barabarani",
+"en": "Traffic signals"
+},
+"body": {
+"sw": "Taa za barabarani huwekwa kwenye makutano, vivuko vya watembea kwa miguu na vivuko vya reli. Taa nyekundu iko juu na kijani chini.\n• NYEKUNDU: simama nyuma ya mstari wa kusimama.\n• NJANO: simama, isipokuwa uko karibu sana na mstari kiasi kwamba huwezi kusimama kwa usalama. Njano huwaka kwa sekunde 3.\n• KIJANI: unaweza kwenda moja kwa moja, kushoto au kulia, ikiwa njia iko wazi.\n• MSHALE WA KIJANI: unaweza kwenda upande wa mshale. Mshale ukiwaka kwa zamu ya kugeuka, magari yanayogeuka yana haki ya njia.\n• Hairuhusiwi kugeuka kushoto taa ikiwa nyekundu, isipokuwa kuna mshale wa kijani wa kushoto.\n\nTaa za watembea kwa miguu: mtu mwekundu ni usivuke; mtu wa kijani ni vuka kwa uangalifu; mtu wa kijani akiwaka na kuzima ni usianze kuvuka.\n\nKwenye kivuko cha reli, taa nyekundu zinazowaka na kuzima zinamaanisha simama kwenye mstari wa kusimama: treni inakuja.\n\nTaa juu ya mstari wa barabara: mshale wa kijani ni unaweza kutumia mstari huu; X nyekundu ni usitumie mstari huu.",
+"en": "Traffic signals are used at junctions, pedestrian crossings and railway crossings. The red light is at the top and green at the bottom.\n• RED: stop behind the stop line.\n• YELLOW: stop, unless you are so close to the stop line that you cannot stop safely. Yellow shows for 3 seconds.\n• GREEN: you may go straight on, left or right, if your way is clear.\n• GREEN ARROW: you may go in the direction of the arrow. When a turning arrow is lit, turning traffic has right of way.\n• You may not turn left on red unless a green left arrow is lit.\n\nPedestrian signals: red man means do not cross; green man means cross with care; flashing green man means do not start to cross.\n\nAt a railway crossing, flashing red lights mean stop at the stop line: a train is coming.\n\nLane control signals over a lane: a green arrow means you may drive in this lane; a red cross means you must not drive in this lane."
+},
+"signs": [
+"W301"
+]
+},
+{
+"id": "roadworks",
+"ref": "s.7",
+"modules": [
+4,
+10
+],
+"title": {
+"sw": "Alama kwenye matengenezo ya barabara",
+"en": "Signs at roadworks"
+},
+"body": {
+"sw": "Kwenye matengenezo ya barabara alama zote, isipokuwa SIMAMA na TOA NAFASI, zina rangi ya njano nyuma.\n• Alama ya kwanza utakayoona ni TW336 \"Matengenezo ya barabara\".\n• Koni au mapipa mekundu na meupe yanakuongoza kupita eneo la kazi. Usiyagonge wala kuyapita kwa ndani.\n• Mwendo kupita eneo la kazi kwa kawaida ni km 50 kwa saa au chini. Kunaweza kuwa na kikomo cha mwendo cha muda (TR201).\n• Barabara iliyobaki ikiwa nyembamba (chini ya mita 6.5), magari hupita upande mmoja kwa zamu. Mdhibiti aliyefunzwa hutumia vibao vya SIMAMA/NENDA (R1.5), au taa za muda. Tii kibao kinachokuelekea.\n• Wafanyakazi huvaa vizibao vya rangi ya machungwa au njano vinavyoakisi mwanga. Punguza mwendo na kuwa mwangalifu.",
+"en": "At roadworks all signs except STOP and GIVE WAY have yellow backgrounds.\n• The first sign you see is TW336 \"Roadworks\".\n• Cones or red and white drums guide you past the work area. Do not hit them or drive inside them.\n• Speed through the works is usually 50 km/h or less. There may be a temporary speed limit (TR201).\n• Where the road left open is narrow (less than 6.5 m), traffic passes one direction at a time. A trained controller uses STOP/GO boards (R1.5), or temporary traffic lights are used. Obey the board facing you.\n• Workers wear orange or yellow reflective waistcoats. Slow down and take care."
+},
+"signs": [
+"TW336",
+"R1.5",
+"TD4",
+"TW411",
+"TW343"
+]
+}
+],
+"signs": [
+{
+"code": "R1",
+"image": "assets/signs/R1.png",
+"group": "regulatory",
+"category": {
+"sw": "Udhibiti",
+"en": "Control"
+},
+"name": {
+"sw": "Simama (STOP)",
+"en": "Stop"
+},
+"meaning": {
+"sw": "Simama kabisa kwenye mstari wa kusimama, kisha endelea tu njia ikiwa wazi.",
+"en": "Stop completely at the stop line, then go only when the way is clear."
+}
+},
+{
+"code": "R2",
+"image": "assets/signs/R2.png",
+"group": "regulatory",
+"category": {
+"sw": "Udhibiti",
+"en": "Control"
+},
+"name": {
+"sw": "Toa nafasi (Give Way)",
+"en": "Give way"
+},
+"meaning": {
+"sw": "Toa nafasi kwa magari kwenye barabara unayoingia. Simama ikibidi.",
+"en": "Give way to traffic on the road you are entering. Stop if necessary."
+}
+},
+{
+"code": "R3",
+"image": "assets/signs/R3.png",
+"group": "regulatory",
+"category": {
+"sw": "Udhibiti",
+"en": "Control"
+},
+"name": {
+"sw": "Hakuna kuingia",
+"en": "No entry"
+},
+"meaning": {
+"sw": "Magari hayaruhusiwi kuingia barabara hii kutoka upande huu.",
+"en": "Vehicles must not enter the road from this side."
+}
+},
+{
+"code": "R4.1",
+"image": "assets/signs/R4_1.png",
+"group": "regulatory",
+"category": {
+"sw": "Udhibiti",
+"en": "Control"
+},
+"name": {
+"sw": "Njia moja (kushoto)",
+"en": "One-way (left)"
+},
+"meaning": {
+"sw": "Barabara ni ya njia moja; magari yanaelekea kushoto tu.",
+"en": "The road is one-way; traffic moves to the left only."
+}
+},
+{
+"code": "R4.2",
+"image": "assets/signs/R4_2.png",
+"group": "regulatory",
+"category": {
+"sw": "Udhibiti",
+"en": "Control"
+},
+"name": {
+"sw": "Njia moja (kulia)",
+"en": "One-way (right)"
+},
+"meaning": {
+"sw": "Barabara ni ya njia moja; magari yanaelekea kulia tu.",
+"en": "The road is one-way; traffic moves to the right only."
+}
+},
+{
+"code": "R4.3",
+"image": "assets/signs/R4_3.png",
+"group": "regulatory",
+"category": {
+"sw": "Udhibiti",
+"en": "Control"
+},
+"name": {
+"sw": "Njia moja (moja kwa moja)",
+"en": "One-way (straight on)"
+},
+"meaning": {
+"sw": "Barabara ni ya njia moja; magari yanaenda mbele tu.",
+"en": "The road is one-way; traffic moves straight ahead only."
+}
+},
+{
+"code": "R6",
+"image": "assets/signs/R6.png",
+"group": "regulatory",
+"category": {
+"sw": "Udhibiti",
+"en": "Control"
+},
+"name": {
+"sw": "Toa nafasi kwa magari yanayokuja",
+"en": "Give way to oncoming traffic"
+},
+"meaning": {
+"sw": "Kwenye sehemu nyembamba subiri magari yanayokuja yapite kwanza.",
+"en": "At a narrow section you must wait for oncoming vehicles to pass first."
+}
+},
+{
+"code": "R103",
+"image": "assets/signs/R103.png",
+"group": "regulatory",
+"category": {
+"sw": "Amri ya kufanya",
+"en": "Command"
+},
+"name": {
+"sw": "Kaa kushoto",
+"en": "Keep left"
+},
+"meaning": {
+"sw": "Pita upande wa kushoto wa kisiwa au kizuizi.",
+"en": "Pass on the left side of the island or obstruction."
+}
+},
+{
+"code": "R104",
+"image": "assets/signs/R104.png",
+"group": "regulatory",
+"category": {
+"sw": "Amri ya kufanya",
+"en": "Command"
+},
+"name": {
+"sw": "Kaa kulia",
+"en": "Keep right"
+},
+"meaning": {
+"sw": "Pita upande wa kulia wa kisiwa au kizuizi.",
+"en": "Pass on the right side of the island or obstruction."
+}
+},
+{
+"code": "R105",
+"image": "assets/signs/R105.png",
+"group": "regulatory",
+"category": {
+"sw": "Amri ya kufanya",
+"en": "Command"
+},
+"name": {
+"sw": "Geuka kushoto tu",
+"en": "Proceed left only"
+},
+"meaning": {
+"sw": "Lazima ugeuke kushoto; hakuna mwelekeo mwingine unaoruhusiwa.",
+"en": "You must turn left; no other direction is allowed."
+}
+},
+{
+"code": "R106",
+"image": "assets/signs/R106.png",
+"group": "regulatory",
+"category": {
+"sw": "Amri ya kufanya",
+"en": "Command"
+},
+"name": {
+"sw": "Geuka kulia tu",
+"en": "Proceed right only"
+},
+"meaning": {
+"sw": "Lazima ugeuke kulia; hakuna mwelekeo mwingine unaoruhusiwa.",
+"en": "You must turn right; no other direction is allowed."
+}
+},
+{
+"code": "R107",
+"image": "assets/signs/R107.png",
+"group": "regulatory",
+"category": {
+"sw": "Amri ya kufanya",
+"en": "Command"
+},
+"name": {
+"sw": "Nenda moja kwa moja tu",
+"en": "Proceed straight only"
+},
+"meaning": {
+"sw": "Lazima uende mbele moja kwa moja; kugeuka hairuhusiwi.",
+"en": "You must go straight ahead; turning is not allowed."
+}
+},
+{
+"code": "R108",
+"image": "assets/signs/R108.png",
+"group": "regulatory",
+"category": {
+"sw": "Amri ya kufanya",
+"en": "Command"
+},
+"name": {
+"sw": "Geuka kushoto mbele",
+"en": "Turn left ahead"
+},
+"meaning": {
+"sw": "Lazima ugeuke kushoto kwenye makutano yaliyo mbele.",
+"en": "You must turn left at the junction ahead."
+}
+},
+{
+"code": "R109",
+"image": "assets/signs/R109.png",
+"group": "regulatory",
+"category": {
+"sw": "Amri ya kufanya",
+"en": "Command"
+},
+"name": {
+"sw": "Geuka kulia mbele",
+"en": "Turn right ahead"
+},
+"meaning": {
+"sw": "Lazima ugeuke kulia kwenye makutano yaliyo mbele.",
+"en": "You must turn right at the junction ahead."
+}
+},
+{
+"code": "R110",
+"image": "assets/signs/R110.png",
+"group": "regulatory",
+"category": {
+"sw": "Amri ya kufanya",
+"en": "Command"
+},
+"name": {
+"sw": "Watembea kwa miguu tu",
+"en": "Pedestrians only"
+},
+"meaning": {
+"sw": "Njia hii ni ya watembea kwa miguu tu; magari hayaruhusiwi.",
+"en": "The path is for pedestrians only; vehicles must not use it."
+}
+},
+{
+"code": "R111",
+"image": "assets/signs/R111.png",
+"group": "regulatory",
+"category": {
+"sw": "Amri ya kufanya",
+"en": "Command"
+},
+"name": {
+"sw": "Waendesha baiskeli tu",
+"en": "Cyclists only"
+},
+"meaning": {
+"sw": "Njia hii ni ya baiskeli tu.",
+"en": "The lane or path is for bicycles only."
+}
+},
+{
+"code": "R121",
+"image": "assets/signs/R121.png",
+"group": "regulatory",
+"category": {
+"sw": "Amri ya kufanya",
+"en": "Command"
+},
+"name": {
+"sw": "Mabasi tu",
+"en": "Buses only"
+},
+"meaning": {
+"sw": "Mabasi pekee ndiyo yanaruhusiwa kutumia barabara au njia hii.",
+"en": "Only buses may use this road or lane."
+}
+},
+{
+"code": "R137",
+"image": "assets/signs/R137.png",
+"group": "regulatory",
+"category": {
+"sw": "Amri ya kufanya",
+"en": "Command"
+},
+"name": {
+"sw": "Mzunguko",
+"en": "Roundabout"
+},
+"meaning": {
+"sw": "Zunguka mzunguko kwa mwelekeo wa mishale (kama mshale wa saa).",
+"en": "Drive round the roundabout in the direction of the arrows (clockwise)."
+}
+},
+{
+"code": "R201",
+"image": "assets/signs/R201.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Kikomo cha mwendo",
+"en": "Speed limit"
+},
+"meaning": {
+"sw": "Usiendeshe kwa kasi zaidi ya namba iliyoonyeshwa, kwa km/saa (hapa km 60 kwa saa).",
+"en": "Do not drive faster than the number shown, in km/h (here 60 km/h)."
+}
+},
+{
+"code": "R202",
+"image": "assets/signs/R202.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Kikomo cha uzito",
+"en": "Mass limit"
+},
+"meaning": {
+"sw": "Magari yenye uzito zaidi ya ulioonyeshwa (hapa tani 12) hayaruhusiwi kupita.",
+"en": "Vehicles heavier than the mass shown (here 12 tonnes) may not pass."
+}
+},
+{
+"code": "R203",
+"image": "assets/signs/R203.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Kikomo cha uzito wa ekseli",
+"en": "Axle load limit"
+},
+"meaning": {
+"sw": "Gari lisipite ikiwa ekseli yoyote inabeba uzito zaidi ya ulioonyeshwa (hapa tani 2).",
+"en": "No vehicle may pass if any axle carries more than the load shown (here 2 tonnes)."
+}
+},
+{
+"code": "R204",
+"image": "assets/signs/R204.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Kikomo cha kimo",
+"en": "Height limit"
+},
+"meaning": {
+"sw": "Magari marefu kwenda juu kuliko kimo kilichoonyeshwa (hapa mita 4.4) hayaruhusiwi.",
+"en": "Vehicles taller than the height shown (here 4.4 m) may not pass."
+}
+},
+{
+"code": "R205",
+"image": "assets/signs/R205.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Kikomo cha urefu",
+"en": "Length limit"
+},
+"meaning": {
+"sw": "Magari marefu kuliko urefu ulioonyeshwa (hapa mita 15) hayaruhusiwi.",
+"en": "Vehicles longer than the length shown (here 15 m) may not pass."
+}
+},
+{
+"code": "R206",
+"image": "assets/signs/R206.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna kelele (honi)",
+"en": "No excessive noise"
+},
+"meaning": {
+"sw": "Usipige honi wala kelele isiyo ya lazima, kwa mfano karibu na hospitali.",
+"en": "Do not hoot or make unnecessary noise, for example near a hospital."
+}
+},
+{
+"code": "R209",
+"image": "assets/signs/R209.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna kugeuka kushoto mbele",
+"en": "No left turn ahead"
+},
+"meaning": {
+"sw": "Hairuhusiwi kugeuka kushoto kwenye makutano yaliyo mbele.",
+"en": "You may not turn left at the junction ahead."
+}
+},
+{
+"code": "R210",
+"image": "assets/signs/R210.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna kugeuka kulia mbele",
+"en": "No right turn ahead"
+},
+"meaning": {
+"sw": "Hairuhusiwi kugeuka kulia kwenye makutano yaliyo mbele.",
+"en": "You may not turn right at the junction ahead."
+}
+},
+{
+"code": "R211",
+"image": "assets/signs/R211.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna kugeuka kushoto",
+"en": "No left turn"
+},
+"meaning": {
+"sw": "Kugeuka kushoto hairuhusiwi hapa.",
+"en": "Turning left is not allowed here."
+}
+},
+{
+"code": "R212",
+"image": "assets/signs/R212.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna kugeuka kulia",
+"en": "No right turn"
+},
+"meaning": {
+"sw": "Kugeuka kulia hairuhusiwi hapa.",
+"en": "Turning right is not allowed here."
+}
+},
+{
+"code": "R213",
+"image": "assets/signs/R213.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna kugeuza (U-turn)",
+"en": "No U-turn"
+},
+"meaning": {
+"sw": "Hairuhusiwi kugeuza gari kurudi ulikotoka.",
+"en": "You may not turn round to go back the way you came."
+}
+},
+{
+"code": "R214",
+"image": "assets/signs/R214.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna kupita magari",
+"en": "No overtaking"
+},
+"meaning": {
+"sw": "Usipite magari mengine hadi marufuku itakapokwisha.",
+"en": "Do not overtake other motor vehicles until the restriction ends."
+}
+},
+{
+"code": "R214-600",
+"image": "assets/signs/R214-600.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Mwisho wa marufuku (kupita magari)",
+"en": "End of restriction (no overtaking)"
+},
+"meaning": {
+"sw": "Marufuku ya kupita magari inaishia hapa. Alama ya kijivu yenye mistari myeusi ya mshazari humaanisha mwisho wa marufuku.",
+"en": "The no-overtaking restriction ends here. A grey sign with black diagonal bars always means the end of a restriction."
+}
+},
+{
+"code": "R216",
+"image": "assets/signs/R216.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna maegesho",
+"en": "No parking"
+},
+"meaning": {
+"sw": "Usiegeshe gari hapa. Unaweza kusimama kwa muda mfupi kupakia au kushusha abiria.",
+"en": "Do not park here. You may stop briefly to pick up or drop passengers."
+}
+},
+{
+"code": "R217",
+"image": "assets/signs/R217.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna kusimama",
+"en": "No stopping"
+},
+"meaning": {
+"sw": "Usisimamishe gari hapa kabisa, hata kupakia au kushusha abiria.",
+"en": "Do not stop here at all, not even to pick up or drop passengers."
+}
+},
+{
+"code": "R218",
+"image": "assets/signs/R218.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna watembea kwa miguu",
+"en": "No pedestrians"
+},
+"meaning": {
+"sw": "Watembea kwa miguu hawaruhusiwi kutumia barabara hii.",
+"en": "Pedestrians may not use this road."
+}
+},
+{
+"code": "R219",
+"image": "assets/signs/R219.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna baiskeli",
+"en": "No cyclists"
+},
+"meaning": {
+"sw": "Baiskeli haziruhusiwi kwenye barabara hii.",
+"en": "Bicycles may not use this road."
+}
+},
+{
+"code": "R220",
+"image": "assets/signs/R220.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna baiskeli wala watembea kwa miguu",
+"en": "No cyclists and pedestrians"
+},
+"meaning": {
+"sw": "Baiskeli na watembea kwa miguu hawaruhusiwi kwenye barabara hii.",
+"en": "Neither bicycles nor pedestrians may use this road."
+}
+},
+{
+"code": "R222",
+"image": "assets/signs/R222.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna pikipiki",
+"en": "No motorcycles"
+},
+"meaning": {
+"sw": "Pikipiki haziruhusiwi kwenye barabara hii.",
+"en": "Motorcycles may not use this road."
+}
+},
+{
+"code": "R223",
+"image": "assets/signs/R223.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna magari madogo",
+"en": "No motor cars"
+},
+"meaning": {
+"sw": "Magari madogo hayaruhusiwi kwenye barabara hii.",
+"en": "Motor cars may not use this road."
+}
+},
+{
+"code": "R224",
+"image": "assets/signs/R224.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna teksi",
+"en": "No taxis"
+},
+"meaning": {
+"sw": "Teksi haziruhusiwi kwenye barabara hii.",
+"en": "Taxis may not use this road."
+}
+},
+{
+"code": "R225",
+"image": "assets/signs/R225.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna mabasi madogo",
+"en": "No minibuses"
+},
+"meaning": {
+"sw": "Mabasi madogo (daladala) hayaruhusiwi kwenye barabara hii.",
+"en": "Minibuses (daladala) may not use this road."
+}
+},
+{
+"code": "R227",
+"image": "assets/signs/R227.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna mabasi",
+"en": "No buses"
+},
+"meaning": {
+"sw": "Mabasi hayaruhusiwi kwenye barabara hii.",
+"en": "Buses may not use this road."
+}
+},
+{
+"code": "R229",
+"image": "assets/signs/R229.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna magari ya mizigo",
+"en": "No goods vehicles"
+},
+"meaning": {
+"sw": "Magari ya mizigo (malori) hayaruhusiwi kwenye barabara hii.",
+"en": "Goods vehicles (lorries) may not use this road."
+}
+},
+{
+"code": "R239",
+"image": "assets/signs/R239.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Kikomo cha upana",
+"en": "Width limit"
+},
+"meaning": {
+"sw": "Magari mapana kuliko upana ulioonyeshwa (hapa mita 2.1) hayaruhusiwi.",
+"en": "Vehicles wider than the width shown (here 2.1 m) may not pass."
+}
+},
+{
+"code": "R242",
+"image": "assets/signs/R242.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Hakuna magari yenye injini",
+"en": "No motor vehicles"
+},
+"meaning": {
+"sw": "Hakuna gari lolote lenye injini linaloruhusiwa kwenye barabara hii.",
+"en": "No motor vehicles of any kind may use this road."
+}
+},
+{
+"code": "R245",
+"image": "assets/signs/R245.png",
+"group": "regulatory",
+"category": {
+"sw": "Marufuku",
+"en": "Prohibition"
+},
+"name": {
+"sw": "Kikomo cha uzito wa bogi",
+"en": "Bogie weight limit"
+},
+"meaning": {
+"sw": "Magari ambayo kundi la ekseli (bogi) linabeba zaidi ya uzito ulioonyeshwa (hapa tani 12) hayaruhusiwi.",
+"en": "Vehicles whose axle group (bogie) carries more than the weight shown (here 12 tonnes) may not pass."
+}
+},
+{
+"code": "R301",
+"image": "assets/signs/R301.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Eneo la mabasi tu",
+"en": "Area reserved for buses"
+},
+"meaning": {
+"sw": "Eneo hili ni la mabasi tu.",
+"en": "This area is reserved for buses only."
+}
+},
+{
+"code": "R301-P",
+"image": "assets/signs/R301-P.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Maegesho ya mabasi",
+"en": "Bus parking area"
+},
+"meaning": {
+"sw": "Maegesho haya ni ya mabasi tu.",
+"en": "Parking here is for buses only."
+}
+},
+{
+"code": "R302",
+"image": "assets/signs/R302.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Njia ya mabasi",
+"en": "Bus lane"
+},
+"meaning": {
+"sw": "Njia iliyowekwa mstari wa njano ni ya mabasi tu.",
+"en": "The lane marked by the yellow line is for buses only."
+}
+},
+{
+"code": "R303",
+"image": "assets/signs/R303.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Mwanzo wa njia ya mabasi",
+"en": "Start of bus lane"
+},
+"meaning": {
+"sw": "Njia ya mabasi inaanza hapa; magari mengine yatoke kwenye njia hiyo.",
+"en": "A bus lane starts here; other vehicles must leave it."
+}
+},
+{
+"code": "R304",
+"image": "assets/signs/R304.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Njia ya baiskeli",
+"en": "Bicycle lane"
+},
+"meaning": {
+"sw": "Njia hii ni ya baiskeli tu.",
+"en": "The lane is reserved for bicycles."
+}
+},
+{
+"code": "R325",
+"image": "assets/signs/R325.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Kituo cha basi",
+"en": "Bus stop"
+},
+"meaning": {
+"sw": "Mabasi husimama hapa. Magari mengine yasiegeshwe wala kusubiri kituoni.",
+"en": "Buses stop here. Other vehicles must not park or wait in the bus stop."
+}
+},
+{
+"code": "R305-P",
+"image": "assets/signs/R305-P.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Maegesho",
+"en": "Parking"
+},
+"meaning": {
+"sw": "Kuegesha gari kunaruhusiwa hapa.",
+"en": "Parking is allowed here."
+}
+},
+{
+"code": "R306-P",
+"image": "assets/signs/R306-P.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Maegesho ya muda maalum",
+"en": "Limited duration parking"
+},
+"meaning": {
+"sw": "Unaweza kuegesha kwa muda ulioonyeshwa tu (hapa dakika 60).",
+"en": "You may park only for the time shown (here 60 minutes)."
+}
+},
+{
+"code": "R308-P",
+"image": "assets/signs/R308-P.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Maegesho ya magari madogo",
+"en": "Car park"
+},
+"meaning": {
+"sw": "Maegesho ya magari madogo.",
+"en": "Parking for motor cars."
+}
+},
+{
+"code": "R309-P",
+"image": "assets/signs/R309-P.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Maegesho ya teksi",
+"en": "Parking area for taxis"
+},
+"meaning": {
+"sw": "Maegesho haya ni ya teksi tu.",
+"en": "Parking here is for taxis only."
+}
+},
+{
+"code": "R310",
+"image": "assets/signs/R310.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Eneo la mabasi madogo",
+"en": "Area reserved for minibuses"
+},
+"meaning": {
+"sw": "Eneo hili ni la mabasi madogo (daladala) tu.",
+"en": "This area is reserved for minibuses (daladala)."
+}
+},
+{
+"code": "R310-P",
+"image": "assets/signs/R310-P.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Maegesho ya mabasi madogo",
+"en": "Parking area for minibuses"
+},
+"meaning": {
+"sw": "Maegesho haya ni ya mabasi madogo tu.",
+"en": "Parking here is for minibuses only."
+}
+},
+{
+"code": "R312",
+"image": "assets/signs/R312.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Eneo la magari ya kushusha mizigo",
+"en": "Area reserved for delivery vehicles"
+},
+"meaning": {
+"sw": "Magari ya kupeleka bidhaa tu yanaruhusiwa hapa kupakia na kushusha.",
+"en": "Only delivery vehicles may use this area, to load and unload."
+}
+},
+{
+"code": "R313",
+"image": "assets/signs/R313.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Eneo la magari ya mizigo",
+"en": "Area reserved for goods vehicles"
+},
+"meaning": {
+"sw": "Eneo hili ni la magari ya mizigo tu.",
+"en": "This area is reserved for goods vehicles."
+}
+},
+{
+"code": "R313-P",
+"image": "assets/signs/R313-P.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Maegesho ya magari ya mizigo",
+"en": "Goods vehicle parking"
+},
+"meaning": {
+"sw": "Maegesho haya ni ya magari ya mizigo tu.",
+"en": "Parking here is for goods vehicles only."
+}
+},
+{
+"code": "R323-P",
+"image": "assets/signs/R323-P.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Maegesho ya watu wenye ulemavu",
+"en": "Disabled persons vehicle parking"
+},
+"meaning": {
+"sw": "Maegesho maalum kwa magari ya watu wenye ulemavu.",
+"en": "Parking reserved for vehicles of people with disabilities."
+}
+},
+{
+"code": "R360",
+"image": "assets/signs/R360.png",
+"group": "regulatory",
+"category": {
+"sw": "Eneo maalum",
+"en": "Reservation"
+},
+"name": {
+"sw": "Kivuko cha watembea kwa miguu (zebra)",
+"en": "Pedestrian (zebra) crossing"
+},
+"meaning": {
+"sw": "Watembea kwa miguu walio kivukoni wana haki ya njia; simama uwaache wavuke.",
+"en": "Pedestrians on the crossing have right of way; stop and let them cross."
+}
+},
+{
+"code": "R501",
+"image": "assets/signs/R501.png",
+"group": "regulatory",
+"category": {
+"sw": "Kibao cha nyongeza",
+"en": "Secondary message"
+},
+"name": {
+"sw": "Kipindi kimoja cha muda",
+"en": "One time period"
+},
+"meaning": {
+"sw": "Alama iliyo juu inatumika tu katika saa zilizoonyeshwa.",
+"en": "The sign above applies only during the hours shown."
+}
+},
+{
+"code": "R502",
+"image": "assets/signs/R502.png",
+"group": "regulatory",
+"category": {
+"sw": "Kibao cha nyongeza",
+"en": "Secondary message"
+},
+"name": {
+"sw": "Vipindi viwili vya muda",
+"en": "Two time periods"
+},
+"meaning": {
+"sw": "Alama iliyo juu inatumika tu katika vipindi viwili vilivyoonyeshwa.",
+"en": "The sign above applies only during the two periods shown."
+}
+},
+{
+"code": "R503",
+"image": "assets/signs/R503.png",
+"group": "regulatory",
+"category": {
+"sw": "Kibao cha nyongeza",
+"en": "Secondary message"
+},
+"name": {
+"sw": "Saa za siku za kazi na Jumamosi",
+"en": "Weekday and Saturday times"
+},
+"meaning": {
+"sw": "Alama iliyo juu inatumika saa tofauti siku za kazi na Jumamosi.",
+"en": "The sign above applies at different hours on weekdays and on Saturday."
+}
+},
+{
+"code": "R506",
+"image": "assets/signs/R506.png",
+"group": "regulatory",
+"category": {
+"sw": "Kibao cha nyongeza",
+"en": "Secondary message"
+},
+"name": {
+"sw": "Muda wa juu wa kukaa",
+"en": "Maximum stay during one time period"
+},
+"meaning": {
+"sw": "Unaweza kukaa kwa muda ulioonyeshwa tu, katika saa zilizoonyeshwa.",
+"en": "You may stay only for the time shown, during the hours shown."
+}
+},
+{
+"code": "R520",
+"image": "assets/signs/R520.png",
+"group": "regulatory",
+"category": {
+"sw": "Kibao cha nyongeza",
+"en": "Secondary message"
+},
+"name": {
+"sw": "Mwelekeo wa kushoto",
+"en": "Reserved movement left"
+},
+"meaning": {
+"sw": "Alama iliyo juu inahusu eneo au mwelekeo wa kushoto.",
+"en": "The sign above applies to the area or movement to the left."
+}
+},
+{
+"code": "R522",
+"image": "assets/signs/R522.png",
+"group": "regulatory",
+"category": {
+"sw": "Kibao cha nyongeza",
+"en": "Secondary message"
+},
+"name": {
+"sw": "Mwelekeo wa pande zote mbili",
+"en": "Reserved movement in both directions"
+},
+"meaning": {
+"sw": "Alama iliyo juu inahusu pande zote mbili.",
+"en": "The sign above applies in both directions."
+}
+},
+{
+"code": "R535",
+"image": "assets/signs/R535.png",
+"group": "regulatory",
+"category": {
+"sw": "Kibao cha nyongeza",
+"en": "Secondary message"
+},
+"name": {
+"sw": "Umbali wa marufuku",
+"en": "Distance over which the limit applies"
+},
+"meaning": {
+"sw": "Alama iliyo juu inatumika kwa umbali ulioonyeshwa (hapa kilomita 12 za kwanza).",
+"en": "The sign above applies for the distance shown (here the first 12 km)."
+}
+},
+{
+"code": "R560",
+"image": "assets/signs/R560.png",
+"group": "regulatory",
+"category": {
+"sw": "Kibao cha nyongeza",
+"en": "Secondary message"
+},
+"name": {
+"sw": "Mabasi",
+"en": "Buses"
+},
+"meaning": {
+"sw": "Alama iliyo juu inahusu mabasi.",
+"en": "The sign above applies to buses."
+}
+},
+{
+"code": "R561",
+"image": "assets/signs/R561.png",
+"group": "regulatory",
+"category": {
+"sw": "Kibao cha nyongeza",
+"en": "Secondary message"
+},
+"name": {
+"sw": "Baiskeli",
+"en": "Bicycles"
+},
+"meaning": {
+"sw": "Alama iliyo juu inahusu baiskeli.",
+"en": "The sign above applies to bicycles."
+}
+},
+{
+"code": "R562",
+"image": "assets/signs/R562.png",
+"group": "regulatory",
+"category": {
+"sw": "Kibao cha nyongeza",
+"en": "Secondary message"
+},
+"name": {
+"sw": "Pikipiki",
+"en": "Motorcycles"
+},
+"meaning": {
+"sw": "Alama iliyo juu inahusu pikipiki.",
+"en": "The sign above applies to motorcycles."
+}
+},
+{
+"code": "R563",
+"image": "assets/signs/R563.png",
+"group": "regulatory",
+"category": {
+"sw": "Kibao cha nyongeza",
+"en": "Secondary message"
+},
+"name": {
+"sw": "Magari madogo",
+"en": "Motor cars"
+},
+"meaning": {
+"sw": "Alama iliyo juu inahusu magari madogo.",
+"en": "The sign above applies to motor cars."
+}
+},
+{
+"code": "R564",
+"image": "assets/signs/R564.png",
+"group": "regulatory",
+"category": {
+"sw": "Kibao cha nyongeza",
+"en": "Secondary message"
+},
+"name": {
+"sw": "Teksi",
+"en": "Taxis"
+},
+"meaning": {
+"sw": "Alama iliyo juu inahusu teksi.",
+"en": "The sign above applies to taxis."
+}
+},
+{
+"code": "W102",
+"image": "assets/signs/W102.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Njia panda, barabara kuu",
+"en": "Crossroads on priority road"
+},
+"meaning": {
+"sw": "Njia panda mbele. Uko kwenye barabara kuu yenye kipaumbele, lakini angalia magari yanayoingia.",
+"en": "Crossroads ahead. You are on the priority (main) road, but watch for vehicles entering."
+}
+},
+{
+"code": "W104",
+"image": "assets/signs/W104.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Makutano ya umbo la T",
+"en": "T-junction"
+},
+"meaning": {
+"sw": "Barabara inaishia kwenye makutano ya umbo la T mbele; utageuka kushoto au kulia.",
+"en": "The road ends at a T-junction ahead; you must turn left or right."
+}
+},
+{
+"code": "W105",
+"image": "assets/signs/W105.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Makutano ya T yaliyoinama (kulia)",
+"en": "Skew T-junction (right)"
+},
+"meaning": {
+"sw": "Makutano ya T yaliyoinama mbele, barabara ikielekea kulia.",
+"en": "A T-junction at an angle ahead, with the road going to the right."
+}
+},
+{
+"code": "W106",
+"image": "assets/signs/W106.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Makutano ya T yaliyoinama (kushoto)",
+"en": "Skew T-junction (left)"
+},
+"meaning": {
+"sw": "Makutano ya T yaliyoinama mbele, barabara ikielekea kushoto.",
+"en": "A T-junction at an angle ahead, with the road going to the left."
+}
+},
+{
+"code": "W107",
+"image": "assets/signs/W107.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Barabara ya pembeni (kushoto)",
+"en": "Side road junction (left)"
+},
+"meaning": {
+"sw": "Barabara ya pembeni inaungana kutoka kushoto mbele; magari yanaweza kutokea.",
+"en": "A side road joins from the left ahead; vehicles may come out."
+}
+},
+{
+"code": "W108",
+"image": "assets/signs/W108.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Barabara ya pembeni (kulia)",
+"en": "Side road junction (right)"
+},
+"meaning": {
+"sw": "Barabara ya pembeni inaungana kutoka kulia mbele; magari yanaweza kutokea.",
+"en": "A side road joins from the right ahead; vehicles may come out."
+}
+},
+{
+"code": "W109",
+"image": "assets/signs/W109.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Makutano yaliyopishana (kulia-kushoto)",
+"en": "Staggered junctions (right-left)"
+},
+"meaning": {
+"sw": "Barabara mbili za pembeni mbele, ya kwanza kulia kisha kushoto.",
+"en": "Two side roads ahead, first on the right then on the left."
+}
+},
+{
+"code": "W110",
+"image": "assets/signs/W110.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Makutano yaliyopishana (kushoto-kulia)",
+"en": "Staggered junctions (left-right)"
+},
+"meaning": {
+"sw": "Barabara mbili za pembeni mbele, ya kwanza kushoto kisha kulia.",
+"en": "Two side roads ahead, first on the left then on the right."
+}
+},
+{
+"code": "W111",
+"image": "assets/signs/W111.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Makutano makali (nusu kushoto)",
+"en": "Sharp junction (half left)"
+},
+"meaning": {
+"sw": "Barabara ya pembeni inaungana kwa pembe kali kutoka nusu kushoto.",
+"en": "A side road joins at a sharp angle from the half left."
+}
+},
+{
+"code": "W112",
+"image": "assets/signs/W112.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Makutano makali (kushoto)",
+"en": "Sharp junction (left)"
+},
+"meaning": {
+"sw": "Barabara ya pembeni inaungana kwa pembe kali kutoka kushoto.",
+"en": "A side road joins at a sharp angle from the left."
+}
+},
+{
+"code": "W113",
+"image": "assets/signs/W113.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Makutano makali (nusu kulia)",
+"en": "Sharp junction (half right)"
+},
+"meaning": {
+"sw": "Barabara ya pembeni inaungana kwa pembe kali kutoka nusu kulia.",
+"en": "A side road joins at a sharp angle from the half right."
+}
+},
+{
+"code": "W114",
+"image": "assets/signs/W114.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Makutano makali (kulia)",
+"en": "Sharp junction (right)"
+},
+"meaning": {
+"sw": "Barabara ya pembeni inaungana kwa pembe kali kutoka kulia.",
+"en": "A side road joins at a sharp angle from the right."
+}
+},
+{
+"code": "W115",
+"image": "assets/signs/W115.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Makutano ya umbo la Y",
+"en": "Y-junction"
+},
+"meaning": {
+"sw": "Barabara inagawanyika kuwa mbili mbele.",
+"en": "The road divides into two ahead."
+}
+},
+{
+"code": "W116",
+"image": "assets/signs/W116.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Mwisho wa barabara pacha (kulia)",
+"en": "End of dual roadway (to right)"
+},
+"meaning": {
+"sw": "Barabara pacha (iliyotenganishwa) inaishia mbele; magari ya pande zote yatatumia barabara moja.",
+"en": "The divided road ends ahead; traffic in both directions will share one road."
+}
+},
+{
+"code": "W117",
+"image": "assets/signs/W117.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Mwisho wa barabara pacha",
+"en": "End of dual roadway (straight on)"
+},
+"meaning": {
+"sw": "Barabara pacha inaishia mbele; tarajia magari yanayokuja kwenye barabara hiyo hiyo.",
+"en": "The divided road ends ahead; expect oncoming traffic on the same road."
+}
+},
+{
+"code": "W118",
+"image": "assets/signs/W118.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Mwanzo wa barabara pacha",
+"en": "Start of dual roadway (straight on)"
+},
+"meaning": {
+"sw": "Barabara pacha (iliyotenganishwa katikati) inaanza mbele.",
+"en": "A divided road (dual carriageway) starts ahead."
+}
+},
+{
+"code": "W119",
+"image": "assets/signs/W119.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Mwanzo wa barabara pacha (kushoto)",
+"en": "Start of dual roadway (to left)"
+},
+"meaning": {
+"sw": "Barabara pacha inaanza mbele; kaa upande wa kushoto.",
+"en": "A divided road starts ahead; keep to the left side."
+}
+},
+{
+"code": "W201",
+"image": "assets/signs/W201.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Mzunguko mbele",
+"en": "Roundabout ahead"
+},
+"meaning": {
+"sw": "Mzunguko mbele; punguza mwendo na toa nafasi kwa magari yaliyo tayari kwenye mzunguko.",
+"en": "A roundabout ahead; slow down and give way to traffic already on it."
+}
+},
+{
+"code": "W202",
+"image": "assets/signs/W202.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Kona ya taratibu (kulia)",
+"en": "Gentle curve (right)"
+},
+"meaning": {
+"sw": "Barabara inapinda taratibu kuelekea kulia.",
+"en": "The road bends gently to the right."
+}
+},
+{
+"code": "W203",
+"image": "assets/signs/W203.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Kona ya taratibu (kushoto)",
+"en": "Gentle curve (left)"
+},
+"meaning": {
+"sw": "Barabara inapinda taratibu kuelekea kushoto.",
+"en": "The road bends gently to the left."
+}
+},
+{
+"code": "W204",
+"image": "assets/signs/W204.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Kona kali (kulia)",
+"en": "Sharp curve (right)"
+},
+"meaning": {
+"sw": "Kona kali kuelekea kulia; punguza mwendo kabla ya kona.",
+"en": "Sharp bend to the right; slow down before the bend."
+}
+},
+{
+"code": "W205",
+"image": "assets/signs/W205.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Kona kali (kushoto)",
+"en": "Sharp curve (left)"
+},
+"meaning": {
+"sw": "Kona kali kuelekea kushoto; punguza mwendo kabla ya kona.",
+"en": "Sharp bend to the left; slow down before the bend."
+}
+},
+{
+"code": "W206",
+"image": "assets/signs/W206.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Kona ya kurudi nyuma (kulia)",
+"en": "Hairpin bend (right)"
+},
+"meaning": {
+"sw": "Kona kali sana inayorudi nyuma kuelekea kulia; endesha polepole sana.",
+"en": "A very sharp bend that turns back to the right; drive very slowly."
+}
+},
+{
+"code": "W207",
+"image": "assets/signs/W207.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Kona ya kurudi nyuma (kushoto)",
+"en": "Hairpin bend (left)"
+},
+"meaning": {
+"sw": "Kona kali sana inayorudi nyuma kuelekea kushoto; endesha polepole sana.",
+"en": "A very sharp bend that turns back to the left; drive very slowly."
+}
+},
+{
+"code": "W208",
+"image": "assets/signs/W208.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Barabara yenye kona nyingi (kulia kwanza)",
+"en": "Winding road (right-left)"
+},
+"meaning": {
+"sw": "Mfululizo wa kona, ya kwanza kuelekea kulia.",
+"en": "A series of bends, the first to the right."
+}
+},
+{
+"code": "W209",
+"image": "assets/signs/W209.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Barabara yenye kona nyingi (kushoto kwanza)",
+"en": "Winding road (left-right)"
+},
+"meaning": {
+"sw": "Mfululizo wa kona, ya kwanza kuelekea kushoto.",
+"en": "A series of bends, the first to the left."
+}
+},
+{
+"code": "W210",
+"image": "assets/signs/W210.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Kona mbili (kulia-kushoto)",
+"en": "Combined curves (right-left)"
+},
+"meaning": {
+"sw": "Kona ya kulia ikifuatiwa na kona ya kushoto.",
+"en": "A bend to the right followed by a bend to the left."
+}
+},
+{
+"code": "W211",
+"image": "assets/signs/W211.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Kona mbili (kushoto-kulia)",
+"en": "Combined curves (left-right)"
+},
+"meaning": {
+"sw": "Kona ya kushoto ikifuatiwa na kona ya kulia.",
+"en": "A bend to the left followed by a bend to the right."
+}
+},
+{
+"code": "W212",
+"image": "assets/signs/W212.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Magari ya pande mbili",
+"en": "Two-way traffic"
+},
+"meaning": {
+"sw": "Mbele magari yanapita pande zote mbili kwenye barabara moja.",
+"en": "Traffic ahead travels in both directions on the same road."
+}
+},
+{
+"code": "W213",
+"image": "assets/signs/W213.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Njia panda yenye magari ya pande mbili",
+"en": "Two-way traffic crossroads"
+},
+"meaning": {
+"sw": "Barabara ya njia moja inakutana na magari ya pande mbili kwenye makutano mbele.",
+"en": "A one-way road meets two-way traffic at the crossing ahead."
+}
+},
+{
+"code": "W301",
+"image": "assets/signs/W301.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Taa za barabarani mbele",
+"en": "Traffic signals ahead"
+},
+"meaning": {
+"sw": "Taa za kuongoza magari mbele; jiandae kusimama.",
+"en": "Traffic lights ahead; be ready to stop."
+}
+},
+{
+"code": "W302",
+"image": "assets/signs/W302.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Alama ya SIMAMA mbele",
+"en": "\"Stop\" control ahead"
+},
+"meaning": {
+"sw": "Kuna alama ya SIMAMA mbele; punguza mwendo na jiandae kusimama.",
+"en": "There is a STOP sign ahead; slow down and be ready to stop."
+}
+},
+{
+"code": "W303",
+"image": "assets/signs/W303.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Alama ya TOA NAFASI mbele",
+"en": "\"Give way\" control ahead"
+},
+"meaning": {
+"sw": "Kuna alama ya TOA NAFASI mbele; punguza mwendo na jiandae kutoa nafasi.",
+"en": "There is a GIVE WAY sign ahead; slow down and be ready to give way."
+}
+},
+{
+"code": "W306",
+"image": "assets/signs/W306.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Kivuko cha watembea kwa miguu mbele",
+"en": "Pedestrian crossing"
+},
+"meaning": {
+"sw": "Kivuko cha watembea kwa miguu mbele; jiandae kusimama kwa wanaovuka.",
+"en": "A pedestrian crossing ahead; be ready to stop for people crossing."
+}
+},
+{
+"code": "W307",
+"image": "assets/signs/W307.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Watembea kwa miguu",
+"en": "Pedestrians"
+},
+"meaning": {
+"sw": "Watembea kwa miguu wanaweza kuwa barabarani au kuvuka mbele.",
+"en": "Pedestrians may be walking on or crossing the road ahead."
+}
+},
+{
+"code": "W308",
+"image": "assets/signs/W308.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Watoto",
+"en": "Children"
+},
+"meaning": {
+"sw": "Watoto wanaweza kuvuka mbele, mara nyingi karibu na shule; punguza mwendo.",
+"en": "Children may cross ahead, usually near a school; slow down."
+}
+},
+{
+"code": "W309",
+"image": "assets/signs/W309.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Waendesha baiskeli",
+"en": "Cyclists"
+},
+"meaning": {
+"sw": "Waendesha baiskeli wanaweza kuwa barabarani mbele.",
+"en": "Cyclists may be on the road ahead."
+}
+},
+{
+"code": "W310",
+"image": "assets/signs/W310.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Mifugo",
+"en": "Domestic animals"
+},
+"meaning": {
+"sw": "Ng'ombe au mifugo mingine wanaweza kuwa barabarani.",
+"en": "Cattle or other domestic animals may be on the road."
+}
+},
+{
+"code": "W313",
+"image": "assets/signs/W313.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Wanyama pori",
+"en": "Wild animals"
+},
+"meaning": {
+"sw": "Wanyama pori wanaweza kuvuka barabara mbele.",
+"en": "Wild animals may cross the road ahead."
+}
+},
+{
+"code": "W318",
+"image": "assets/signs/W318.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Kivuko cha reli",
+"en": "Railway crossing"
+},
+"meaning": {
+"sw": "Reli inakatiza barabara mbele; punguza mwendo, angalia na sikiliza treni.",
+"en": "A railway crosses the road ahead; slow down, look and listen for trains."
+}
+},
+{
+"code": "W319",
+"image": "assets/signs/W319.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Handaki",
+"en": "Tunnel"
+},
+"meaning": {
+"sw": "Handaki mbele; washa taa za mbele.",
+"en": "A tunnel ahead; switch on your headlights."
+}
+},
+{
+"code": "W320",
+"image": "assets/signs/W320.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Kimo kinachozuiliwa",
+"en": "Height restricted"
+},
+"meaning": {
+"sw": "Daraja au kitu cha chini mbele; magari marefu kuliko kimo kilichoonyeshwa hayawezi kupita.",
+"en": "A low bridge or structure ahead; vehicles taller than the height shown cannot pass."
+}
+},
+{
+"code": "W321",
+"image": "assets/signs/W321.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Urefu unaozuiliwa",
+"en": "Length restricted"
+},
+"meaning": {
+"sw": "Magari marefu kuliko urefu ulioonyeshwa yasiendelee.",
+"en": "Vehicles longer than the length shown should not continue."
+}
+},
+{
+"code": "W322",
+"image": "assets/signs/W322.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Mteremko mkali",
+"en": "Steep descent"
+},
+"meaning": {
+"sw": "Mteremko mkali mbele; tumia gia ndogo na dhibiti mwendo.",
+"en": "A steep downhill ahead; use a low gear and control your speed."
+}
+},
+{
+"code": "W323",
+"image": "assets/signs/W323.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Mwinuko mkali",
+"en": "Steep ascent"
+},
+"meaning": {
+"sw": "Mwinuko mkali mbele; chagua gia ndogo inayofaa.",
+"en": "A steep uphill ahead; choose a suitable low gear."
+}
+},
+{
+"code": "W326",
+"image": "assets/signs/W326.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Daraja jembamba",
+"en": "Narrow bridge"
+},
+"meaning": {
+"sw": "Daraja jembamba mbele; toa nafasi kwa magari yaliyo tayari darajani.",
+"en": "A narrow bridge ahead; give way to vehicles already on it."
+}
+},
+{
+"code": "W327",
+"image": "assets/signs/W327.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Daraja la gari moja",
+"en": "One vehicle width structure"
+},
+"meaning": {
+"sw": "Gari moja tu kwa wakati linaweza kupita daraja au kitu kilicho mbele.",
+"en": "Only one vehicle at a time can pass the bridge or structure ahead."
+}
+},
+{
+"code": "W328",
+"image": "assets/signs/W328.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Barabara inapungua pande zote",
+"en": "Road narrows both sides"
+},
+"meaning": {
+"sw": "Barabara inakuwa nyembamba pande zote mbili mbele.",
+"en": "The road becomes narrower on both sides ahead."
+}
+},
+{
+"code": "W329",
+"image": "assets/signs/W329.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Barabara inapungua upande wa kulia",
+"en": "Road narrows from right side"
+},
+"meaning": {
+"sw": "Barabara inakuwa nyembamba kutoka upande wa kulia.",
+"en": "The road becomes narrower from the right side."
+}
+},
+{
+"code": "W330",
+"image": "assets/signs/W330.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Barabara inapungua upande wa kushoto",
+"en": "Road narrows from left side"
+},
+"meaning": {
+"sw": "Barabara inakuwa nyembamba kutoka upande wa kushoto.",
+"en": "The road becomes narrower from the left side."
+}
+},
+{
+"code": "W331",
+"image": "assets/signs/W331.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Barabara isiyo sawa",
+"en": "Uneven roadway"
+},
+"meaning": {
+"sw": "Uso wa barabara mbele si sawa; punguza mwendo.",
+"en": "The road surface ahead is uneven; slow down."
+}
+},
+{
+"code": "W332",
+"image": "assets/signs/W332.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Matuta barabarani",
+"en": "Road humps"
+},
+"meaning": {
+"sw": "Matuta ya kupunguza mwendo mbele; punguza mwendo.",
+"en": "Speed humps ahead; slow down."
+}
+},
+{
+"code": "W333",
+"image": "assets/signs/W333.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Barabara telezi",
+"en": "Slippery road"
+},
+"meaning": {
+"sw": "Barabara inaweza kuteleza, hasa ikiwa na mvua; epuka breki za ghafla.",
+"en": "The road may be slippery, especially when wet; avoid sudden braking."
+}
+},
+{
+"code": "W334",
+"image": "assets/signs/W334.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Mawe yanayoanguka (kulia)",
+"en": "Falling rocks (from right)"
+},
+"meaning": {
+"sw": "Mawe yanaweza kuanguka barabarani kutoka kulia.",
+"en": "Rocks may fall onto the road from the right."
+}
+},
+{
+"code": "W335",
+"image": "assets/signs/W335.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Mawe yanayoanguka (kushoto)",
+"en": "Falling rocks (from left)"
+},
+"meaning": {
+"sw": "Mawe yanaweza kuanguka barabarani kutoka kushoto.",
+"en": "Rocks may fall onto the road from the left."
+}
+},
+{
+"code": "W339",
+"image": "assets/signs/W339.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Tahadhari ya jumla",
+"en": "General warning"
+},
+"meaning": {
+"sw": "Hatari mbele isiyo na alama maalum; kibao chini yake huieleza.",
+"en": "A danger ahead that has no special sign; a plate below usually explains it."
+}
+},
+{
+"code": "W348",
+"image": "assets/signs/W348.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Ukingo wa gati au mto",
+"en": "Jetty edge or river bank"
+},
+"meaning": {
+"sw": "Barabara inaishia kwenye maji mbele; endesha polepole.",
+"en": "The road ends at water ahead; drive slowly."
+}
+},
+{
+"code": "W349",
+"image": "assets/signs/W349.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Upepo mkali wa pembeni",
+"en": "Crosswinds"
+},
+"meaning": {
+"sw": "Upepo mkali wa pembeni unaweza kusukuma gari.",
+"en": "Strong side winds may push your vehicle."
+}
+},
+{
+"code": "W350",
+"image": "assets/signs/W350.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Mkondo wa maji (drift)",
+"en": "Drift"
+},
+"meaning": {
+"sw": "Barabara inashuka kupita mkondo wa maji; inaweza kujaa maji baada ya mvua.",
+"en": "The road dips through a stream bed; it may be flooded after rain."
+}
+},
+{
+"code": "W351",
+"image": "assets/signs/W351.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Ndege zinazoruka chini",
+"en": "Low flying aircraft"
+},
+"meaning": {
+"sw": "Ndege zinaruka chini juu ya barabara karibu na uwanja wa ndege.",
+"en": "Aircraft fly low over the road near an airport; they may be noisy and sudden."
+}
+},
+{
+"code": "W352",
+"image": "assets/signs/W352.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Magari ya kilimo",
+"en": "Agricultural vehicles"
+},
+"meaning": {
+"sw": "Matrekta na magari ya kilimo yanayoenda polepole yanaweza kuwa barabarani.",
+"en": "Slow tractors and farm vehicles may be on the road."
+}
+},
+{
+"code": "W355",
+"image": "assets/signs/W355.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Foleni ya magari",
+"en": "Traffic queue"
+},
+"meaning": {
+"sw": "Kunaweza kuwa na foleni mbele; jiandae kusimama.",
+"en": "Traffic may be queuing ahead; be ready to stop."
+}
+},
+{
+"code": "W360",
+"image": "assets/signs/W360.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Upana unaozuiliwa",
+"en": "Width restriction"
+},
+"meaning": {
+"sw": "Barabara mbele ni nyembamba kuliko upana ulioonyeshwa.",
+"en": "The road ahead is narrower than the width shown."
+}
+},
+{
+"code": "W365",
+"image": "assets/signs/W365.png",
+"group": "warning",
+"category": {
+"sw": "Tahadhari ya mbele",
+"en": "Advance warning"
+},
+"name": {
+"sw": "Daraja linalofunguka",
+"en": "Opening bridge"
+},
+"meaning": {
+"sw": "Daraja mbele linaweza kufunguka kupisha vyombo vya majini; jiandae kusimama.",
+"en": "A bridge ahead may open for boats; be ready to stop."
+}
+},
+{
+"code": "W401",
+"image": "assets/signs/W401.png",
+"group": "warning",
+"category": {
+"sw": "Kiashiria cha hatari",
+"en": "Hazard marker"
+},
+"name": {
+"sw": "Kibao cha hatari (kushoto)",
+"en": "Danger plate (left)"
+},
+"meaning": {
+"sw": "Kinaonyesha kizuizi; pita upande ambao mistari inaelekea chini.",
+"en": "Marks an obstruction; pass on the side the stripes point down to."
+}
+},
+{
+"code": "W402",
+"image": "assets/signs/W402.png",
+"group": "warning",
+"category": {
+"sw": "Kiashiria cha hatari",
+"en": "Hazard marker"
+},
+"name": {
+"sw": "Kibao cha hatari (kulia)",
+"en": "Danger plate (right)"
+},
+"meaning": {
+"sw": "Kinaonyesha kizuizi; pita upande ambao mistari inaelekea chini.",
+"en": "Marks an obstruction; pass on the side the stripes point down to."
+}
+},
+{
+"code": "W403",
+"image": "assets/signs/W403.png",
+"group": "warning",
+"category": {
+"sw": "Kiashiria cha hatari",
+"en": "Hazard marker"
+},
+"name": {
+"sw": "Kiashiria cha kivuko cha reli",
+"en": "Railway crossing marker"
+},
+"meaning": {
+"sw": "Huwekwa kwenye kivuko cha reli; simama ikiwa treni inakuja.",
+"en": "Placed at a railway crossing; stop if a train is coming."
+}
+},
+{
+"code": "W404",
+"image": "assets/signs/W404.png",
+"group": "warning",
+"category": {
+"sw": "Kiashiria cha hatari",
+"en": "Hazard marker"
+},
+"name": {
+"sw": "Kivuko cha reli (njia zaidi ya moja)",
+"en": "Railway crossing (more than one track)"
+},
+"meaning": {
+"sw": "Kivuko kina njia mbili au zaidi za reli; treni nyingine inaweza kufuata.",
+"en": "The railway crossing has two or more tracks; another train may follow."
+}
+},
+{
+"code": "W405",
+"image": "assets/signs/W405.png",
+"group": "warning",
+"category": {
+"sw": "Kiashiria cha hatari",
+"en": "Hazard marker"
+},
+"name": {
+"sw": "Kibao cha kona (kulia)",
+"en": "Sharp curve chevron (to the right)"
+},
+"meaning": {
+"sw": "Huwekwa nje ya kona kali ya kulia.",
+"en": "Placed on the outside of a sharp bend to the right."
+}
+},
+{
+"code": "W406",
+"image": "assets/signs/W406.png",
+"group": "warning",
+"category": {
+"sw": "Kiashiria cha hatari",
+"en": "Hazard marker"
+},
+"name": {
+"sw": "Kibao cha kona (kushoto)",
+"en": "Sharp curve chevron (to the left)"
+},
+"meaning": {
+"sw": "Huwekwa nje ya kona kali ya kushoto.",
+"en": "Placed on the outside of a sharp bend to the left."
+}
+},
+{
+"code": "W407",
+"image": "assets/signs/W407.png",
+"group": "warning",
+"category": {
+"sw": "Kiashiria cha hatari",
+"en": "Hazard marker"
+},
+"name": {
+"sw": "Vibao vya kona (kulia)",
+"en": "Sharp curve chevrons (to the right)"
+},
+"meaning": {
+"sw": "Kona kali sana ya kulia; fuata mishale.",
+"en": "A very sharp bend to the right; follow the chevrons."
+}
+},
+{
+"code": "W408",
+"image": "assets/signs/W408.png",
+"group": "warning",
+"category": {
+"sw": "Kiashiria cha hatari",
+"en": "Hazard marker"
+},
+"name": {
+"sw": "Vibao vya kona (kushoto)",
+"en": "Sharp curve chevrons (to the left)"
+},
+"meaning": {
+"sw": "Kona kali sana ya kushoto; fuata mishale.",
+"en": "A very sharp bend to the left; follow the chevrons."
+}
+},
+{
+"code": "W409",
+"image": "assets/signs/W409.png",
+"group": "warning",
+"category": {
+"sw": "Kiashiria cha hatari",
+"en": "Hazard marker"
+},
+"name": {
+"sw": "Kibao cha makutano ya T",
+"en": "T-junction chevron"
+},
+"meaning": {
+"sw": "Barabara inaishia mbele kwenye makutano ya T; geuka kushoto au kulia.",
+"en": "The road ends ahead at a T-junction; turn left or right."
+}
+},
+{
+"code": "W410",
+"image": "assets/signs/W410.png",
+"group": "warning",
+"category": {
+"sw": "Kiashiria cha hatari",
+"en": "Hazard marker"
+},
+"name": {
+"sw": "Kibao cha barabara imefungwa",
+"en": "Road closed chevron"
+},
+"meaning": {
+"sw": "Barabara imefungwa; fuata mishale kwenda njia ya mchepuko.",
+"en": "The road is closed; follow the arrows to the diversion."
+}
+},
+{
+"code": "W413",
+"image": "assets/signs/W413.png",
+"group": "warning",
+"category": {
+"sw": "Kiashiria cha hatari",
+"en": "Hazard marker"
+},
+"name": {
+"sw": "Pita upande wowote",
+"en": "Pass either side"
+},
+"meaning": {
+"sw": "Unaweza kupita kizuizi upande wowote.",
+"en": "You may pass the obstruction on either side."
+}
+},
+{
+"code": "W415",
+"image": "assets/signs/W415.png",
+"group": "warning",
+"category": {
+"sw": "Kiashiria cha hatari",
+"en": "Hazard marker"
+},
+"name": {
+"sw": "Kibao cha hatari ya juu",
+"en": "Overhead danger plate"
+},
+"meaning": {
+"sw": "Kinaonyesha kitu cha juu kilicho chini, kama daraja.",
+"en": "Marks a low overhead structure such as a bridge."
+}
+},
+{
+"code": "D3",
+"image": "assets/signs/D3.png",
+"group": "warning",
+"category": {
+"sw": "Kiashiria cha hatari",
+"en": "Hazard marker"
+},
+"name": {
+"sw": "Nguzo za kuonyesha ukingo",
+"en": "Delineators"
+},
+"meaning": {
+"sw": "Nguzo zenye viakisi mwanga zinazoonyesha ukingo wa barabara usiku.",
+"en": "Reflective posts that show the edge of the road at night."
+}
+},
+{
+"code": "TW336",
+"image": "assets/signs/TW336.png",
+"group": "roadworks",
+"category": {
+"sw": "Matengenezo ya barabara",
+"en": "Roadworks"
+},
+"name": {
+"sw": "Matengenezo ya barabara",
+"en": "Roadworks"
+},
+"meaning": {
+"sw": "Matengenezo ya barabara mbele; punguza mwendo na fuata alama.",
+"en": "Road works ahead; slow down and follow the signs."
+}
+},
+{
+"code": "TW338",
+"image": "assets/signs/TW338.png",
+"group": "roadworks",
+"category": {
+"sw": "Matengenezo ya barabara",
+"en": "Roadworks"
+},
+"name": {
+"sw": "Kokoto zilizolegea",
+"en": "Loose stones"
+},
+"meaning": {
+"sw": "Kokoto zilizolegea barabarani; punguza mwendo usirushe mawe kwa wengine.",
+"en": "Loose stones on the road; slow down so you do not throw stones at others."
+}
+},
+{
+"code": "TW340",
+"image": "assets/signs/TW340.png",
+"group": "roadworks",
+"category": {
+"sw": "Matengenezo ya barabara",
+"en": "Roadworks"
+},
+"name": {
+"sw": "Ukingo wa barabara umeshuka",
+"en": "Edge drop"
+},
+"meaning": {
+"sw": "Ukingo wa barabara umeshuka; kaa mbali na ukingo.",
+"en": "There is a drop at the edge of the road surface; keep away from the edge."
+}
+},
+{
+"code": "TW343",
+"image": "assets/signs/TW343.png",
+"group": "roadworks",
+"category": {
+"sw": "Matengenezo ya barabara",
+"en": "Roadworks"
+},
+"name": {
+"sw": "Udhibiti wa SIMAMA/NENDA mbele",
+"en": "\"Stop/Go\" control ahead"
+},
+"meaning": {
+"sw": "Mfanyakazi mwenye vibao vya SIMAMA/NENDA anaongoza magari mbele.",
+"en": "A worker with STOP/GO boards controls traffic ahead."
+}
+},
+{
+"code": "TW353",
+"image": "assets/signs/TW353.png",
+"group": "roadworks",
+"category": {
+"sw": "Matengenezo ya barabara",
+"en": "Roadworks"
+},
+"name": {
+"sw": "Ajali mbele",
+"en": "Road crash"
+},
+"meaning": {
+"sw": "Ajali ya barabarani mbele; punguza mwendo na jiandae kusimama.",
+"en": "A road crash ahead; slow down and be ready to stop."
+}
+},
+{
+"code": "TW411",
+"image": "assets/signs/TW411.png",
+"group": "roadworks",
+"category": {
+"sw": "Matengenezo ya barabara",
+"en": "Roadworks"
+},
+"name": {
+"sw": "Kizuizi",
+"en": "Barricade"
+},
+"meaning": {
+"sw": "Barabara au sehemu yake imefungwa; usipite kizuizi.",
+"en": "The road or part of it is closed; do not pass the barricade."
+}
+},
+{
+"code": "TD4",
+"image": "assets/signs/TD4.png",
+"group": "roadworks",
+"category": {
+"sw": "Matengenezo ya barabara",
+"en": "Roadworks"
+},
+"name": {
+"sw": "Koni na mapipa",
+"en": "Traffic cones and drums"
+},
+"meaning": {
+"sw": "Koni na mapipa mekundu na meupe huongoza magari kupita eneo la kazi.",
+"en": "Cones and red-and-white drums guide traffic past the works."
+}
+},
+{
+"code": "R1.5",
+"image": "assets/signs/R1_5.png",
+"group": "roadworks",
+"category": {
+"sw": "Matengenezo ya barabara",
+"en": "Roadworks"
+},
+"name": {
+"sw": "Vibao vya SIMAMA / NENDA",
+"en": "Stop / Go control"
+},
+"meaning": {
+"sw": "Mdhibiti wa magari anaonyesha SIMAMA au NENDA. Tii kibao kinachokuelekea.",
+"en": "A traffic controller shows STOP or GO. Obey the board facing you."
+}
+},
+{
+"code": "GD1",
+"image": "assets/signs/GD1.png",
+"group": "guidance",
+"category": {
+"sw": "Maelekezo ya njia",
+"en": "Direction"
+},
+"name": {
+"sw": "Alama ya maelekezo ya mbele",
+"en": "Advance direction sign"
+},
+"meaning": {
+"sw": "Inaonyesha miji au maeneo ya makutano yaliyo mbele kabla hujafika.",
+"en": "Shows the destinations at the junction ahead, before you reach it."
+}
+},
+{
+"code": "GD2",
+"image": "assets/signs/GD2.png",
+"group": "guidance",
+"category": {
+"sw": "Maelekezo ya njia",
+"en": "Direction"
+},
+"name": {
+"sw": "Alama ya mwelekeo",
+"en": "Direction sign"
+},
+"meaning": {
+"sw": "Huwekwa kwenye makutano, ikielekeza kila njia.",
+"en": "Placed at the junction, pointing along each route."
+}
+},
+{
+"code": "GD3",
+"image": "assets/signs/GD3.png",
+"group": "guidance",
+"category": {
+"sw": "Maelekezo ya njia",
+"en": "Direction"
+},
+"name": {
+"sw": "Alama ya uthibitisho",
+"en": "Confirmation sign"
+},
+"meaning": {
+"sw": "Karibu mita 100 baada ya makutano; inaorodhesha miji iliyo mbele na umbali kwa km.",
+"en": "About 100 m after a junction; lists the places ahead and their distances in km."
+}
+},
+{
+"code": "GD4",
+"image": "assets/signs/GD4.png",
+"group": "guidance",
+"category": {
+"sw": "Maelekezo ya njia",
+"en": "Direction"
+},
+"name": {
+"sw": "Kibao cha kidole",
+"en": "Fingerboard"
+},
+"meaning": {
+"sw": "Kinaelekeza maeneo madogo au ya karibu.",
+"en": "Points to minor or local destinations."
+}
+},
+{
+"code": "GD5",
+"image": "assets/signs/GD5.png",
+"group": "guidance",
+"category": {
+"sw": "Maelekezo ya njia",
+"en": "Direction"
+},
+"name": {
+"sw": "Ramani ya makutano",
+"en": "Map-type advance direction sign (crossroads)"
+},
+"meaning": {
+"sw": "Ramani ya njia panda iliyo mbele pamoja na maeneo.",
+"en": "A map of the crossroads ahead with the destinations."
+}
+},
+{
+"code": "GD8",
+"image": "assets/signs/GD8.png",
+"group": "guidance",
+"category": {
+"sw": "Maelekezo ya njia",
+"en": "Direction"
+},
+"name": {
+"sw": "Ramani ya mzunguko",
+"en": "Map-type advance direction sign (roundabout)"
+},
+"meaning": {
+"sw": "Ramani ya mzunguko ulio mbele ikionyesha kila njia ya kutoka.",
+"en": "A map of the roundabout ahead showing each exit."
+}
+},
+{
+"code": "GL3",
+"image": "assets/signs/GL3.png",
+"group": "guidance",
+"category": {
+"sw": "Mahali",
+"en": "Location"
+},
+"name": {
+"sw": "Jina la mji au kijiji",
+"en": "Town or village name"
+},
+"meaning": {
+"sw": "Unaingia mji au kijiji kilichotajwa.",
+"en": "You are entering the town or village named."
+}
+},
+{
+"code": "GL4",
+"image": "assets/signs/GL4.png",
+"group": "guidance",
+"category": {
+"sw": "Mahali",
+"en": "Location"
+},
+"name": {
+"sw": "Jina la mto",
+"en": "River name"
+},
+"meaning": {
+"sw": "Jina la mto unaovuka.",
+"en": "The name of the river you are crossing."
+}
+},
+{
+"code": "GFS B1-2",
+"image": "assets/signs/GFS_B1-2.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Polisi",
+"en": "Police"
+},
+"meaning": {
+"sw": "Mwelekeo wa kituo cha polisi.",
+"en": "Direction to a police station."
+}
+},
+{
+"code": "GFS B1-3",
+"image": "assets/signs/GFS_B1-3.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Hospitali",
+"en": "Hospital"
+},
+"meaning": {
+"sw": "Mwelekeo wa hospitali.",
+"en": "Direction to a hospital."
+}
+},
+{
+"code": "GFS B1-4",
+"image": "assets/signs/GFS_B1-4.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Huduma ya kwanza",
+"en": "First aid post"
+},
+"meaning": {
+"sw": "Mwelekeo wa kituo cha huduma ya kwanza.",
+"en": "Direction to a first aid post."
+}
+},
+{
+"code": "GFS B2-1",
+"image": "assets/signs/GFS_B2-1.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Kituo cha mafuta na gereji",
+"en": "Filling station and workshop"
+},
+"meaning": {
+"sw": "Mafuta na matengenezo ya gari yanapatikana.",
+"en": "Fuel and vehicle repairs are available."
+}
+},
+{
+"code": "GFS B3-1",
+"image": "assets/signs/GFS_B3-1.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Eneo la kupumzika malori",
+"en": "Truck rest and service area"
+},
+"meaning": {
+"sw": "Eneo la madereva wa malori kupumzika.",
+"en": "A place for lorry drivers to rest."
+}
+},
+{
+"code": "GFS B4-1",
+"image": "assets/signs/GFS_B4-1.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Mgahawa",
+"en": "Restaurant"
+},
+"meaning": {
+"sw": "Mgahawa uko karibu.",
+"en": "A restaurant is nearby."
+}
+},
+{
+"code": "GFS B4-2",
+"image": "assets/signs/GFS_B4-2.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Viburudisho",
+"en": "Refreshments"
+},
+"meaning": {
+"sw": "Vinywaji na vitafunio vinapatikana.",
+"en": "Drinks and snacks are available."
+}
+},
+{
+"code": "GFS B4-3",
+"image": "assets/signs/GFS_B4-3.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Chakula cha kuchukua",
+"en": "Take-away"
+},
+"meaning": {
+"sw": "Chakula cha kuchukua kinapatikana.",
+"en": "Food to take away is available."
+}
+},
+{
+"code": "GFS B4-4",
+"image": "assets/signs/GFS_B4-4.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Duka / mgahawa wa kijijini",
+"en": "Rural shop / cafe"
+},
+"meaning": {
+"sw": "Duka dogo au mgahawa uko karibu.",
+"en": "A small shop or cafe is nearby."
+}
+},
+{
+"code": "GFS B5-1",
+"image": "assets/signs/GFS_B5-1.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Maegesho",
+"en": "Parking"
+},
+"meaning": {
+"sw": "Eneo la maegesho.",
+"en": "A parking area."
+}
+},
+{
+"code": "GFS B5-2",
+"image": "assets/signs/GFS_B5-2.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Vyoo",
+"en": "Toilets"
+},
+"meaning": {
+"sw": "Vyoo vya umma.",
+"en": "Public toilets."
+}
+},
+{
+"code": "GFS B5-7",
+"image": "assets/signs/GFS_B5-7.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Eneo la mapumziko",
+"en": "Picnic area"
+},
+"meaning": {
+"sw": "Eneo la kusimama, kupumzika au kula.",
+"en": "A place to stop and rest or eat."
+}
+},
+{
+"code": "GFS B5-8",
+"image": "assets/signs/GFS_B5-8.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Taarifa za utalii",
+"en": "Tourist information"
+},
+"meaning": {
+"sw": "Ofisi ya taarifa za utalii.",
+"en": "A tourist information office."
+}
+},
+{
+"code": "GFS B5-9",
+"image": "assets/signs/GFS_B5-9.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Huduma kwa watu wenye ulemavu",
+"en": "Facility for the handicapped"
+},
+"meaning": {
+"sw": "Huduma inayofaa watu wenye ulemavu.",
+"en": "The facility can be used by people with disabilities."
+}
+},
+{
+"code": "GFS B6-3",
+"image": "assets/signs/GFS_B6-3.png",
+"group": "guidance",
+"category": {
+"sw": "Huduma na utalii",
+"en": "Services and tourism"
+},
+"name": {
+"sw": "Eneo la mapumziko na huduma",
+"en": "Rest and service area"
+},
+"meaning": {
+"sw": "Mafuta, chakula na mapumziko mahali pamoja.",
+"en": "Fuel, food and rest in one place."
+}
+},
+{
+"code": "IN4",
+"image": "assets/signs/IN4.png",
+"group": "guidance",
+"category": {
+"sw": "Taarifa",
+"en": "Information"
+},
+"name": {
+"sw": "Barabara isiyo na njia ya kupita",
+"en": "Cul-de-sac"
+},
+"meaning": {
+"sw": "Barabara iliyo mbele haina njia ya kutokea.",
+"en": "The road ahead is a dead end."
+}
+},
+{
+"code": "IN5",
+"image": "assets/signs/IN5.png",
+"group": "guidance",
+"category": {
+"sw": "Taarifa",
+"en": "Information"
+},
+"name": {
+"sw": "Barabara ya pembeni isiyo na njia",
+"en": "Cul-de-sac (side road)"
+},
+"meaning": {
+"sw": "Barabara ya pembeni haina njia ya kutokea.",
+"en": "The side road is a dead end."
+}
+},
+{
+"code": "IN6",
+"image": "assets/signs/IN6.png",
+"group": "guidance",
+"category": {
+"sw": "Taarifa",
+"en": "Information"
+},
+"name": {
+"sw": "Barabara ya pembeni isiyo na njia",
+"en": "Cul-de-sac (side road)"
+},
+"meaning": {
+"sw": "Barabara ya pembeni upande huu haina njia ya kutokea.",
+"en": "The side road on this side is a dead end."
+}
+},
+{
+"code": "IN12",
+"image": "assets/signs/IN12.png",
+"group": "guidance",
+"category": {
+"sw": "Taarifa",
+"en": "Information"
+},
+"name": {
+"sw": "Kituo cha taarifa",
+"en": "Information centre"
+},
+"meaning": {
+"sw": "Kituo cha taarifa kiko karibu.",
+"en": "An information centre is nearby."
+}
+},
+{
+"code": "IN16",
+"image": "assets/signs/IN16.png",
+"group": "guidance",
+"category": {
+"sw": "Taarifa",
+"en": "Information"
+},
+"name": {
+"sw": "Kituo cha basi mbele",
+"en": "Bus stop ahead"
+},
+"meaning": {
+"sw": "Kituo cha basi mbele kwa umbali ulioonyeshwa.",
+"en": "A bus stop ahead at the distance shown."
+}
+},
+{
+"code": "IN20",
+"image": "assets/signs/IN20.png",
+"group": "guidance",
+"category": {
+"sw": "Taarifa",
+"en": "Information"
+},
+"name": {
+"sw": "Magari yanayokuja yatakupisha",
+"en": "Oncoming vehicles are required to give way"
+},
+"meaning": {
+"sw": "Kwenye sehemu nyembamba mbele, magari yanayokuja lazima yakupishe.",
+"en": "At the narrow section ahead, oncoming vehicles must give way to you."
+}
+},
+{
+"code": "IN11.1",
+"image": "assets/signs/IN11_1.png",
+"group": "guidance",
+"category": {
+"sw": "Taarifa",
+"en": "Information"
+},
+"name": {
+"sw": "Kibao cha mwendo unaoshauriwa",
+"en": "Advisory speed plate"
+},
+"meaning": {
+"sw": "Mwendo salama unaoshauriwa kwa hatari iliyo juu yake.",
+"en": "The safe speed advised for the hazard above it."
+}
+},
+{
+"code": "IN11.2",
+"image": "assets/signs/IN11_2.png",
+"group": "guidance",
+"category": {
+"sw": "Taarifa",
+"en": "Information"
+},
+"name": {
+"sw": "Kibao cha umbali (kwa)",
+"en": "Distance \"for\" plate"
+},
+"meaning": {
+"sw": "Hatari inaendelea kwa umbali ulioonyeshwa.",
+"en": "The hazard continues for the distance shown."
+}
+},
+{
+"code": "IN11.3",
+"image": "assets/signs/IN11_3.png",
+"group": "guidance",
+"category": {
+"sw": "Taarifa",
+"en": "Information"
+},
+"name": {
+"sw": "Kibao cha umbali (hadi)",
+"en": "Distance \"to\" plate"
+},
+"meaning": {
+"sw": "Umbali kutoka alama hadi kwenye hatari.",
+"en": "The distance from the sign to the hazard."
+}
+},
+{
+"code": "IN11.4",
+"image": "assets/signs/IN11_4.png",
+"group": "guidance",
+"category": {
+"sw": "Taarifa",
+"en": "Information"
+},
+"name": {
+"sw": "Kibao cha maandishi",
+"en": "Text message plate"
+},
+"meaning": {
+"sw": "Kinaeleza hatari kwa maneno (hapa: watu wasioona).",
+"en": "Explains the hazard in words (here: blind people)."
+}
+},
+{
+"code": "IN11.568",
+"image": "assets/signs/IN11_568.png",
+"group": "guidance",
+"category": {
+"sw": "Taarifa",
+"en": "Information"
+},
+"name": {
+"sw": "Kibao cha aina ya gari",
+"en": "Vehicle class plate"
+},
+"meaning": {
+"sw": "Alama iliyo juu inahusu aina hii ya gari.",
+"en": "The sign above applies to this class of vehicle."
+}
+},
+{
+"code": "IN11.502",
+"image": "assets/signs/IN11_502.png",
+"group": "guidance",
+"category": {
+"sw": "Taarifa",
+"en": "Information"
+},
+"name": {
+"sw": "Kibao cha mshale",
+"en": "Arrow plate"
+},
+"meaning": {
+"sw": "Alama iliyo juu inahusu upande wa mshale.",
+"en": "The sign above applies in the direction of the arrow."
+}
+}
+]
+}

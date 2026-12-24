@@ -107,6 +107,26 @@ void main() {
     expect(find.text('Answered 0/50'), findsOneWidget);
   });
 
+  testWidgets('learner browses official road signs and reads a sign lesson', (tester) async {
+    final s = await boot(tester);
+    s.setLang('en');
+    s.setUser(await tester.runAsync(
+        () => s.backend.signInLocal(name: 'Asha', phone: '+255712345678', role: Role.learner)));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Signs').last);
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('sign_R1')), findsOneWidget);
+    await tester.tap(find.byKey(const Key('sign_group_warning')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('sign_W308')), findsOneWidget);
+    expect(find.byKey(const Key('sign_R1')), findsNothing);
+    await tester.tap(find.byKey(const Key('sign_lessons_tile')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('sign_lesson_shapes')));
+    await tester.pumpAndSettle();
+    expect(find.text('Sign shapes and colours'), findsOneWidget);
+  });
+
   testWidgets('learner books a lesson and the instructor sees the request', (tester) async {
     final s = await boot(tester);
     s.setLang('en');
