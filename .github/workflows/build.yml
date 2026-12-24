@@ -38,6 +38,18 @@ jobs:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           channel: stable
           cache: true
+      - name: Set up the release signing key
+        env:
+          ANDROID_SIGNING: ${{ secrets.ANDROID_SIGNING }}
+        run: |
+          if [ -z "$ANDROID_SIGNING" ]; then
+            echo "::warning::ANDROID_SIGNING secret is not set; the APK is signed with a temporary debug key."
+            exit 0
+          fi
+          pass="${ANDROID_SIGNING%%:*}"
+          echo "::add-mask::$pass"
+          printf '%s' "${ANDROID_SIGNING#*:}" | base64 -d > android/app/kuendesha-upload.jks
+          printf 'storeFile=kuendesha-upload.jks\nstorePassword=%s\nkeyAlias=kuendesha\nkeyPassword=%s\n' "$pass" "$pass" > android/key.properties
       - name: Build APK
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -48,6 +60,8 @@ jobs:
             --dart-define=SUPABASE_ANON_KEY="$SUPABASE_ANON_KEY"
           mkdir -p dist
           cp build/app/outputs/flutter-apk/app-release.apk dist/Kuendesha.apk
+          # Show which key signed the APK, so a change of key is noticed.
+          "$(ls -d $ANDROID_HOME/build-tools/* | tail -1)/apksigner" verify --print-certs dist/Kuendesha.apk | grep -m1 'SHA-256' || true
       - uses: actions/upload-artifact@v4
         with:
           name: Kuendesha-android

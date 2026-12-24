@@ -33,7 +33,7 @@ Only **approved** questions reach learners. The owner approved all 173 questions
 ## Builds
 
 GitHub Actions (`.github/workflows/build.yml`) runs analysis and tests, then builds:
-- `Kuendesha.apk` (Android, install directly; signed with the debug key for now: a Play Store upload key is needed before publishing)
+- `Kuendesha.apk` (Android, install directly). It is signed with the Kuendesha key from the `ANDROID_SIGNING` secret (keystore password, a colon, then the base64 of the keystore; alias `kuendesha`), so updates install over the previous version. Without the secret the build falls back to a temporary debug key and warns. Keep a safe copy of the keystore: if it is lost, installed apps can't be updated. Builds before 1.2.1 used a temporary key, so phones with those must uninstall once.
 - `Kuendesha-Setup.exe` (Windows installer) and `Kuendesha-windows-portable.zip`
 
 Download them from the run's **Artifacts**. Pushing a tag like `v1.0.0` also attaches them to a GitHub Release.
